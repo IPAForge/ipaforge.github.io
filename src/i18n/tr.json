@@ -1,1 +1,274 @@
-{}
+{
+  "language": {
+    "label": "Dil",
+    "notTranslated": "Bu bölüm henüz çevrilmedi, bu yüzden İngilizce gösteriliyor."
+  },
+  "header": {
+    "pages": "Sayfalar",
+    "switchTheme": "Temayı değiştir",
+    "toLight": "Açık moda geç",
+    "toDark": "Koyu moda geç"
+  },
+  "nav": {
+    "install": "Yükle",
+    "troubleshooting": "Sorun giderme",
+    "releases": "Sürüm notları",
+    "faq": "SSS"
+  },
+  "footer": {
+    "links": "Bağlantılar",
+    "license": "AGPL-3.0 lisansı",
+    "downloads": "İndirmeler",
+    "report": "Sorun bildir",
+    "patreon": "Patreon'da destek ol",
+    "translate": "Çeviriye yardım et"
+  },
+  "docs": {
+    "sidebar": "Belgeler",
+    "heading": "Belgeler",
+    "onThisPage": "Bu sayfada",
+    "page": "Sayfa",
+    "madeFrom": "IPAForge deposundaki <code>{source}</code> dosyasından oluşturuldu.",
+    "edit": "Bu sayfayı GitHub'da düzenle",
+    "report": "Sorun bildir"
+  },
+  "meta": {
+    "ogImageAlt": "IPAForge: SideStore'u ve kendi uygulamalarınızı Windows, macOS ve Linux'tan iPhone ve iPad'e yükleyin.",
+    "feedTitle": "IPAForge sürümleri"
+  },
+  "home": {
+    "title": "IPAForge: SideStore'u Windows, macOS ve Linux'tan yükleyin",
+    "description": "IPAForge, ücretsiz bir Apple ID ile SideStore'u ve kendi uygulamalarınızı iPhone ve iPad'e yükleyen, Windows, macOS ve Linux için ücretsiz, açık kaynaklı bir masaüstü uygulamasıdır.",
+    "hero": {
+      "whatsNew": "Yenilikleri gör",
+      "line1": "Her bilgisayardan sideload yapın.",
+      "line2": "Çalışır durumda kalsın.",
+      "lede": "IPAForge, SideStore'u ve kendi uygulamalarınızı ücretsiz bir Apple ID ile Windows, macOS veya Linux'tan iPhone ve iPad'e yükler. Bir şeyi değiştirmeden önce her şeyi denetler ve bir şey başarısız olduğunda nasıl düzelteceğinizi söyler.",
+      "download": "IPAForge'u indir",
+      "github": "GitHub'da görüntüle",
+      "discord": "Discord'a katıl",
+      "intelQuestion": "Intel'li Mac mi?",
+      "intelLink": "Intel sürümünü indir",
+      "openSource": "Ücretsiz ve açık kaynak (AGPL-3.0)",
+      "systems": "Windows · macOS · Linux"
+    },
+    "showcase": {
+      "label": "Uygulama",
+      "tabs": "Ekranlar",
+      "install-home": "SideStore'u yükle",
+      "preload": "Uygulamaları ön yükle",
+      "apps": "Uygulamalarınız",
+      "developer": "Geliştirici Portalı",
+      "repair": "SideStore'u onar",
+      "devices": "Cihaz denetim listesi",
+      "sidestore-qr": "QR kodları"
+    },
+    "limits": {
+      "kicker": "Ücretsiz Apple ID",
+      "title": "Apple'ın sınırları, onlara çarpmadan önce gösterilir.",
+      "sub": "Ücretsiz bir Apple ID sideload yapabilir, ancak çoğu aracın kendiniz keşfetmeye bıraktığı kurallar dahilinde. IPAForge bunları sizin için sayar ve bir yüklemenin neyi kullanacağını söyler.",
+      "appsUnit": "uygulama",
+      "apps": "her cihazda aynı anda. Sınıra ulaştığınızda IPAForge hangisinin değiştirileceğini sorar.",
+      "daysUnit": "gün",
+      "days": "imza başına. IPAForge uygulamalarınızı süreleri dolmadan kendiliğinden yeniler.",
+      "appIdsUnit": "App ID, haftada",
+      "appIds": "yüklemeden önce gösterilir, bir sonrakinin ne zaman boşalacağıyla birlikte."
+    },
+    "features": {
+      "kicker": "Özellikler",
+      "title": "Sideload için gereken her şey, tek bir uygulamada.",
+      "sidestore": { "title": "Tek tıkla SideStore", "body": "SideStore veya LiveContainer ile SideStore, Kararlı ya da Nightly. Eşleştirme dosyası ve sertifika sizin için yerleştirilir." },
+      "preload": { "title": "Uygulamalarınızı ön yükleyin", "body": ".ipa dosyalarını bırakın, bir bağlantı yapıştırın ya da kataloğa, SideStore'un kaynağına ve eklediğiniz herhangi bir AltStore biçimli kaynağa göz atın." },
+      "refresh": { "title": "Süresi dolmayan uygulamalar", "body": "Her uygulamanın ne zaman biteceğini görün. Yenileme SideStore'unki gibi çalışır: sertifikanız geçerli olduğu sürece yeni bir profil, hiçbir şey yeniden yüklenmeden." },
+      "repair": { "title": "SideStore'u onar", "body": "SideStore'un kendiliğinden yenilenmesini neyin engellediğini satır satır denetler ve tek seferde düzeltir." },
+      "qr": { "title": "SideStore için QR kodları", "body": "Bir kodu tarayarak iPhone'unuzdaki SideStore'a kaynak ekleyin ya da SideStore'un bir uygulamayı yüklemesini sağlayın." },
+      "checklist": { "title": "Her iPhone için bir denetim listesi", "body": "Güven, parola, Geliştirici Modu, Apple ID'nize güvenme, LocalDevVPN: iOS sürümünüzün gerektirdiği şeyler, ilerledikçe işaretlenir." },
+      "recovery": { "title": "Çıkmaz sokak değil, kurtarma", "body": "Her hatanın geçerli düzeltmelerin, kopyalanabilir tanılamaların ve önceden doldurulmuş bir hata raporunun yer aldığı bir ekranı vardır." },
+      "progress": { "title": "Canlı ilerleme", "body": "Her adım ne yaptığını gösterir: uygulama gönderilirken hız ve kalan süre, Apple'ın adımları ve iOS'un kendi yükleme ilerlemesi, USB veya Wi-Fi üzerinden." },
+      "logs": { "title": "Paylaşabileceğiniz kayıtlar", "body": "IPAForge'un attığı her adım, arama ve filtrelerle, bir hata raporuna eklemek için dosyaya kaydedilir." },
+      "accounts": { "title": "Birden çok Apple ID", "body": "Cihazlarınızdaki bir kodla veya kısa mesajla iki adımlı oturum açma. Sistem anahtar zincirinizde saklanır, ücretsiz ve ücretli ekipler, Apple bir cihazda birini engellediğinde hızlı geçişle." },
+      "anisette": { "title": "Anisette sunucuları sizin yolunuzla", "body": "IPAForge, SideStore'un listesinden çalışan bir sunucuyu kendisi seçer ve yedek tutar. Ya da birini seçin, kendinizinkini ekleyin ve her birini test edin." },
+      "updates": { "title": "Kendini günceller", "body": "Yeni bir sürüm, sürüm imzası doğrulandıktan sonra IPAForge açıldığında yüklenir ve Yenilikler neyin değiştiğini söyler." },
+      "languages": { "title": "Dilinizde, tarzınızda", "body": "Sağdan sola olanlar dahil {count} dil ve açık ve koyu modda altı renk teması." }
+    },
+    "how": {
+      "kicker": "Nasıl çalışır",
+      "title": "SideStore'a üç adım.",
+      "step": "{number}. adım",
+      "plug": { "title": "iPhone'unuzu takın", "body": "Kilidini açın ve Güven'e dokunun. Denetim listesi, Geliştirici Modu gibi iOS sürümünüzün başka neye ihtiyaç duyduğunu gösterir." },
+      "signIn": { "title": "Apple ID'nizle oturum açın", "body": "Ücretsiz bir hesap yeterli. Parolanız yalnızca Apple'a gider ve kayıtlı Apple ID'ler sistem anahtar zincirinizde kalır." },
+      "install": { "title": "Yükleyin", "body": "IPAForge, SideStore'u imzalar, eşleştirme dosyasını ve sertifikasını yerleştirir ve yükler, her adımı ilerledikçe gösterir." }
+    },
+    "open": {
+      "kicker": "Tasarımdan açık",
+      "title": "Her satırı okuyabilir, her indirmeyi doğrulayabilirsiniz.",
+      "typescript": "<b>Tamamı TypeScript, kapalı yardımcı yok.</b> Kod imzalama, cihazla konuşma ve Apple'da oturum açma sıfırdan yazılmıştır ve okumaya açıktır.",
+      "signs": "<b>Apple gibi imzalar.</b> İmzalayıcının çıktısı, test dosyalarında Apple'ın kendi <span class=\"mono\">codesign</span> aracıyla bayt bayt eşleşir ve Apple'ın doğrulayıcısı bunu kabul eder.",
+      "signed": "<b>İmzalı sürümler.</b> Her sürümün her dosyası, sürüm iş akışından bir Sigstore imzası taşır ve IPAForge bir güncellemeyi yüklemeden önce bunu denetler.",
+      "license": "<b>AGPL-3.0, ve açık kalır.</b> Kullanması, incelemesi, değiştirmesi ve paylaşması serbesttir; ondan türetilen her şey de açık kaynak kalmak zorundadır.",
+      "terminalLabel": "Bir indirmeyi cosign ile denetleme",
+      "checkYourself": "# bir indirmeyi kendiniz denetleyin",
+      "appLogs": "# uygulamanın bir güncelleme yüklenmeden önce kaydettikleri"
+    },
+    "roadmap": {
+      "kicker": "Yol haritası",
+      "title": "IPAForge nereye gidiyor.",
+      "done": "Tamamlandı",
+      "started": "Başladı",
+      "next": "Sıradaki",
+      "planned": "Planlandı",
+      "engine": { "title": "Motor ve uygulama", "body": "İmzalayıcı, cihaz katmanı, Apple oturum açma, geliştirici hizmetleri, yükleyici ve arayüz." },
+      "guide": { "title": "Rehberli ilk çalıştırma", "body": "IPAForge'u ilk açtığınızda bir kurulum rehberi ve her sayfanın turu." },
+      "install": { "title": "Yükleme ve ön yükleme", "body": "Tek tıkla SideStore, uygulama kaynakları, Uygulamalar sayfası, SideStore'u onar, QR kodları, denetim listesi." },
+      "desktop": { "title": "Masaüstü uygulaması", "body": "Windows, macOS ve Linux için yükleyiciler, imzalı sürümler ve otomatik güncellemeler." },
+      "management": { "title": "Yönetim araçları", "body": "Geliştirici Portalı sayfası: ekibinizin sertifikaları ve her birinin imzaladığı uygulamalar, App ID'ler, profiller, uygulama grupları ve cihazlar. Uygulama başına eşleştirme dosyaları, tek yerde." },
+      "wireless": { "title": "Kablosuz ve uzaktan eşleştirme", "body": "SideStore için iOS 17.4+ uzaktan eşleştirme dosyası, usbmuxd olmadan Wi-Fi, iOS 17.4+ cihaz tüneli ve koduyla eşleştirilen Apple TV ile Vision Pro. Sırada: Apple TV ve Vision Pro'ya yükleme." },
+      "release": { "title": "1.0", "body": "Windows kod imzalama ve Apple noter onayı, daha fazla dil, bir güvenlik incelemesi ve npm'de imzalayıcı." }
+    },
+    "faq": {
+      "kicker": "SSS",
+      "title": "Bilmekte fayda var.",
+      "all": "Tüm sorular"
+    },
+    "final": {
+      "title": "IPAForge'u edinin.",
+      "sub": "Windows, macOS ve Linux için ücretsiz. Kendini güncel tutar.",
+      "download": "<span class=\"ltr\">{version}</span> sürümünü indir",
+      "star": "GitHub'da yıldızla",
+      "discord": "Discord'a katıl",
+      "patreon": "Patreon'da destek ol"
+    },
+    "shots": {
+      "install-home": {
+        "alt": "IPAForge'un Yükle sayfası: SideStore veya LiveContainer ile SideStore, kanal ve bu hafta kalan App ID'leri gösteren yükleme planı.",
+        "caption": "SideStore'u ya da LiveContainer ile SideStore'u seçin ve hiçbir şey değişmeden önce yüklemenin neyi kullanacağını görün: bu hafta kalan App ID'ler, ücretsiz uygulama yuvaları, sertifika ve ekip."
+      },
+      "preload": {
+        "alt": "Katalogdan uygulamalar ve seçilmiş bir .ipa dosyası içeren, denetlenmiş ve yüklemeye hazır Ön yükleme sayfası.",
+        "caption": "Katalogdan, kaynaklardan, bir bağlantıdan veya .ipa dosyalarından uygulama ekleyin. Her biri önce iPhone'unuza göre denetlenir, ardından hepsi tek seferde yüklenir."
+      },
+      "apps": {
+        "alt": "Yüklü uygulamaları ve her birinin ne zaman biteceğini listeleyen Uygulamalar sayfası.",
+        "caption": "Sideload ettiğiniz her uygulama ve ne zaman biteceği. Yenileyin, güncelleyin ya da kaldırın veya süresi dolmadan IPAForge'un kendiliğinden yenilemesine izin verin."
+      },
+      "developer": {
+        "alt": "Geliştirici Portalı sayfası: ekibin sertifikaları, her birini kimin oluşturduğu ve iPhone'daki hangi uygulamaları imzaladığı.",
+        "caption": "Apple ID'nizin Apple'da neye sahip olduğunu görün: sertifikalar ve her birinin imzaladığı uygulamalar, App ID'ler ve bu hafta kaç tane kaldığı, iPhone'unuzdaki profiller, uygulama grupları ve kayıtlı cihazlar. Hiçbir şeyin kullanmadığını temizleyin."
+      },
+      "repair": {
+        "alt": "SideStore'u onar, SideStore'u satır satır denetliyor.",
+        "caption": "SideStore'u onar, onu kimin imzaladığını, sertifikasını, eşleştirme dosyasını ve ne zaman biteceğini denetler, sonra kendiliğinden yenilenmesini engelleyeni düzeltir."
+      },
+      "devices": {
+        "alt": "Bir iPhone için denetim listesini içeren Cihazlar sayfası.",
+        "caption": "Her cihaz için, iOS sürümüne göre bir denetim listesi: IPAForge'un gördüğü kendiliğinden işaretlenir, iPhone'da yalnızca sizin görebildiğiniz için işaretleyeceğiniz bir kutu vardır."
+      },
+      "sidestore-qr": {
+        "alt": "SideStore'a kaynak ekleyen bir QR kodu.",
+        "caption": "SideStore'a kaynak eklemek ya da SideStore'un bir uygulamayı kendisinin yüklemesini sağlamak için iPhone'unuzla bir kodu tarayın."
+      }
+    },
+    "downloadFor": "{os} için indir"
+  },
+  "install": {
+    "title": "IPAForge'u Windows, macOS ve Linux'a yükleyin",
+    "description": "IPAForge'u indirin, macOS, Windows veya Linux'ta ilk kez açın, iPhone'unuzu bağlayın ve SideStore'u yükleyin.",
+    "kicker": "Yükle",
+    "h1": "IPAForge'u yükleme",
+    "intro": "İndirme, her sistemde ilk açılış, iPhone'unuzun ihtiyaç duyduğu şeyler ve ilk çalıştırma.",
+    "card": "Bilgisayarınız için IPAForge",
+    "cardSystems": "Windows, macOS ve Linux",
+    "download": "İndir",
+    "for": "{os} için IPAForge",
+    "mac": "Apple silicon (M1 ve sonrası) için .dmg",
+    "windows": "Kendini güncelleyen .exe yükleyici",
+    "linux": "AppImage veya bir .deb ya da .rpm paketi",
+    "intel": "Intel'li Mac mi?"
+  },
+  "troubleshooting": {
+    "title": "IPAForge sorun giderme: her hata ve nasıl düzeltilir",
+    "description": "IPAForge'un {count} hatasının her birinin ne anlama geldiği ve nasıl düzeltileceği: cihaz, Apple ID, indirmeler, imzalama ve yükleme.",
+    "kicker": "Sorun giderme",
+    "h1": "Bir şey başarısız olduğunda",
+    "intro": "IPAForge'un gösterdiği her hatanın bir kodu vardır. Ne anlama geldiğini ve nasıl düzeltileceğini görmek için o kodu veya ekranınızdaki sözcükleri arayın.",
+    "search": "{count} hatada ara: apple.app_id_quota gibi bir kod ya da “locked” gibi sözcükler",
+    "searchLabel": "Hataları ara",
+    "filters": "Alana göre filtrele",
+    "all": "Tümü",
+    "count": "{count} hata",
+    "countOf": "{count} hatanın {shown} tanesi",
+    "empty": "Eşleşen hata yok. Daha az sözcük deneyin ya da <a href=\"{discord}\">Discord</a>'da sorun.",
+    "link": "Bu hatanın bağlantısı",
+    "areas": {
+      "device": "iPhone veya iPad",
+      "apple": "Apple ID",
+      "catalog": "İndirmeler ve kaynaklar",
+      "app": "Uygulama",
+      "net": "Ağ",
+      "installer": "Yükleme",
+      "ipaforge": "IPAForge'un kendisi",
+      "other": "Diğer"
+    }
+  },
+  "releases": {
+    "title": "IPAForge sürüm notları: her sürümde ne değişti",
+    "description": "IPAForge'un her sürümünde neyin değiştiği, en yenisi başta: yeni özellikler, düzeltmeler ve Windows, macOS ve Linux için indirmeler.",
+    "kicker": "Sürüm notları",
+    "h1": "Her sürüm, en yenisi başta",
+    "intro": "IPAForge'un her sürümünde neyin değiştiği. Uygulama aynı değişiklikleri Yenilikler'de gösterir.",
+    "latest": "En son",
+    "downloads": "İndirmeler",
+    "feedSubtitle": "IPAForge'un her sürümünde neyin değiştiği."
+  },
+  "faq": {
+    "title": "IPAForge SSS: maliyet, gereksinimler, Apple ID ve güncellemeler",
+    "description": "IPAForge hakkında kısa yanıtlar: maliyeti, nelere ihtiyacınız olduğu, ilk açılıştaki uyarılar, parolanız, güncellemeler ve yardım alma.",
+    "kicker": "SSS",
+    "h1": "İnsanların sorduğu sorular",
+    "intro": "Kısa yanıtlar, her biri ayrıntıların olduğu sayfaya yönlendirir.",
+    "items": [
+      {
+        "q": "IPAForge ücretsiz mi?",
+        "a": "Evet. IPAForge ücretsizdir ve GNU AGPL-3.0 altında açık kaynaklıdır; kullanmak için ücretsiz bir Apple ID yeterlidir. Her özellik herkes için ücretsizdir; zamandan tasarruf etmenizi sağlıyorsa <a href=\"https://patreon.com/IPAForge\">Patreon</a>'da destek olabilirsiniz."
+      },
+      {
+        "q": "Ücretli bir Apple geliştirici hesabına ihtiyacım var mı?",
+        "a": "Hayır. Ücretsiz bir Apple ID, Apple'ın sınırları dahilinde çalışır: her cihazda aynı anda 3 sideload edilmiş uygulama, imza başına 7 gün ve haftada 10 App ID. IPAForge bir şeyi değiştirmeden önce her birini gösterir ve uygulamalarınızı süreleri dolmadan yeniler. Ücretli bir hesap da bu sınırlar olmadan çalışır."
+      },
+      {
+        "q": "macOS veya Windows açarken neden uyarı veriyor?",
+        "a": "IPAForge henüz Apple tarafından noter onaylı değil ve Windows için kod imzalı değil. <a href=\"/install/#opening-ipaforge-the-first-time\">Yükle</a> her sistem için tek seferlik adımları gösterir. İkisi de 1.0 ile gelecek."
+      },
+      {
+        "q": "Windows ve Linux'ta neye ihtiyacım var?",
+        "a": "Windows'ta bilgisayarınızın iPhone ile konuşabilmesi için Microsoft Store'dan Apple Devices'ı yükleyin. Linux'ta usbmuxd'yi yükleyin. macOS'ta ekstra bir şey gerekmez."
+      },
+      {
+        "q": "Hangi iPhone ve iPad'ler çalışır?",
+        "a": "Parolası olan iOS 15 veya üstü. iOS 16 ve üstünde Geliştirici Modu açık olmalıdır; Cihazlar sayfasındaki denetim listesi nasıl yapılacağını gösterir."
+      },
+      {
+        "q": "Apple ID parolam nereye gidiyor?",
+        "a": "Yalnızca Apple'a. Kaydetmeyi seçerseniz, bilgisayarınızdaki sistem anahtar zincirinde şifrelenmiş olarak kalır."
+      },
+      {
+        "q": "IPAForge kendini güncelliyor mu?",
+        "a": "Evet. Açıldığında yeni bir sürüm olup olmadığına bakar ve yalnızca sürüm imzası doğrulandıktan sonra yükler. .msi, .deb veya .rpm ile yüklenen kopyalar yeni bir sürüm çıktığını ve hangi dosyanın indirileceğini söyler. <a href=\"/releases/\">Sürüm notları</a> her sürümü listeler."
+      },
+      {
+        "q": "Bir yükleme başarısız oldu. Şimdi ne yapmalıyım?",
+        "a": "Her hatanın kodu ve düzeltmesi doğrudan uygulamada yer alır. <a href=\"/troubleshooting/\">Sorun giderme</a> her kodu listeler. Hâlâ takıldınız mı? <a href=\"https://discord.gg/kGJn7NC5Zf\">Discord</a>'da sorun ya da kayıtlar ekli olarak GitHub'da bir issue açın (uygulamada Kayıtlar › Kaydet)."
+      },
+      {
+        "q": "IPAForge, SideStore'un bir parçası mı?",
+        "a": "Hayır. IPAForge, SideStore'u yükleyen ve onunla birlikte çalışan bağımsız bir projedir. SideStore veya Apple ile bağlantılı değildir."
+      }
+    ]
+  },
+  "notFound": {
+    "title": "Sayfa bulunamadı · IPAForge",
+    "description": "Bu sayfa mevcut değil.",
+    "h1": "Bu sayfa mevcut değil",
+    "intro": "Adres değişmiş olabilir. Tüm sayfalar kenar çubuğunda ya da <a href=\"/\">ana sayfaya</a> dönün."
+  }
+}
