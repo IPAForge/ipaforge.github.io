@@ -2,8 +2,9 @@
 // (the install guide, the release notes and the app's own error texts), all in one layout.
 //
 // Every language in src/i18n/ gets every page under its code (/de/faq/); English stays at the root. Troubleshooting
-// comes from the app's own translated error texts, Install and the release notes from its translated docs
-// (docs/i18n/<lang>/), each falling back to English, with a note, where a translation isn't there yet.
+// comes from the app's own translated error texts. Install and the release notes are the app's docs, in English, and
+// a language's own Install guide is src/guides/<lang>/installing.md in this repository; each falls back to English,
+// with a note, where a translation isn't there yet.
 //
 //   CONTENT_DIR=../ipaforge node scripts/build.mjs
 //
@@ -113,14 +114,24 @@ const localizeLinks = (lang, html) =>
   html.replace(/href="(\/(?:install\/|troubleshooting\/|releases\/|faq\/)?)([#"])/g, (_, path, end) => `href="${href(lang, path)}${end}`)
 
 /**
- * A doc from the app repository in `lang`: its translation in docs/i18n/<lang>/ when there is one, else English.
- * `rel` is its path under docs/ (`installing.md`, `releases/0.1.0-alpha.9.md`).
+ * A doc in `lang`: its translation in this repository (src/guides/<lang>/) when there is one, else the app's English doc.
+ * `rel` is its path under docs/ in the app (`installing.md`, `releases/0.1.0-alpha.9.md`). A translation's links are
+ * written as if it sat in docs/i18n/<lang>/ of the app (`../../device.md`), which is where `file` places it for them.
  */
 const docIn = (lang, rel) => {
-  const translated = `docs/i18n/${lang}/${rel}`
-  const file = lang !== SOURCE && existsSync(join(CONTENT, translated)) ? translated : `docs/${rel}`
+  const own = join(ROOT, 'src/guides', lang, rel)
+  if (lang !== SOURCE && existsSync(own)) {
+    return {
+      file: `docs/i18n/${lang}/${rel}`,
+      source: read(own),
+      isEnglish: false,
+      label: `src/guides/${lang}/${rel}`,
+      url: `https://github.com/IPAForge/ipaforge.github.io/blob/main/src/guides/${lang}/${rel}`
+    }
+  }
+  const file = `docs/${rel}`
 
-  return { file, source: read(join(CONTENT, file)), isEnglish: file === `docs/${rel}` && lang !== SOURCE }
+  return { file, source: read(join(CONTENT, file)), isEnglish: lang !== SOURCE, label: file, url: `${REPO}/blob/main/${file}` }
 }
 /** Said on a page, or a release, shown in English because its translation isn't there yet. */
 const englishNote = (lang) => `<p class="lang-note" role="note">${esc(t(lang, 'language.notTranslated'))}</p>`
@@ -511,7 +522,7 @@ const install = (lang) => {
     body: `      <div class="os-card" id="os-card"><div><b>${esc(t(lang, 'install.card'))}</b><span>${esc(t(lang, 'install.cardSystems'))}</span></div><a class="btn primary" data-version="${latestVersion()}" href="${REPO}/releases">${esc(t(lang, 'install.download'))}</a></div>
 ${doc.isEnglish ? `      ${englishNote(lang)}\n` : ''}${doc.isEnglish ? `<div lang="en" dir="ltr">${html}</div>` : html}`,
     toc,
-    source: { label: doc.file, url: `${REPO}/blob/main/${doc.file}` }
+    source: { label: doc.label, url: doc.url }
   })
 }
 
@@ -656,8 +667,8 @@ ${doc.isEnglish && !allEnglish ? `        ${englishNote(lang)}\n` : ''}${html.re
     body: `${allEnglish ? `      ${englishNote(lang)}\n` : ''}${sections.join('\n')}`,
     toc: versions.map((version) => ({ id: `v${version}`, text: version })),
     source: {
-      label: lang === SOURCE ? 'docs/releases/' : `docs/i18n/${lang}/releases/`,
-      url: `${REPO}/tree/main/${lang === SOURCE ? 'docs/releases' : `docs/i18n/${lang}/releases`}`
+      label: 'docs/releases/',
+      url: `${REPO}/tree/main/docs/releases`
     }
   })
 }
