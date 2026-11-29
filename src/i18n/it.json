@@ -1,1 +1,274 @@
-{}
+{
+  "language": {
+    "label": "Lingua",
+    "notTranslated": "Questa parte non è ancora tradotta, quindi viene mostrata in inglese."
+  },
+  "header": {
+    "pages": "Pagine",
+    "switchTheme": "Cambia tema",
+    "toLight": "Passa alla modalità chiara",
+    "toDark": "Passa alla modalità scura"
+  },
+  "nav": {
+    "install": "Installazione",
+    "troubleshooting": "Risoluzione dei problemi",
+    "releases": "Note di rilascio",
+    "faq": "FAQ"
+  },
+  "footer": {
+    "links": "Link",
+    "license": "Licenza AGPL-3.0",
+    "downloads": "Download",
+    "report": "Segnala un problema",
+    "patreon": "Sostienici su Patreon",
+    "translate": "Aiuta a tradurre"
+  },
+  "docs": {
+    "sidebar": "Documentazione",
+    "heading": "Documenti",
+    "onThisPage": "In questa pagina",
+    "page": "Pagina",
+    "madeFrom": "Creata da <code>{source}</code> nel repository di IPAForge.",
+    "edit": "Modifica questa pagina su GitHub",
+    "report": "Segnala un problema"
+  },
+  "meta": {
+    "ogImageAlt": "IPAForge: installa SideStore e le tue app su iPhone e iPad da Windows, macOS e Linux.",
+    "feedTitle": "Rilasci di IPAForge"
+  },
+  "home": {
+    "title": "IPAForge: installa SideStore da Windows, macOS e Linux",
+    "description": "IPAForge è un'app desktop gratuita e open source per Windows, macOS e Linux che installa SideStore e le tue app su iPhone e iPad con un Apple ID gratuito.",
+    "hero": {
+      "whatsNew": "Scopri le novità",
+      "line1": "Fai sideload da qualsiasi computer.",
+      "line2": "E fai in modo che continui a funzionare.",
+      "lede": "IPAForge installa SideStore e le tue app su iPhone e iPad con un Apple ID gratuito, da Windows, macOS o Linux. Controlla tutto prima di cambiare qualcosa e, quando qualcosa va storto, ti dice come risolvere.",
+      "download": "Scarica IPAForge",
+      "github": "Vedi su GitHub",
+      "discord": "Unisciti a Discord",
+      "intelQuestion": "Mac Intel?",
+      "intelLink": "Scarica la versione Intel",
+      "openSource": "Gratuito e open source (AGPL-3.0)",
+      "systems": "Windows · macOS · Linux"
+    },
+    "showcase": {
+      "label": "L'app",
+      "tabs": "Schermate",
+      "install-home": "Installa SideStore",
+      "preload": "Precarica le app",
+      "apps": "Le tue app",
+      "developer": "Portale sviluppatori",
+      "repair": "Ripara SideStore",
+      "devices": "Lista di controllo del dispositivo",
+      "sidestore-qr": "Codici QR"
+    },
+    "limits": {
+      "kicker": "Apple ID gratuito",
+      "title": "I limiti di Apple, mostrati prima che tu li raggiunga.",
+      "sub": "Un Apple ID gratuito può fare sideload, entro regole che la maggior parte degli strumenti ti lascia scoprire da solo. IPAForge le conta per te e ti dice cosa userà un'installazione.",
+      "appsUnit": "app",
+      "apps": "alla volta su ogni dispositivo. IPAForge ti chiede quale sostituire quando arrivi al limite.",
+      "daysUnit": "giorni",
+      "days": "per firma. IPAForge aggiorna le tue app da solo prima che scadano.",
+      "appIdsUnit": "App ID a settimana",
+      "appIds": "mostrati prima dell'installazione, con il momento in cui si libera il prossimo."
+    },
+    "features": {
+      "kicker": "Funzionalità",
+      "title": "Tutto ciò che serve al sideload, in un'unica app.",
+      "sidestore": { "title": "SideStore con un clic", "body": "SideStore, o LiveContainer con SideStore, Stable o Nightly. Il file di associazione e il certificato vengono inseriti per te." },
+      "preload": { "title": "Precarica le tue app", "body": "Trascina i file .ipa, incolla un link oppure sfoglia il catalogo, la sorgente di SideStore e qualsiasi sorgente in formato AltStore tu aggiunga." },
+      "refresh": { "title": "App che non scadono", "body": "Vedi quando scade ogni app. L'aggiornamento funziona come in SideStore: un nuovo profilo finché il tuo certificato è valido, senza reinstallare nulla." },
+      "repair": { "title": "Ripara SideStore", "body": "Controlla riga per riga cosa impedisce a SideStore di aggiornarsi da solo e lo risolve in un colpo solo." },
+      "qr": { "title": "Codici QR per SideStore", "body": "Aggiungi una sorgente a SideStore sul tuo iPhone, o fai installare un'app a SideStore, inquadrando un codice." },
+      "checklist": { "title": "Una lista di controllo per ogni iPhone", "body": "Attendibilità, codice, modalità sviluppatore, attendibilità del tuo Apple ID, LocalDevVPN: ciò che serve alla tua versione di iOS, spuntato man mano." },
+      "recovery": { "title": "Ripristino, non vicoli ciechi", "body": "Ogni errore ha una schermata con le soluzioni adatte, una diagnostica copiabile e una segnalazione di bug già compilata." },
+      "progress": { "title": "Avanzamento in tempo reale", "body": "Ogni passaggio mostra cosa sta facendo: velocità e tempo rimanente durante l'invio dell'app, i passaggi di Apple e l'avanzamento dell'installazione di iOS, via USB o Wi-Fi." },
+      "logs": { "title": "Log da condividere", "body": "Ogni passaggio compiuto da IPAForge, con ricerca e filtri, salvato in un file da allegare a una segnalazione di bug." },
+      "accounts": { "title": "Più Apple ID", "body": "Accesso a due fattori con un codice sui tuoi dispositivi o via SMS. Conservati nel portachiavi del sistema, team gratuiti e a pagamento, con un cambio rapido quando Apple ne blocca uno su un dispositivo." },
+      "anisette": { "title": "Server Anisette a modo tuo", "body": "IPAForge sceglie da solo un server funzionante dall'elenco di SideStore, con uno di riserva. Oppure scegline uno, aggiungi il tuo e prova ciascuno." },
+      "updates": { "title": "Si aggiorna da solo", "body": "Una nuova versione si installa all'apertura di IPAForge, dopo la verifica della firma del rilascio, e Novità ti dice cosa è cambiato." },
+      "languages": { "title": "La tua lingua, il tuo stile", "body": "{count} lingue, comprese quelle da destra a sinistra, e sei temi colore in chiaro e scuro." }
+    },
+    "how": {
+      "kicker": "Come funziona",
+      "title": "Tre passaggi per arrivare a SideStore.",
+      "step": "Passaggio {number}",
+      "plug": { "title": "Collega il tuo iPhone", "body": "Sbloccalo e tocca Autorizza. La lista di controllo mostra cos'altro serve alla tua versione di iOS, come la modalità sviluppatore." },
+      "signIn": { "title": "Accedi con il tuo Apple ID", "body": "Un account gratuito va bene. La tua password va solo ad Apple e gli Apple ID salvati restano nel portachiavi del sistema." },
+      "install": { "title": "Installa", "body": "IPAForge firma SideStore, inserisce il suo file di associazione e il certificato e lo installa, mostrando ogni passaggio man mano." }
+    },
+    "open": {
+      "kicker": "Aperto per scelta",
+      "title": "Puoi leggere ogni riga e verificare ogni download.",
+      "typescript": "<b>Tutto in TypeScript, nessun componente chiuso.</b> La firma del codice, il dialogo con il dispositivo e l'accesso ad Apple sono scritti da zero e aperti alla lettura.",
+      "signs": "<b>Firma come Apple.</b> L'output del firmatario coincide byte per byte con il <span class=\"mono\">codesign</span> di Apple sui suoi file di test, e il verificatore di Apple lo accetta.",
+      "signed": "<b>Rilasci firmati.</b> Ogni file di ogni rilascio porta una firma Sigstore del workflow di rilascio, e IPAForge la verifica prima di installare un aggiornamento.",
+      "license": "<b>AGPL-3.0, e resta aperto.</b> Libero da usare, studiare, modificare e condividere, e tutto ciò che ne deriva deve restare open source.",
+      "terminalLabel": "Verifica di un download con cosign",
+      "checkYourself": "# verifica un download da solo",
+      "appLogs": "# cosa registra l'app prima di installare un aggiornamento"
+    },
+    "roadmap": {
+      "kicker": "Roadmap",
+      "title": "Dove sta andando IPAForge.",
+      "done": "Fatto",
+      "started": "Iniziato",
+      "next": "Prossimo",
+      "planned": "Pianificato",
+      "engine": { "title": "Il motore e l'app", "body": "Firmatario, livello dei dispositivi, accesso ad Apple, servizi sviluppatore, installer e interfaccia." },
+      "guide": { "title": "Primo avvio guidato", "body": "Una guida alla configurazione la prima volta che apri IPAForge e un tour di ogni pagina." },
+      "install": { "title": "Installazione e precaricamento", "body": "SideStore con un clic, sorgenti di app, la pagina App, Ripara SideStore, codici QR, la lista di controllo." },
+      "desktop": { "title": "App desktop", "body": "Installer per Windows, macOS e Linux, rilasci firmati e aggiornamenti automatici." },
+      "management": { "title": "Strumenti di gestione", "body": "La pagina Portale sviluppatori: i certificati del tuo team e le app che ciascuno firma, App ID, profili, gruppi di app e dispositivi. File di associazione per app, in un unico posto." },
+      "wireless": { "title": "Associazione wireless e remota", "body": "Il file di associazione remota iOS 17.4+ per SideStore, Wi-Fi senza usbmuxd, il tunnel del dispositivo iOS 17.4+ e Apple TV e Vision Pro associati con il loro codice. Prossimo: installazione su Apple TV e Vision Pro." },
+      "release": { "title": "1.0", "body": "Firma del codice per Windows e notarizzazione Apple, più lingue, una revisione di sicurezza e il firmatario su npm." }
+    },
+    "faq": {
+      "kicker": "FAQ",
+      "title": "Utile da sapere.",
+      "all": "Tutte le domande"
+    },
+    "final": {
+      "title": "Ottieni IPAForge.",
+      "sub": "Gratuito per Windows, macOS e Linux. Si mantiene aggiornato da solo.",
+      "download": "Scarica <span class=\"ltr\">{version}</span>",
+      "star": "Metti una stella su GitHub",
+      "discord": "Unisciti a Discord",
+      "patreon": "Sostienici su Patreon"
+    },
+    "shots": {
+      "install-home": {
+        "alt": "La pagina Installazione di IPAForge: SideStore o LiveContainer con SideStore, il canale e il piano di installazione con gli App ID rimasti questa settimana.",
+        "caption": "Scegli SideStore, o LiveContainer con SideStore, e vedi cosa userà l'installazione prima che cambi qualsiasi cosa: App ID rimasti questa settimana, posti per app gratuite, certificato e team."
+      },
+      "preload": {
+        "alt": "La pagina Precarica con app dal catalogo e un file .ipa scelto, controllato e pronto per l'installazione.",
+        "caption": "Aggiungi app dal catalogo, dalle sorgenti, da un link o da file .ipa. Ognuna viene prima controllata rispetto al tuo iPhone, poi si installano tutte in un'unica esecuzione."
+      },
+      "apps": {
+        "alt": "La pagina App con l'elenco delle app installate e la scadenza di ciascuna.",
+        "caption": "Ogni app installata in sideload e quando scade. Aggiornala, rinnovala o rimuovila, oppure lascia che IPAForge la aggiorni da solo prima della scadenza."
+      },
+      "developer": {
+        "alt": "La pagina Portale sviluppatori: i certificati del team, con chi ha creato ciascuno e quali app sull'iPhone firma.",
+        "caption": "Vedi cosa possiede il tuo Apple ID presso Apple: certificati e app che ciascuno firma, App ID e quanti ne restano questa settimana, i profili sul tuo iPhone, gruppi di app e dispositivi registrati. Elimina ciò che nessuno usa."
+      },
+      "repair": {
+        "alt": "Ripara SideStore che controlla SideStore riga per riga.",
+        "caption": "Ripara SideStore controlla chi lo ha firmato, il suo certificato, il suo file di associazione e quando scade, poi risolve ciò che gli impedisce di aggiornarsi da solo."
+      },
+      "devices": {
+        "alt": "La pagina Dispositivi con la lista di controllo per un iPhone.",
+        "caption": "Una lista di controllo per ogni dispositivo, in base alla sua versione di iOS: ciò che IPAForge vede si spunta da solo, ciò che solo tu puoi vedere sull'iPhone ha una casella da spuntare."
+      },
+      "sidestore-qr": {
+        "alt": "Un codice QR che aggiunge una sorgente a SideStore.",
+        "caption": "Inquadra un codice con il tuo iPhone per aggiungere una sorgente a SideStore, o per fare installare un'app a SideStore stesso."
+      }
+    },
+    "downloadFor": "Scarica per {os}"
+  },
+  "install": {
+    "title": "Installa IPAForge su Windows, macOS e Linux",
+    "description": "Scarica IPAForge, aprilo la prima volta su macOS, Windows o Linux, collega il tuo iPhone e installa SideStore.",
+    "kicker": "Installazione",
+    "h1": "Installare IPAForge",
+    "intro": "Il download, la prima apertura su ogni sistema, di cosa ha bisogno il tuo iPhone e il primo avvio.",
+    "card": "IPAForge per il tuo computer",
+    "cardSystems": "Windows, macOS e Linux",
+    "download": "Scarica",
+    "for": "IPAForge per {os}",
+    "mac": "Il file .dmg per Apple silicon (M1 e successivi)",
+    "windows": "L'installer .exe, che si aggiorna da solo",
+    "linux": "L'AppImage, o un pacchetto .deb o .rpm",
+    "intel": "Mac Intel?"
+  },
+  "troubleshooting": {
+    "title": "Risoluzione dei problemi di IPAForge: ogni errore e come risolverlo",
+    "description": "Cosa significa ciascuno dei {count} errori di IPAForge e come risolverlo: dispositivo, Apple ID, download, firma e installazione.",
+    "kicker": "Risoluzione dei problemi",
+    "h1": "Quando qualcosa va storto",
+    "intro": "Ogni errore mostrato da IPAForge ha un codice. Cercalo, o cerca le parole che vedi sullo schermo, per scoprire cosa significa e come risolverlo.",
+    "search": "Cerca tra {count} errori: un codice come apple.app_id_quota, o parole come “bloccato”",
+    "searchLabel": "Cerca errori",
+    "filters": "Filtra per area",
+    "all": "Tutti",
+    "count": "{count} errori",
+    "countOf": "{shown} di {count} errori",
+    "empty": "Nessun errore corrisponde. Prova con meno parole, o chiedi su <a href=\"{discord}\">Discord</a>.",
+    "link": "Link a questo errore",
+    "areas": {
+      "device": "iPhone o iPad",
+      "apple": "Apple ID",
+      "catalog": "Download e sorgenti",
+      "app": "L'app",
+      "net": "Rete",
+      "installer": "Installazione",
+      "ipaforge": "IPAForge stesso",
+      "other": "Altro"
+    }
+  },
+  "releases": {
+    "title": "Note di rilascio di IPAForge: cosa è cambiato in ogni versione",
+    "description": "Cosa è cambiato in ogni versione di IPAForge, dalla più recente: nuove funzionalità, correzioni e download per Windows, macOS e Linux.",
+    "kicker": "Note di rilascio",
+    "h1": "Ogni versione, dalla più recente",
+    "intro": "Cosa è cambiato in ogni rilascio di IPAForge. L'app mostra le stesse modifiche in Novità.",
+    "latest": "Ultima",
+    "downloads": "Download",
+    "feedSubtitle": "Cosa è cambiato in ogni versione di IPAForge."
+  },
+  "faq": {
+    "title": "FAQ di IPAForge: costo, requisiti, Apple ID e aggiornamenti",
+    "description": "Risposte brevi su IPAForge: quanto costa, di cosa hai bisogno, gli avvisi alla prima apertura, la tua password, gli aggiornamenti e come ottenere aiuto.",
+    "kicker": "FAQ",
+    "h1": "Le domande più frequenti",
+    "intro": "Risposte brevi, ciascuna con un rimando alla pagina con i dettagli.",
+    "items": [
+      {
+        "q": "IPAForge è gratuito?",
+        "a": "Sì. IPAForge è gratuito e open source con licenza GNU AGPL-3.0, e un Apple ID gratuito basta per usarlo. Ogni funzionalità è gratuita per tutti; se ti fa risparmiare tempo, puoi sostenerlo su <a href=\"https://patreon.com/IPAForge\">Patreon</a>."
+      },
+      {
+        "q": "Mi serve un account sviluppatore Apple a pagamento?",
+        "a": "No. Un Apple ID gratuito funziona, entro i limiti di Apple: 3 app in sideload alla volta su ogni dispositivo, 7 giorni per firma e 10 App ID a settimana. IPAForge mostra ciascun limite prima di cambiare qualsiasi cosa e aggiorna le tue app prima che scadano. Funziona anche un account a pagamento, senza questi limiti."
+      },
+      {
+        "q": "Perché macOS o Windows mi avvisa quando lo apro?",
+        "a": "IPAForge non è ancora notarizzato da Apple né firmato per Windows. <a href=\"/install/#opening-ipaforge-the-first-time\">Installazione</a> mostra i passaggi da fare una volta sola per ogni sistema. Entrambe le cose arrivano con la 1.0."
+      },
+      {
+        "q": "Cosa mi serve su Windows e Linux?",
+        "a": "Su Windows, installa Apple Devices dal Microsoft Store, così il computer può comunicare con l'iPhone. Su Linux, installa usbmuxd. macOS non richiede nulla di aggiuntivo."
+      },
+      {
+        "q": "Quali iPhone e iPad sono supportati?",
+        "a": "iOS 15 o successivo con un codice. Su iOS 16 e successivi, la modalità sviluppatore deve essere attiva; la lista di controllo nella pagina Dispositivi mostra come fare."
+      },
+      {
+        "q": "Dove va la password del mio Apple ID?",
+        "a": "Solo ad Apple. Se scegli di salvarla, resta cifrata nel portachiavi del sistema sul tuo computer."
+      },
+      {
+        "q": "IPAForge si aggiorna da solo?",
+        "a": "Sì. Cerca una nuova versione all'apertura e la installa solo dopo che la firma del rilascio è stata verificata. Le copie installate da un .msi, .deb o .rpm avvisano quando esce una nuova versione e quale file scaricare. Le <a href=\"/releases/\">Note di rilascio</a> elencano ogni versione."
+      },
+      {
+        "q": "Un'installazione è fallita. E ora?",
+        "a": "Ogni errore ha un codice e la sua soluzione direttamente nell'app. <a href=\"/troubleshooting/\">Risoluzione dei problemi</a> elenca ogni codice. Sei ancora bloccato? Chiedi su <a href=\"https://discord.gg/kGJn7NC5Zf\">Discord</a>, oppure apri una issue su GitHub con i log allegati (Log › Salva nell'app)."
+      },
+      {
+        "q": "IPAForge fa parte di SideStore?",
+        "a": "No. IPAForge è un progetto indipendente che installa SideStore e lavora al suo fianco. Non è affiliato a SideStore né ad Apple."
+      }
+    ]
+  },
+  "notFound": {
+    "title": "Pagina non trovata · IPAForge",
+    "description": "Questa pagina non esiste.",
+    "h1": "Questa pagina non esiste",
+    "intro": "L'indirizzo potrebbe essere cambiato. Tutte le pagine sono nella barra laterale, oppure torna alla <a href=\"/\">pagina iniziale</a>."
+  }
+}
