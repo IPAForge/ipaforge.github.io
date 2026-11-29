@@ -1,1 +1,274 @@
-{}
+{
+  "language": {
+    "label": "Kieli",
+    "notTranslated": "Tätä osaa ei ole vielä käännetty, joten se näytetään englanniksi."
+  },
+  "header": {
+    "pages": "Sivut",
+    "switchTheme": "Vaihda teemaa",
+    "toLight": "Vaihda vaaleaan tilaan",
+    "toDark": "Vaihda tummaan tilaan"
+  },
+  "nav": {
+    "install": "Asennus",
+    "troubleshooting": "Vianmääritys",
+    "releases": "Julkaisutiedot",
+    "faq": "UKK"
+  },
+  "footer": {
+    "links": "Linkit",
+    "license": "AGPL-3.0-lisenssi",
+    "downloads": "Lataukset",
+    "report": "Ilmoita ongelmasta",
+    "patreon": "Tue Patreonissa",
+    "translate": "Auta kääntämisessä"
+  },
+  "docs": {
+    "sidebar": "Dokumentaatio",
+    "heading": "Dokumentit",
+    "onThisPage": "Tällä sivulla",
+    "page": "Sivu",
+    "madeFrom": "Luotu tiedostosta <code>{source}</code> IPAForgen repositoriossa.",
+    "edit": "Muokkaa tätä sivua GitHubissa",
+    "report": "Ilmoita ongelmasta"
+  },
+  "meta": {
+    "ogImageAlt": "IPAForge: asenna SideStore ja omat sovelluksesi iPhoneen ja iPadiin Windowsista, macOS:stä ja Linuxista.",
+    "feedTitle": "IPAForgen julkaisut"
+  },
+  "home": {
+    "title": "IPAForge: asenna SideStore Windowsista, macOS:stä ja Linuxista",
+    "description": "IPAForge on ilmainen avoimen lähdekoodin työpöytäsovellus Windowsille, macOS:lle ja Linuxille. Se asentaa SideStoren ja omat sovelluksesi iPhoneen ja iPadiin ilmaisella Apple ID:llä.",
+    "hero": {
+      "whatsNew": "Katso mitä uutta",
+      "line1": "Sideload miltä tahansa tietokoneelta.",
+      "line2": "Ja pidä se toimivana.",
+      "lede": "IPAForge asentaa SideStoren ja omat sovelluksesi iPhoneen ja iPadiin ilmaisella Apple ID:llä Windowsista, macOS:stä tai Linuxista. Se tarkistaa kaiken ennen kuin muuttaa mitään, ja jos jokin epäonnistuu, se kertoo, miten sen voi korjata.",
+      "download": "Lataa IPAForge",
+      "github": "Katso GitHubissa",
+      "discord": "Liity Discordiin",
+      "intelQuestion": "Intel-Mac?",
+      "intelLink": "Lataa Intel-versio",
+      "openSource": "Ilmainen ja avoimen lähdekoodin (AGPL-3.0)",
+      "systems": "Windows · macOS · Linux"
+    },
+    "showcase": {
+      "label": "Sovellus",
+      "tabs": "Näkymät",
+      "install-home": "Asenna SideStore",
+      "preload": "Esilataa sovelluksia",
+      "apps": "Sovelluksesi",
+      "developer": "Kehittäjäportaali",
+      "repair": "Korjaa SideStore",
+      "devices": "Laitteen tarkistuslista",
+      "sidestore-qr": "QR-koodit"
+    },
+    "limits": {
+      "kicker": "Ilmainen Apple ID",
+      "title": "Applen rajoitukset näytetään ennen kuin osut niihin.",
+      "sub": "Ilmaisella Apple ID:llä voi tehdä sideloadin sääntöjen puitteissa, jotka useimmat työkalut jättävät sinun selvitettäväksesi. IPAForge laskee ne puolestasi ja kertoo, mitä asennus kuluttaa.",
+      "appsUnit": "sovellusta",
+      "apps": "kerrallaan jokaisella laitteella. IPAForge kysyy, minkä korvaat, kun raja tulee vastaan.",
+      "daysUnit": "päivää",
+      "days": "allekirjoitusta kohden. IPAForge virkistää sovelluksesi itse ennen kuin ne vanhenevat.",
+      "appIdsUnit": "App ID:tä viikossa",
+      "appIds": "näytetään ennen asennusta, sekä milloin seuraava vapautuu."
+    },
+    "features": {
+      "kicker": "Ominaisuudet",
+      "title": "Kaikki mitä sideload tarvitsee, yhdessä sovelluksessa.",
+      "sidestore": { "title": "SideStore yhdellä napsautuksella", "body": "SideStore tai LiveContainer ja SideStore, Stable- tai Nightly-versio. Pariliitostiedosto ja varmenne sijoitetaan puolestasi." },
+      "preload": { "title": "Esilataa sovelluksesi", "body": "Pudota .ipa-tiedostoja, liitä linkki tai selaa katalogia, SideStoren lähdettä ja mitä tahansa AltStore-muotoista lähdettä, jonka lisäät." },
+      "refresh": { "title": "Sovellukset, jotka eivät vanhene", "body": "Näe, milloin kukin sovellus vanhenee. Virkistys toimii kuten SideStoressa: uusi profiili niin kauan kuin varmenteesi on voimassa, mitään ei asenneta uudelleen." },
+      "repair": { "title": "Korjaa SideStore", "body": "Tarkistaa rivi riviltä, mikä estää SideStorea virkistymästä itsestään, ja korjaa sen kerralla." },
+      "qr": { "title": "QR-koodit SideStorelle", "body": "Lisää lähde iPhonesi SideStoreen tai pyydä SideStorea asentamaan sovellus skannaamalla koodi." },
+      "checklist": { "title": "Tarkistuslista jokaiselle iPhonelle", "body": "Luottamus, pääsykoodi, kehittäjätila, Apple ID:n luottaminen, LocalDevVPN: mitä iOS-versiosi tarvitsee, merkittynä sitä mukaa kun etenet." },
+      "recovery": { "title": "Palautuminen, ei umpikujia", "body": "Jokaiselle virheelle on oma näkymänsä sopivine korjauksineen, kopioitavine diagnostiikkatietoineen ja valmiiksi täytettyine vikailmoituksineen." },
+      "progress": { "title": "Reaaliaikainen eteneminen", "body": "Jokainen vaihe näyttää, mitä se tekee: nopeuden ja jäljellä olevan ajan sovellusta lähetettäessä, Applen vaiheet ja iOS:n oman asennuksen etenemisen, USB:llä tai Wi-Fillä." },
+      "logs": { "title": "Jaettavat lokit", "body": "Jokainen IPAForgen ottama vaihe hakuineen ja suodattimineen, tallennettuna tiedostoon, jonka voi liittää vikailmoitukseen." },
+      "accounts": { "title": "Useita Apple ID:itä", "body": "Kaksivaiheinen kirjautuminen koodilla laitteillasi tai tekstiviestillä. Säilytetään järjestelmäsi avainnipussa, ilmaiset ja maksulliset tiimit, ja nopea vaihto, kun Apple estää yhden laitteella." },
+      "anisette": { "title": "Anisette-palvelimet omalla tavallasi", "body": "IPAForge valitsee itse toimivan palvelimen SideStoren listalta ja varapalvelimen. Tai valitse yksi, lisää oma ja testaa jokainen." },
+      "updates": { "title": "Päivittää itsensä", "body": "Uusi versio asennetaan, kun IPAForge avataan ja sen julkaisuallekirjoitus on tarkistettu, ja Mitä uutta kertoo, mikä muuttui." },
+      "languages": { "title": "Sinun kielesi, sinun ilmeesi", "body": "{count} kieltä, oikealta vasemmalle kirjoitettavat mukaan lukien, ja kuusi väriteemaa vaaleana ja tummana." }
+    },
+    "how": {
+      "kicker": "Näin se toimii",
+      "title": "Kolme askelta SideStoreen.",
+      "step": "Vaihe {number}",
+      "plug": { "title": "Kytke iPhone", "body": "Avaa sen lukitus ja napauta Luota. Tarkistuslista näyttää, mitä muuta iOS-versiosi tarvitsee, kuten kehittäjätilan." },
+      "signIn": { "title": "Kirjaudu Apple ID:llä", "body": "Ilmainen tili riittää. Salasanasi menee vain Applelle, ja tallennetut Apple ID:t pysyvät järjestelmäsi avainnipussa." },
+      "install": { "title": "Asenna", "body": "IPAForge allekirjoittaa SideStoren, sijoittaa sen pariliitostiedoston ja varmenteen ja asentaa sen näyttäen jokaisen vaiheen sitä mukaa kun se etenee." }
+    },
+    "open": {
+      "kicker": "Avoin alusta asti",
+      "title": "Voit lukea jokaisen rivin ja tarkistaa jokaisen latauksen.",
+      "typescript": "<b>Kaikki TypeScriptiä, ei suljettuja apuohjelmia.</b> Koodin allekirjoitus, laitteen kanssa keskustelu ja Appleen kirjautuminen on kirjoitettu alusta asti ja avoin luettavaksi.",
+      "signs": "<b>Allekirjoittaa kuten Apple.</b> Allekirjoittajan tuloste vastaa Applen omaa <span class=\"mono\">codesign</span>-työkalua tavu tavulta testitiedostoissaan, ja Applen tarkistin hyväksyy sen.",
+      "signed": "<b>Allekirjoitetut julkaisut.</b> Jokaisen julkaisun jokaisessa tiedostossa on julkaisutyönkulun Sigstore-allekirjoitus, ja IPAForge tarkistaa sen ennen päivityksen asentamista.",
+      "license": "<b>AGPL-3.0, ja se pysyy avoimena.</b> Vapaasti käytettävissä, tutkittavissa, muokattavissa ja jaettavissa, ja kaiken siitä rakennetun on pysyttävä avoimena lähdekoodina.",
+      "terminalLabel": "Latauksen tarkistus cosignilla",
+      "checkYourself": "# tarkista lataus itse",
+      "appLogs": "# mitä sovellus kirjaa lokiin ennen päivityksen asennusta"
+    },
+    "roadmap": {
+      "kicker": "Tiekartta",
+      "title": "Minne IPAForge on menossa.",
+      "done": "Valmis",
+      "started": "Aloitettu",
+      "next": "Seuraavaksi",
+      "planned": "Suunniteltu",
+      "engine": { "title": "Moottori ja sovellus", "body": "Allekirjoittaja, laitekerros, Apple-kirjautuminen, kehittäjäpalvelut, asennin ja käyttöliittymä." },
+      "guide": { "title": "Opastettu ensimmäinen käyttökerta", "body": "Käyttöönotto-opas, kun avaat IPAForgen ensimmäistä kertaa, ja kierros jokaiselle sivulle." },
+      "install": { "title": "Asennus ja esilataus", "body": "SideStore yhdellä napsautuksella, sovelluslähteet, Sovellukset-sivu, Korjaa SideStore, QR-koodit, tarkistuslista." },
+      "desktop": { "title": "Työpöytäsovellus", "body": "Asentimet Windowsille, macOS:lle ja Linuxille, allekirjoitetut julkaisut ja automaattiset päivitykset." },
+      "management": { "title": "Hallintatyökalut", "body": "Kehittäjäportaali-sivu: tiimisi varmenteet ja sovellukset, jotka kukin allekirjoittaa, App ID:t, profiilit, sovellusryhmät ja laitteet. Pariliitostiedostot sovelluskohtaisesti yhdessä paikassa." },
+      "wireless": { "title": "Langaton ja etäpariliitos", "body": "iOS 17.4+ -etäpariliitostiedosto SideStorelle, Wi-Fi ilman usbmuxd:tä, iOS 17.4+ -laitetunneli sekä Apple TV ja Vision Pro pariliitettynä koodillaan. Seuraavaksi: asennus Apple TV:hen ja Vision Prolle." },
+      "release": { "title": "1.0", "body": "Windowsin koodin allekirjoitus ja Applen notarisointi, lisää kieliä, tietoturvakatselmointi ja allekirjoittaja npm:ssä." }
+    },
+    "faq": {
+      "kicker": "UKK",
+      "title": "Hyvä tietää.",
+      "all": "Kaikki kysymykset"
+    },
+    "final": {
+      "title": "Hanki IPAForge.",
+      "sub": "Ilmainen Windowsille, macOS:lle ja Linuxille. Se pitää itsensä ajan tasalla.",
+      "download": "Lataa <span class=\"ltr\">{version}</span>",
+      "star": "Anna tähti GitHubissa",
+      "discord": "Liity Discordiin",
+      "patreon": "Tue Patreonissa"
+    },
+    "shots": {
+      "install-home": {
+        "alt": "IPAForgen Asennus-sivu: SideStore tai LiveContainer ja SideStore, kanava sekä asennussuunnitelma, jossa näkyvät tällä viikolla jäljellä olevat App ID:t.",
+        "caption": "Valitse SideStore tai LiveContainer ja SideStore ja näe, mitä asennus kuluttaa, ennen kuin mikään muuttuu: tällä viikolla jäljellä olevat App ID:t, ilmaisten sovellusten paikat, varmenne ja tiimi."
+      },
+      "preload": {
+        "alt": "Esilataus-sivu, jolla on katalogin sovelluksia ja valittu .ipa-tiedosto, tarkistettuna ja valmiina asennettavaksi.",
+        "caption": "Lisää sovelluksia katalogista, lähteistä, linkistä tai .ipa-tiedostoista. Jokainen tarkistetaan ensin iPhoneasi vasten, ja sitten ne asennetaan yhdellä ajolla."
+      },
+      "apps": {
+        "alt": "Sovellukset-sivu, jolla on lueteltuna asennetut sovellukset ja se, milloin kukin vanhenee.",
+        "caption": "Jokainen sideloadaamasi sovellus ja milloin se vanhenee. Virkistä, päivitä tai poista se, tai anna IPAForgen virkistää se itse ennen vanhenemista."
+      },
+      "developer": {
+        "alt": "Kehittäjäportaali-sivu: tiimin varmenteet sekä tieto siitä, kuka kunkin teki ja mitkä iPhonen sovellukset se allekirjoittaa.",
+        "caption": "Näe, mitä Apple ID:llesi on tallennettu Applella: varmenteet ja sovellukset, jotka kukin allekirjoittaa, App ID:t ja montako on jäljellä tällä viikolla, iPhonesi profiilit, sovellusryhmät ja rekisteröidyt laitteet. Siivoa pois se, mitä mikään ei käytä."
+      },
+      "repair": {
+        "alt": "Korjaa SideStore tarkistaa SideStoren rivi riviltä.",
+        "caption": "Korjaa SideStore tarkistaa, kuka sen allekirjoitti, sen varmenteen, pariliitostiedoston ja vanhenemisajan, ja korjaa sitten sen, mikä estää sitä virkistymästä itsestään."
+      },
+      "devices": {
+        "alt": "Laitteet-sivu, jolla on iPhonen tarkistuslista.",
+        "caption": "Tarkistuslista jokaiselle laitteelle sen iOS-version mukaan: se, minkä IPAForge näkee, merkitään itsestään, ja se, minkä vain sinä näet iPhonessa, saa oman valintaruudun."
+      },
+      "sidestore-qr": {
+        "alt": "QR-koodi, joka lisää lähteen SideStoreen.",
+        "caption": "Skannaa koodi iPhonellasi lisätäksesi lähteen SideStoreen tai pyytääksesi SideStorea asentamaan sovelluksen itse."
+      }
+    },
+    "downloadFor": "Lataa: {os}"
+  },
+  "install": {
+    "title": "Asenna IPAForge Windowsiin, macOS:ään ja Linuxiin",
+    "description": "Lataa IPAForge, avaa se ensimmäistä kertaa macOS:llä, Windowsilla tai Linuxilla, kytke iPhone ja asenna SideStore.",
+    "kicker": "Asennus",
+    "h1": "IPAForgen asentaminen",
+    "intro": "Lataus, ensimmäinen avaus kussakin järjestelmässä, mitä iPhonesi tarvitsee ja ensimmäinen käyttökerta.",
+    "card": "IPAForge tietokoneellesi",
+    "cardSystems": "Windows, macOS ja Linux",
+    "download": "Lataa",
+    "for": "IPAForge: {os}",
+    "mac": ".dmg Apple siliconille (M1 ja uudemmat)",
+    "windows": ".exe-asennin, joka päivittää itsensä",
+    "linux": "AppImage tai .deb- tai .rpm-paketti",
+    "intel": "Intel-Mac?"
+  },
+  "troubleshooting": {
+    "title": "IPAForgen vianmääritys: jokainen virhe ja miten se korjataan",
+    "description": "Mitä kukin IPAForgen {count} virheestä tarkoittaa ja miten se korjataan: laite, Apple ID, lataukset, allekirjoitus ja asennus.",
+    "kicker": "Vianmääritys",
+    "h1": "Kun jokin epäonnistuu",
+    "intro": "Jokaisella IPAForgen näyttämällä virheellä on koodi. Hae sitä tai näytölläsi näkyviä sanoja nähdäksesi, mitä se tarkoittaa ja miten se korjataan.",
+    "search": "Hae {count} virheestä: koodi kuten apple.app_id_quota tai sanoja kuten “lukittu”",
+    "searchLabel": "Hae virheitä",
+    "filters": "Suodata alueen mukaan",
+    "all": "Kaikki",
+    "count": "{count} virhettä",
+    "countOf": "{shown} / {count} virhettä",
+    "empty": "Mikään virhe ei täsmää. Kokeile vähemmän sanoja tai kysy <a href=\"{discord}\">Discordissa</a>.",
+    "link": "Linkki tähän virheeseen",
+    "areas": {
+      "device": "iPhone tai iPad",
+      "apple": "Apple ID",
+      "catalog": "Lataukset ja lähteet",
+      "app": "Sovellus",
+      "net": "Verkko",
+      "installer": "Asennus",
+      "ipaforge": "IPAForge itse",
+      "other": "Muu"
+    }
+  },
+  "releases": {
+    "title": "IPAForgen julkaisutiedot: mitä jokaisessa versiossa muuttui",
+    "description": "Mitä IPAForgen jokaisessa versiossa muuttui, uusin ensin: uudet ominaisuudet, korjaukset ja lataukset Windowsille, macOS:lle ja Linuxille.",
+    "kicker": "Julkaisutiedot",
+    "h1": "Jokainen versio, uusin ensin",
+    "intro": "Mitä IPAForgen jokaisessa julkaisussa muuttui. Sovellus näyttää samat muutokset kohdassa Mitä uutta.",
+    "latest": "Uusin",
+    "downloads": "Lataukset",
+    "feedSubtitle": "Mitä IPAForgen jokaisessa versiossa muuttui."
+  },
+  "faq": {
+    "title": "IPAForgen UKK: hinta, vaatimukset, Apple ID ja päivitykset",
+    "description": "Lyhyet vastaukset IPAForgesta: mitä se maksaa, mitä tarvitset, varoitukset ensimmäisellä avauksella, salasanasi, päivitykset ja avun saaminen.",
+    "kicker": "UKK",
+    "h1": "Usein kysytyt kysymykset",
+    "intro": "Lyhyet vastaukset, joista jokainen osoittaa sivulle, jolla on tarkemmat tiedot.",
+    "items": [
+      {
+        "q": "Onko IPAForge ilmainen?",
+        "a": "Kyllä. IPAForge on ilmainen ja avoimen lähdekoodin GNU AGPL-3.0 -lisenssillä, ja ilmainen Apple ID riittää sen käyttöön. Jokainen ominaisuus on ilmainen kaikille; jos se säästää aikaasi, voit tukea sitä <a href=\"https://patreon.com/IPAForge\">Patreonissa</a>."
+      },
+      {
+        "q": "Tarvitsenko maksullisen Apple-kehittäjätilin?",
+        "a": "Et. Ilmainen Apple ID toimii Applen rajoitusten puitteissa: 3 sideloadattua sovellusta kerrallaan jokaisella laitteella, 7 päivää allekirjoitusta kohden ja 10 App ID:tä viikossa. IPAForge näyttää jokaisen ennen kuin muuttaa mitään ja virkistää sovelluksesi ennen kuin ne vanhenevat. Maksullinen tili toimii myös, ilman näitä rajoituksia."
+      },
+      {
+        "q": "Miksi macOS tai Windows varoittaa, kun avaan sen?",
+        "a": "IPAForgea ei ole vielä notarisoitu Applella eikä koodiallekirjoitettu Windowsille. <a href=\"/install/#opening-ipaforge-the-first-time\">Asennus</a> näyttää kunkin järjestelmän kertaluonteiset vaiheet. Molemmat tulevat versiossa 1.0."
+      },
+      {
+        "q": "Mitä tarvitsen Windowsissa ja Linuxissa?",
+        "a": "Windowsissa asenna Apple Devices Microsoft Storesta, jotta tietokoneesi voi keskustella iPhonen kanssa. Linuxissa asenna usbmuxd. macOS ei tarvitse mitään ylimääräistä."
+      },
+      {
+        "q": "Mitkä iPhonet ja iPadit toimivat?",
+        "a": "iOS 15 tai uudempi pääsykoodilla. iOS 16:ssa ja uudemmissa kehittäjätilan on oltava päällä; Laitteet-sivun tarkistuslista näyttää miten."
+      },
+      {
+        "q": "Minne Apple ID:n salasanani menee?",
+        "a": "Vain Applelle. Jos valitset tallentaa sen, se pysyy salattuna tietokoneesi järjestelmän avainnipussa."
+      },
+      {
+        "q": "Päivittääkö IPAForge itsensä?",
+        "a": "Kyllä. Se tarkistaa uuden version avattaessa ja asentaa sen vasta, kun sen julkaisuallekirjoitus on tarkistettu. .msi-, .deb- tai .rpm-paketista asennetut kopiot kertovat, kun uusi versio on julkaistu ja mikä tiedosto ladataan. <a href=\"/releases/\">Julkaisutiedot</a> luettelevat jokaisen version."
+      },
+      {
+        "q": "Asennus epäonnistui. Mitä nyt?",
+        "a": "Jokaisella virheellä on koodi ja korjaus suoraan sovelluksessa. <a href=\"/troubleshooting/\">Vianmääritys</a> luettelee jokaisen koodin. Etkö pääse eteenpäin? Kysy <a href=\"https://discord.gg/kGJn7NC5Zf\">Discordissa</a> tai avaa issue GitHubissa lokit liitettyinä (Lokit › Tallenna sovelluksessa)."
+      },
+      {
+        "q": "Onko IPAForge osa SideStorea?",
+        "a": "Ei. IPAForge on itsenäinen projekti, joka asentaa SideStoren ja toimii sen rinnalla. Se ei ole sidoksissa SideStoreen tai Appleen."
+      }
+    ]
+  },
+  "notFound": {
+    "title": "Sivua ei löytynyt · IPAForge",
+    "description": "Tätä sivua ei ole olemassa.",
+    "h1": "Tätä sivua ei ole olemassa",
+    "intro": "Osoite on voinut muuttua. Kaikki sivut löytyvät sivupalkista, tai palaa <a href=\"/\">etusivulle</a>."
+  }
+}
