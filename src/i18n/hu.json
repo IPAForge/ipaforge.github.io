@@ -1,1 +1,274 @@
-{}
+{
+  "language": {
+    "label": "Nyelv",
+    "notTranslated": "Ez a rész még nincs lefordítva, ezért angolul jelenik meg."
+  },
+  "header": {
+    "pages": "Oldalak",
+    "switchTheme": "Téma váltása",
+    "toLight": "Váltás világos módra",
+    "toDark": "Váltás sötét módra"
+  },
+  "nav": {
+    "install": "Telepítés",
+    "troubleshooting": "Hibaelhárítás",
+    "releases": "Kiadási megjegyzések",
+    "faq": "GYIK"
+  },
+  "footer": {
+    "links": "Hivatkozások",
+    "license": "AGPL-3.0 licenc",
+    "downloads": "Letöltések",
+    "report": "Hiba bejelentése",
+    "patreon": "Támogatás a Patreonon",
+    "translate": "Segíts a fordításban"
+  },
+  "docs": {
+    "sidebar": "Dokumentáció",
+    "heading": "Dokumentumok",
+    "onThisPage": "Ezen az oldalon",
+    "page": "Oldal",
+    "madeFrom": "Az IPAForge tárolójában található <code>{source}</code> fájlból készült.",
+    "edit": "Oldal szerkesztése a GitHubon",
+    "report": "Hiba bejelentése"
+  },
+  "meta": {
+    "ogImageAlt": "IPAForge: telepítsd a SideStore-t és a saját alkalmazásaidat iPhone-ra és iPadre Windowsról, macOS-ről és Linuxról.",
+    "feedTitle": "IPAForge kiadások"
+  },
+  "home": {
+    "title": "IPAForge: telepítsd a SideStore-t Windowsról, macOS-ről és Linuxról",
+    "description": "Az IPAForge egy ingyenes, nyílt forráskódú asztali alkalmazás Windowsra, macOS-re és Linuxra, amely ingyenes Apple ID-vel telepíti a SideStore-t és a saját alkalmazásaidat iPhone-ra és iPadre.",
+    "hero": {
+      "whatsNew": "Nézd meg, mi az újdonság",
+      "line1": "Sideloadolj bármelyik gépről.",
+      "line2": "És maradjon is működőképes.",
+      "lede": "Az IPAForge ingyenes Apple ID-vel telepíti a SideStore-t és a saját alkalmazásaidat iPhone-ra és iPadre, Windowsról, macOS-ről vagy Linuxról. Mindent ellenőriz, mielőtt bármit módosítana, és ha valami elromlik, megmondja, hogyan javítsd ki.",
+      "download": "IPAForge letöltése",
+      "github": "Megtekintés a GitHubon",
+      "discord": "Csatlakozz a Discordhoz",
+      "intelQuestion": "Intel Mac?",
+      "intelLink": "Töltsd le az Intel verziót",
+      "openSource": "Ingyenes és nyílt forráskódú (AGPL-3.0)",
+      "systems": "Windows · macOS · Linux"
+    },
+    "showcase": {
+      "label": "Az alkalmazás",
+      "tabs": "Képernyők",
+      "install-home": "SideStore telepítése",
+      "preload": "Alkalmazások előtöltése",
+      "apps": "Alkalmazásaid",
+      "developer": "Fejlesztői portál",
+      "repair": "SideStore javítása",
+      "devices": "Eszköz-ellenőrzőlista",
+      "sidestore-qr": "QR-kódok"
+    },
+    "limits": {
+      "kicker": "Ingyenes Apple ID",
+      "title": "Az Apple korlátai, még mielőtt beléjük ütköznél.",
+      "sub": "Egy ingyenes Apple ID tud sideloadolni, de olyan szabályok között, amelyeket a legtöbb eszköz rád hagy felfedezni. Az IPAForge megszámolja őket helyetted, és megmondja, mennyit használ fel egy telepítés.",
+      "appsUnit": "alkalmazás",
+      "apps": "egyszerre, eszközönként. Az IPAForge megkérdezi, melyiket cserélje le, ha eléred a korlátot.",
+      "daysUnit": "nap",
+      "days": "aláírásonként. Az IPAForge magától megújítja az alkalmazásaidat, mielőtt lejárnának.",
+      "appIdsUnit": "App ID hetente",
+      "appIds": "a telepítés előtt megjelenítve, azzal együtt, hogy mikor szabadul fel a következő."
+    },
+    "features": {
+      "kicker": "Funkciók",
+      "title": "Minden, amire a sideloadinghoz szükség van, egyetlen alkalmazásban.",
+      "sidestore": { "title": "SideStore egy kattintással", "body": "SideStore, vagy LiveContainer a SideStore-ral, Stable vagy Nightly. A párosítási fájlt és a tanúsítványt helyetted elhelyezi." },
+      "preload": { "title": "Alkalmazások előtöltése", "body": "Húzd be a .ipa fájlokat, illessz be egy hivatkozást, vagy böngéssz a katalógusban, a SideStore forrásában és bármelyik AltStore-formátumú forrásban, amit hozzáadsz." },
+      "refresh": { "title": "Alkalmazások, amelyek nem járnak le", "body": "Lásd, mikor jár le az egyes alkalmazások érvényessége. A megújítás úgy működik, mint a SideStore-ban: új profil, amíg a tanúsítványod érvényes, újratelepítés nélkül." },
+      "repair": { "title": "SideStore javítása", "body": "Soronként ellenőrzi, mi akadályozza, hogy a SideStore magától megújuljon, és egy lépésben kijavítja." },
+      "qr": { "title": "QR-kódok a SideStore-hoz", "body": "Adj hozzá forrást a SideStore-hoz az iPhone-odon, vagy telepíttess a SideStore-ral egy alkalmazást egy kód beolvasásával." },
+      "checklist": { "title": "Ellenőrzőlista minden iPhone-hoz", "body": "Megbízás, jelkód, fejlesztői mód, az Apple ID megbízhatóvá tétele, LocalDevVPN: amit az iOS-verziód igényel, útközben pipálva." },
+      "recovery": { "title": "Helyreállítás, nem zsákutca", "body": "Minden hibához tartozik egy képernyő a megfelelő javításokkal, másolható diagnosztikával és előre kitöltött hibajelentéssel." },
+      "progress": { "title": "Élő állapotjelzés", "body": "Minden lépés megmutatja, mit csinál: sebességet és hátralévő időt az alkalmazás küldése közben, az Apple lépéseit és az iOS saját telepítési folyamatát, USB-n vagy Wi-Fi-n." },
+      "logs": { "title": "Megosztható naplók", "body": "Minden lépés, amit az IPAForge megtett, kereséssel és szűrőkkel, fájlba mentve, hogy csatolhasd egy hibajelentéshez." },
+      "accounts": { "title": "Több Apple ID", "body": "Kétlépcsős bejelentkezés kóddal az eszközeiden vagy SMS-ben. A rendszered kulcstartójában tárolva, ingyenes és fizetős csapatok, gyors váltással, ha az Apple letilt egyet egy eszközön." },
+      "anisette": { "title": "Anisette-kiszolgálók a te módodra", "body": "Az IPAForge magától kiválaszt egy működő kiszolgálót a SideStore listájából, tartalékkal. Vagy válassz egyet, adj hozzá sajátot, és teszteld mindegyiket." },
+      "updates": { "title": "Önmagát frissíti", "body": "Az új verzió az IPAForge megnyitásakor települ, miután a kiadás aláírása hitelesnek bizonyult, az Újdonságok pedig megmutatja, mi változott." },
+      "languages": { "title": "A te nyelved, a te megjelenésed", "body": "{count} nyelv, jobbról balra írók is, és hat színtéma világos és sötét módban." }
+    },
+    "how": {
+      "kicker": "Hogyan működik",
+      "title": "Három lépés a SideStore-ig.",
+      "step": "{number}. lépés",
+      "plug": { "title": "Csatlakoztasd az iPhone-odat", "body": "Oldd fel, és koppints a Megbízás gombra. Az ellenőrzőlista megmutatja, mi másra van még szüksége az iOS-verziódnak, például a fejlesztői módra." },
+      "signIn": { "title": "Jelentkezz be az Apple ID-ddel", "body": "Egy ingyenes fiók is megfelel. A jelszavad csak az Apple-hez jut el, a mentett Apple ID-k pedig a rendszered kulcstartójában maradnak." },
+      "install": { "title": "Telepítés", "body": "Az IPAForge aláírja a SideStore-t, elhelyezi a párosítási fájlját és a tanúsítványát, majd telepíti, és közben minden lépést megmutat." }
+    },
+    "open": {
+      "kicker": "Nyitottságra tervezve",
+      "title": "Minden sort elolvashatsz, és minden letöltést ellenőrizhetsz.",
+      "typescript": "<b>Csupa TypeScript, zárt segédprogramok nélkül.</b> A kódaláírás, az eszközzel való kommunikáció és az Apple-be való bejelentkezés a nulláról íródott, és olvasható.",
+      "signs": "<b>Úgy ír alá, mint az Apple.</b> Az aláíró kimenete bájtról bájtra megegyezik az Apple saját <span class=\"mono\">codesign</span> eszközével a tesztmintákon, és az Apple ellenőrzője elfogadja.",
+      "signed": "<b>Aláírt kiadások.</b> Minden kiadás minden fájlját Sigstore-aláírás látja el a kiadási munkafolyamatból, és az IPAForge ellenőrzi, mielőtt telepítene egy frissítést.",
+      "license": "<b>AGPL-3.0, és nyitott marad.</b> Szabadon használható, tanulmányozható, módosítható és megosztható, és minden, ami belőle készül, szintén nyílt forráskódú marad.",
+      "terminalLabel": "Letöltés ellenőrzése a cosignnal",
+      "checkYourself": "# ellenőrizz egy letöltést magad",
+      "appLogs": "# amit az alkalmazás naplóz, mielőtt egy frissítés települ"
+    },
+    "roadmap": {
+      "kicker": "Útiterv",
+      "title": "Merre tart az IPAForge.",
+      "done": "Kész",
+      "started": "Elkezdve",
+      "next": "Következő",
+      "planned": "Tervezett",
+      "engine": { "title": "A motor és az alkalmazás", "body": "Aláíró, eszközréteg, bejelentkezés az Apple-be, fejlesztői szolgáltatások, a telepítő és a felület." },
+      "guide": { "title": "Vezetett első indítás", "body": "Beállítási útmutató az IPAForge első megnyitásakor, és egy bemutató minden oldalról." },
+      "install": { "title": "Telepítés és előtöltés", "body": "SideStore egy kattintással, alkalmazásforrások, az Alkalmazások oldal, SideStore javítása, QR-kódok, az ellenőrzőlista." },
+      "desktop": { "title": "Asztali alkalmazás", "body": "Telepítők Windowsra, macOS-re és Linuxra, aláírt kiadások és automatikus frissítések." },
+      "management": { "title": "Kezelőeszközök", "body": "A Fejlesztői portál oldal: a csapatod tanúsítványai és az általuk aláírt alkalmazások, App ID-k, profilok, alkalmazáscsoportok és eszközök. Párosítási fájlok alkalmazásonként, egy helyen." },
+      "wireless": { "title": "Vezeték nélküli és távoli párosítás", "body": "Az iOS 17.4+ távoli párosítási fájlja a SideStore-hoz, Wi-Fi usbmuxd nélkül, az iOS 17.4+ eszközalagút, valamint a kódjukkal párosított Apple TV és Vision Pro. Következik: telepítés Apple TV-re és Vision Pro-ra." },
+      "release": { "title": "1.0", "body": "Windows kódaláírás és Apple-hitelesítés (notarizálás), további nyelvek, biztonsági felülvizsgálat és az aláíró az npm-en." }
+    },
+    "faq": {
+      "kicker": "GYIK",
+      "title": "Jó tudni.",
+      "all": "Az összes kérdés"
+    },
+    "final": {
+      "title": "Szerezd meg az IPAForge-ot.",
+      "sub": "Ingyenes Windowsra, macOS-re és Linuxra. Magától naprakész marad.",
+      "download": "<span class=\"ltr\">{version}</span> letöltése",
+      "star": "Csillagozás a GitHubon",
+      "discord": "Csatlakozz a Discordhoz",
+      "patreon": "Támogatás a Patreonon"
+    },
+    "shots": {
+      "install-home": {
+        "alt": "Az IPAForge Telepítés oldala: SideStore vagy LiveContainer a SideStore-ral, a csatorna, és a telepítési terv a héten még elérhető App ID-kkel.",
+        "caption": "Válaszd a SideStore-t vagy a LiveContainert a SideStore-ral, és nézd meg, mit használ fel a telepítés, mielőtt bármi megváltozna: a héten még elérhető App ID-k, szabad ingyenes alkalmazáshelyek, a tanúsítvány és a csapat."
+      },
+      "preload": {
+        "alt": "Az Előtöltés oldal katalógusbeli alkalmazásokkal és egy kiválasztott .ipa fájllal, ellenőrizve és telepítésre készen.",
+        "caption": "Adj hozzá alkalmazásokat a katalógusból, forrásokból, hivatkozásról vagy .ipa fájlokból. Mindegyiket előbb ellenőrzi az iPhone-odhoz képest, aztán egy menetben települnek."
+      },
+      "apps": {
+        "alt": "Az Alkalmazások oldal a telepített alkalmazásokkal és azzal, hogy mikor jár le mindegyik.",
+        "caption": "Minden sideloadolt alkalmazásod és az, hogy mikor jár le. Újítsd meg, frissítsd vagy távolítsd el, vagy hagyd, hogy az IPAForge magától megújítsa, mielőtt lejár."
+      },
+      "developer": {
+        "alt": "A Fejlesztői portál oldal: a csapat tanúsítványai, azzal, hogy ki készítette őket, és az iPhone-on mely alkalmazásokat írják alá.",
+        "caption": "Nézd meg, mit tart az Apple-nél az Apple ID-d: tanúsítványokat és az általuk aláírt alkalmazásokat, App ID-ket és azt, hogy a héten mennyi maradt, az iPhone-odon lévő profilokat, alkalmazáscsoportokat és regisztrált eszközöket. Takarítsd ki, amit semmi sem használ."
+      },
+      "repair": {
+        "alt": "A SideStore javítása soronként ellenőrzi a SideStore-t.",
+        "caption": "A SideStore javítása ellenőrzi, ki írta alá, mi a tanúsítványa, a párosítási fájlja és mikor jár le, majd kijavítja, ami megakadályozza, hogy magától megújuljon."
+      },
+      "devices": {
+        "alt": "Az Eszközök oldal egy iPhone ellenőrzőlistájával.",
+        "caption": "Ellenőrzőlista minden eszközhöz, az iOS-verziójának megfelelően: amit az IPAForge lát, az magától kipipálódik, amit csak te látsz az iPhone-on, ahhoz jelölőnégyzet tartozik."
+      },
+      "sidestore-qr": {
+        "alt": "QR-kód, amely forrást ad hozzá a SideStore-hoz.",
+        "caption": "Olvass be egy kódot az iPhone-oddal, hogy forrást adj hozzá a SideStore-hoz, vagy hogy a SideStore maga telepítsen egy alkalmazást."
+      }
+    },
+    "downloadFor": "Letöltés: {os}"
+  },
+  "install": {
+    "title": "Az IPAForge telepítése Windowsra, macOS-re és Linuxra",
+    "description": "Töltsd le az IPAForge-ot, nyisd meg először macOS-en, Windowson vagy Linuxon, csatlakoztasd az iPhone-odat, és telepítsd a SideStore-t.",
+    "kicker": "Telepítés",
+    "h1": "Az IPAForge telepítése",
+    "intro": "Letöltés, az első megnyitás minden rendszeren, mire van szüksége az iPhone-odnak, és az első indítás.",
+    "card": "IPAForge a számítógépedre",
+    "cardSystems": "Windows, macOS és Linux",
+    "download": "Letöltés",
+    "for": "IPAForge: {os}",
+    "mac": "A .dmg Apple silicon gépekhez (M1 és újabb)",
+    "windows": "A .exe telepítő, amely magától frissül",
+    "linux": "Az AppImage, vagy egy .deb vagy .rpm csomag",
+    "intel": "Intel Mac?"
+  },
+  "troubleshooting": {
+    "title": "IPAForge hibaelhárítás: minden hiba és a javításuk",
+    "description": "Mit jelent az IPAForge mind a(z) {count} hibája, és hogyan javítható: eszköz, Apple ID, letöltések, aláírás és telepítés.",
+    "kicker": "Hibaelhárítás",
+    "h1": "Amikor valami elromlik",
+    "intro": "Az IPAForge minden hibájának van kódja. Keresd meg a kódot vagy a képernyőn látott szavakat, hogy megtudd, mit jelent, és hogyan javítható.",
+    "search": "Keresés {count} hiba között: egy kód, például apple.app_id_quota, vagy szavak, például „zárolt”",
+    "searchLabel": "Hibák keresése",
+    "filters": "Szűrés terület szerint",
+    "all": "Mind",
+    "count": "{count} hiba",
+    "countOf": "{shown} / {count} hiba",
+    "empty": "Egy hiba sem egyezik. Próbálj kevesebb szót, vagy kérdezz a <a href=\"{discord}\">Discordon</a>.",
+    "link": "Hivatkozás erre a hibára",
+    "areas": {
+      "device": "iPhone vagy iPad",
+      "apple": "Apple ID",
+      "catalog": "Letöltések és források",
+      "app": "Az alkalmazás",
+      "net": "Hálózat",
+      "installer": "Telepítés",
+      "ipaforge": "Maga az IPAForge",
+      "other": "Egyéb"
+    }
+  },
+  "releases": {
+    "title": "IPAForge kiadási megjegyzések: mi változott az egyes verziókban",
+    "description": "Mi változott az IPAForge egyes verzióiban, a legújabbal kezdve: új funkciók, javítások és letöltések Windowsra, macOS-re és Linuxra.",
+    "kicker": "Kiadási megjegyzések",
+    "h1": "Minden verzió, a legújabbal kezdve",
+    "intro": "Mi változott az IPAForge egyes kiadásaiban. Az alkalmazás ugyanezeket a változásokat az Újdonságok részben mutatja.",
+    "latest": "Legújabb",
+    "downloads": "Letöltések",
+    "feedSubtitle": "Mi változott az IPAForge egyes verzióiban."
+  },
+  "faq": {
+    "title": "IPAForge GYIK: költség, követelmények, Apple ID és frissítések",
+    "description": "Rövid válaszok az IPAForge-ról: mibe kerül, mi kell hozzá, az első megnyitáskor kapott figyelmeztetések, a jelszavad, a frissítések és a segítségkérés.",
+    "kicker": "GYIK",
+    "h1": "Amit az emberek kérdeznek",
+    "intro": "Rövid válaszok, mindegyik a részletes oldalra mutat.",
+    "items": [
+      {
+        "q": "Ingyenes az IPAForge?",
+        "a": "Igen. Az IPAForge ingyenes és nyílt forráskódú a GNU AGPL-3.0 alatt, a használatához pedig elég egy ingyenes Apple ID. Minden funkció mindenkinek ingyenes; ha időt spórol neked, támogathatod a <a href=\"https://patreon.com/IPAForge\">Patreonon</a>."
+      },
+      {
+        "q": "Kell fizetős Apple fejlesztői fiók?",
+        "a": "Nem. Egy ingyenes Apple ID működik, az Apple korlátain belül: egyszerre 3 sideloadolt alkalmazás eszközönként, 7 nap aláírásonként és 10 App ID hetente. Az IPAForge mindegyiket megmutatja, mielőtt bármit módosítana, és megújítja az alkalmazásaidat, mielőtt lejárnának. A fizetős fiók is működik, ezek a korlátok nélkül."
+      },
+      {
+        "q": "Miért figyelmeztet a macOS vagy a Windows, amikor megnyitom?",
+        "a": "Az IPAForge-ot az Apple még nem notarizálta, és Windowsra sincs kódaláírva. A <a href=\"/install/#opening-ipaforge-the-first-time\">Telepítés</a> oldal megmutatja az egyszeri lépéseket minden rendszerhez. Mindkettő az 1.0-val érkezik."
+      },
+      {
+        "q": "Mire van szükségem Windowson és Linuxon?",
+        "a": "Windowson telepítsd az Apple Devices alkalmazást a Microsoft Store-ból, hogy a számítógéped kommunikálni tudjon az iPhone-nal. Linuxon telepítsd az usbmuxd-t. A macOS-nek nincs szüksége semmi extrára."
+      },
+      {
+        "q": "Mely iPhone-ok és iPadek működnek?",
+        "a": "iOS 15 vagy újabb, jelkóddal. iOS 16-on és újabbon a fejlesztői módnak bekapcsolva kell lennie; az Eszközök oldal ellenőrzőlistája megmutatja, hogyan."
+      },
+      {
+        "q": "Hová kerül az Apple ID jelszavam?",
+        "a": "Csak az Apple-hez. Ha úgy döntesz, hogy elmented, titkosítva marad a számítógéped rendszerkulcstartójában."
+      },
+      {
+        "q": "Frissíti magát az IPAForge?",
+        "a": "Igen. Megnyitáskor megnézi, van-e új verzió, és csak azután telepíti, hogy a kiadás aláírása hitelesnek bizonyult. A .msi, .deb vagy .rpm csomagból telepített példányok jelzik, ha megjelent egy új verzió, és hogy melyik fájlt kell letölteni. A <a href=\"/releases/\">Kiadási megjegyzések</a> minden verziót felsorolnak."
+      },
+      {
+        "q": "Egy telepítés sikertelen volt. Most mi legyen?",
+        "a": "Minden hibának van kódja és javítása, közvetlenül az alkalmazásban. A <a href=\"/troubleshooting/\">Hibaelhárítás</a> minden kódot felsorol. Még mindig elakadtál? Kérdezz a <a href=\"https://discord.gg/kGJn7NC5Zf\">Discordon</a>, vagy nyiss egy issue-t a GitHubon a naplókkal csatolva (Naplók › Mentés az alkalmazásban)."
+      },
+      {
+        "q": "Az IPAForge a SideStore része?",
+        "a": "Nem. Az IPAForge egy független projekt, amely telepíti a SideStore-t, és mellette működik. Nem áll kapcsolatban sem a SideStore-ral, sem az Apple-lel."
+      }
+    ]
+  },
+  "notFound": {
+    "title": "Az oldal nem található · IPAForge",
+    "description": "Ez az oldal nem létezik.",
+    "h1": "Ez az oldal nem létezik",
+    "intro": "A cím talán megváltozott. Az összes oldal az oldalsávban van, vagy menj vissza a <a href=\"/\">főoldalra</a>."
+  }
+}
