@@ -36,3 +36,23 @@ window.fillString = (text, values) => String(text ?? '').replace(/\{(\w+)\}/g, (
   label()
   if (root.dataset.theme) themeColor()
 })()
+
+// The language menu is a <details>, which stays open until its summary is clicked again. Close it on a click or tap
+// outside it, on Escape, and when focus leaves it.
+;(() => {
+  const menu = document.querySelector('.lang-menu')
+  if (!menu) return
+  const close = () => menu.removeAttribute('open')
+
+  document.addEventListener('pointerdown', (event) => {
+    if (menu.open && !menu.contains(event.target)) close()
+  })
+  menu.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape' || !menu.open) return
+    close()
+    menu.querySelector('summary')?.focus()
+  })
+  menu.addEventListener('focusout', (event) => {
+    if (menu.open && event.relatedTarget && !menu.contains(event.relatedTarget)) close()
+  })
+})()
