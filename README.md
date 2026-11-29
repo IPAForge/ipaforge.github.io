@@ -9,7 +9,7 @@ Live at **https://ipaforge.com**.
 | Page | Made from |
 |---|---|
 | `/` | `src/pages/home.html`, by hand |
-| `/install/` | `docs/installing.md` in IPAForge/ipaforge, or its translation in `docs/i18n/<lang>/installing.md` |
+| `/install/` | `docs/installing.md` in IPAForge/ipaforge; a language's own guide is `src/guides/<lang>/installing.md` here |
 | `/troubleshooting/` | every error the app shows, from the app's own locale files (`packages/ui/src/locales/<lang>.json`) in IPAForge/ipaforge |
 | `/releases/` | `docs/releases/*.md` in IPAForge/ipaforge, with the dates from its GitHub releases |
 | `/faq/` | `faq.items` in `src/i18n/<lang>.json` (the landing page shows its first questions) |
@@ -20,7 +20,7 @@ Every language with a file in `src/i18n/` gets every page: English at the root, 
 
 - `src/i18n/en.json` is the source: every string the pages and their scripts show. A string another language doesn't have yet falls back to English.
 - Troubleshooting uses the app's own translations of its errors, so a language the app has needs nothing more there.
-- Install uses the app's translated guide (`docs/i18n/<lang>/installing.md`) where there is one; its headings take the English page's anchors in order, so links to a section work in every language. The release notes are written in English. A page or a release shown in English says so.
+- Install is the app's English guide (`docs/installing.md`), or a language's own, `src/guides/<lang>/installing.md`: write its links as if the file sat in `docs/i18n/<lang>/` of the app (`../../device.md`). Its headings take the English page's anchors in order, so links to a section work in every language.
 - `src/pages/home.html` holds the landing page's markup, with `{{key}}` where a string goes.
 - Each page names its other languages for search engines (`hreflang`, and in `sitemap.xml`), and the top bar has a menu to switch.
 
