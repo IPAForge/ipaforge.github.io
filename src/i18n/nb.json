@@ -122,7 +122,7 @@
       "install": { "title": "Installer og forhåndslast", "body": "SideStore med ett klikk, appkilder, Apper-siden, Reparer SideStore, QR-koder, sjekklisten." },
       "desktop": { "title": "Skrivebordsapp", "body": "Installasjonsprogrammer for Windows, macOS og Linux, signerte utgivelser og automatiske oppdateringer." },
       "management": { "title": "Administrasjonsverktøy", "body": "Utviklerportal-siden: teamets sertifikater og appene hvert av dem signerer, App-ID-er, profiler, appgrupper og enheter. Paringsfiler per app, på ett sted." },
-      "wireless": { "title": "Trådløs og ekstern paring", "body": "Den eksterne paringsfilen for iOS 17.4+ til SideStore, Wi-Fi uten usbmuxd, enhetstunnelen for iOS 17.4+, og Apple TV og Vision Pro paret med koden sin. Neste: installasjon på Apple TV og Vision Pro." },
+      "wireless": { "title": "Trådløs og ekstern paring", "body": "Den eksterne paringsfilen for iOS 17.4+ til SideStore, Wi-Fi uten usbmuxd, enhetstunnelen for iOS 17.4+, Apple TV og Vision Pro paret med koden sin, og installasjon på dem (ennå ikke testet på en ekte Apple TV eller Vision Pro)." },
       "release": { "title": "1.0", "body": "Kodesignering for Windows og Apple-notarisering, flere språk, en sikkerhetsgjennomgang og signereren på npm." }
     },
     "faq": {

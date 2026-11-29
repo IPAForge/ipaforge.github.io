@@ -122,7 +122,7 @@
       "install": { "title": "インストールとプリロード", "body": "ワンクリックで SideStore、アプリソース、「アプリ」ページ、SideStore の修復、QR コード、チェックリスト。" },
       "desktop": { "title": "デスクトップアプリ", "body": "Windows、macOS、Linux 向けのインストーラー、署名付きリリース、自動アップデート。" },
       "management": { "title": "管理ツール", "body": "「デベロッパーポータル」ページ：チームの証明書とそれぞれが署名したアプリ、App ID、プロファイル、App Group、デバイス。アプリごとのペアリングファイルも 1 か所で。" },
-      "wireless": { "title": "ワイヤレスとリモートペアリング", "body": "SideStore 用の iOS 17.4 以降のリモートペアリングファイル、usbmuxd を使わない Wi-Fi 接続、iOS 17.4 以降のデバイストンネル、コードによる Apple TV と Vision Pro のペアリング。次は Apple TV と Vision Pro へのインストールです。" },
+      "wireless": { "title": "ワイヤレスとリモートペアリング", "body": "SideStore 用の iOS 17.4 以降のリモートペアリングファイル、usbmuxd を使わない Wi-Fi 接続、iOS 17.4 以降のデバイストンネル、コードによる Apple TV と Vision Pro のペアリング、そしてそれらへのインストール(実機の Apple TV と Vision Pro ではまだ未検証です)。" },
       "release": { "title": "1.0", "body": "Windows のコード署名と Apple の公証、対応言語の追加、セキュリティレビュー、署名機能の npm 公開。" }
     },
     "faq": {

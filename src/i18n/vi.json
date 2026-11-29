@@ -122,7 +122,7 @@
       "install": { "title": "Cài đặt và tải trước", "body": "SideStore một cú nhấp, nguồn ứng dụng, trang Ứng dụng, Sửa chữa SideStore, mã QR, danh sách kiểm tra." },
       "desktop": { "title": "Ứng dụng máy tính", "body": "Trình cài đặt cho Windows, macOS và Linux, bản phát hành có chữ ký và cập nhật tự động." },
       "management": { "title": "Công cụ quản lý", "body": "Trang Cổng nhà phát triển: chứng chỉ của nhóm bạn và các ứng dụng mà mỗi chứng chỉ ký, App ID, hồ sơ, nhóm ứng dụng và thiết bị. Tệp ghép nối theo từng ứng dụng, gói gọn một chỗ." },
-      "wireless": { "title": "Ghép nối không dây và từ xa", "body": "Tệp ghép nối từ xa iOS 17.4+ cho SideStore, Wi-Fi không cần usbmuxd, đường hầm thiết bị iOS 17.4+, và Apple TV cùng Vision Pro được ghép nối bằng mã. Tiếp theo: cài đặt lên Apple TV và Vision Pro." },
+      "wireless": { "title": "Ghép nối không dây và từ xa", "body": "Tệp ghép nối từ xa iOS 17.4+ cho SideStore, Wi-Fi không cần usbmuxd, đường hầm thiết bị iOS 17.4+, Apple TV cùng Vision Pro được ghép nối bằng mã, và việc cài đặt lên chúng (chưa thử trên Apple TV hoặc Vision Pro thật)." },
       "release": { "title": "1.0", "body": "Ký mã cho Windows và công chứng của Apple, thêm ngôn ngữ, đánh giá bảo mật, và trình ký trên npm." }
     },
     "faq": {

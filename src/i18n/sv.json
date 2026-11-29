@@ -122,7 +122,7 @@
       "install": { "title": "Installera och förladda", "body": "SideStore med ett klick, appkällor, sidan Appar, Reparera SideStore, QR-koder, checklistan." },
       "desktop": { "title": "Skrivbordsapp", "body": "Installationsprogram för Windows, macOS och Linux, signerade versioner och automatiska uppdateringar." },
       "management": { "title": "Hanteringsverktyg", "body": "Sidan Developer Portal: ditt teams certifikat och de appar som varje certifikat signerar, App ID:n, profiler, appgrupper och enheter. Ihopparningsfiler per app, på ett ställe." },
-      "wireless": { "title": "Trådlös och fjärrihopparning", "body": "Fjärrihopparningsfilen för iOS 17.4+ till SideStore, Wi-Fi utan usbmuxd, enhetstunneln för iOS 17.4+ samt Apple TV och Vision Pro ihopparade med sin kod. Nästa: installation på Apple TV och Vision Pro." },
+      "wireless": { "title": "Trådlös och fjärrihopparning", "body": "Fjärrihopparningsfilen för iOS 17.4+ till SideStore, Wi-Fi utan usbmuxd, enhetstunneln för iOS 17.4+, Apple TV och Vision Pro ihopparade med sin kod samt installation på dem (ännu inte testat på en riktig Apple TV eller Vision Pro)." },
       "release": { "title": "1.0", "body": "Kodsignering för Windows och Apples notarisering, fler språk, en säkerhetsgranskning och signeraren på npm." }
     },
     "faq": {

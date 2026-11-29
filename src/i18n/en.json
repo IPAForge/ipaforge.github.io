@@ -122,7 +122,7 @@
       "install": { "title": "Install and preload", "body": "One-click SideStore, app sources, the Apps page, Repair SideStore, QR codes, the checklist." },
       "desktop": { "title": "Desktop app", "body": "Installers for Windows, macOS and Linux, signed releases, and automatic updates." },
       "management": { "title": "Management tools", "body": "The Developer Portal page: your team's certificates and the apps each one signs, App IDs, profiles, app groups and devices. Pairing files per app, in one place." },
-      "wireless": { "title": "Wireless and remote pairing", "body": "The iOS 17.4+ remote pairing file for SideStore, Wi-Fi without usbmuxd, the iOS 17.4+ device tunnel, and Apple TV and Vision Pro paired by their code. Next: installing to Apple TV and Vision Pro." },
+      "wireless": { "title": "Wireless and remote pairing", "body": "The iOS 17.4+ remote pairing file for SideStore, Wi-Fi without usbmuxd, the iOS 17.4+ device tunnel, Apple TV and Vision Pro paired by their code, and installing to them (not yet tested on a real Apple TV or Vision Pro)." },
       "release": { "title": "1.0", "body": "Windows code signing and Apple notarisation, more languages, a security review, and the signer on npm." }
     },
     "faq": {

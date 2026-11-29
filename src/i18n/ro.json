@@ -122,7 +122,7 @@
       "install": { "title": "Instalare și preîncărcare", "body": "SideStore dintr-un clic, surse de aplicații, pagina Aplicații, Repară SideStore, coduri QR, lista de pași." },
       "desktop": { "title": "Aplicația desktop", "body": "Instalatoare pentru Windows, macOS și Linux, versiuni semnate și actualizări automate." },
       "management": { "title": "Unelte de gestionare", "body": "Pagina Portal pentru dezvoltatori: certificatele echipei și aplicațiile semnate de fiecare, App ID-uri, profiluri, grupuri de aplicații și dispozitive. Fișiere de asociere pentru fiecare aplicație, într-un singur loc." },
-      "wireless": { "title": "Asociere fără fir și la distanță", "body": "Fișierul de asociere la distanță pentru SideStore pe iOS 17.4+, Wi-Fi fără usbmuxd, tunelul către dispozitiv pe iOS 17.4+ și Apple TV și Vision Pro asociate prin cod. Urmează: instalarea pe Apple TV și Vision Pro." },
+      "wireless": { "title": "Asociere fără fir și la distanță", "body": "Fișierul de asociere la distanță pentru SideStore pe iOS 17.4+, Wi-Fi fără usbmuxd, tunelul către dispozitiv pe iOS 17.4+, Apple TV și Vision Pro asociate prin cod și instalarea pe ele (încă netestată pe un Apple TV sau Vision Pro real)." },
       "release": { "title": "1.0", "body": "Semnarea codului pentru Windows și notarizarea Apple, mai multe limbi, un audit de securitate și semnătorul publicat pe npm." }
     },
     "faq": {

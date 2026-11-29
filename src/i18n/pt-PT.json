@@ -122,7 +122,7 @@
       "install": { "title": "Instalar e pré-carregar", "body": "SideStore com um clique, fontes de apps, a página Apps, Reparar o SideStore, códigos QR, a lista de verificação." },
       "desktop": { "title": "Aplicação de computador", "body": "Instaladores para Windows, macOS e Linux, versões assinadas e atualizações automáticas." },
       "management": { "title": "Ferramentas de gestão", "body": "A página Portal do Programador: os certificados da sua equipa e as apps que cada um assina, App IDs, perfis, grupos de apps e dispositivos. Ficheiros de emparelhamento por app, num só lugar." },
-      "wireless": { "title": "Emparelhamento sem fios e remoto", "body": "O ficheiro de emparelhamento remoto do iOS 17.4+ para o SideStore, Wi-Fi sem usbmuxd, o túnel de dispositivo do iOS 17.4+, e Apple TV e Vision Pro emparelhados pelo seu código. A seguir: instalar na Apple TV e no Vision Pro." },
+      "wireless": { "title": "Emparelhamento sem fios e remoto", "body": "O ficheiro de emparelhamento remoto do iOS 17.4+ para o SideStore, Wi-Fi sem usbmuxd, o túnel de dispositivo do iOS 17.4+, Apple TV e Vision Pro emparelhados pelo seu código, e a instalação neles (ainda não testado numa Apple TV nem num Vision Pro reais)." },
       "release": { "title": "1.0", "body": "Assinatura de código para Windows e notarização da Apple, mais idiomas, uma revisão de segurança e o assinador no npm." }
     },
     "faq": {

@@ -122,7 +122,7 @@
       "install": { "title": "Installazione e precaricamento", "body": "SideStore con un clic, sorgenti di app, la pagina App, Ripara SideStore, codici QR, la lista di controllo." },
       "desktop": { "title": "App desktop", "body": "Installer per Windows, macOS e Linux, rilasci firmati e aggiornamenti automatici." },
       "management": { "title": "Strumenti di gestione", "body": "La pagina Portale sviluppatori: i certificati del tuo team e le app che ciascuno firma, App ID, profili, gruppi di app e dispositivi. File di associazione per app, in un unico posto." },
-      "wireless": { "title": "Associazione wireless e remota", "body": "Il file di associazione remota iOS 17.4+ per SideStore, Wi-Fi senza usbmuxd, il tunnel del dispositivo iOS 17.4+ e Apple TV e Vision Pro associati con il loro codice. Prossimo: installazione su Apple TV e Vision Pro." },
+      "wireless": { "title": "Associazione wireless e remota", "body": "Il file di associazione remota iOS 17.4+ per SideStore, Wi-Fi senza usbmuxd, il tunnel del dispositivo iOS 17.4+, Apple TV e Vision Pro associati con il loro codice, e l’installazione su di essi (non ancora testata su un vero Apple TV o Vision Pro)." },
       "release": { "title": "1.0", "body": "Firma del codice per Windows e notarizzazione Apple, più lingue, una revisione di sicurezza e il firmatario su npm." }
     },
     "faq": {

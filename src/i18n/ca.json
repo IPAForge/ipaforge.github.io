@@ -122,7 +122,7 @@
       "install": { "title": "Instal·la i precarrega", "body": "SideStore amb un clic, fonts d’apps, la pàgina Apps, Repara SideStore, codis QR, la llista de comprovació." },
       "desktop": { "title": "Aplicació d’escriptori", "body": "Instal·ladors per a Windows, macOS i Linux, versions signades i actualitzacions automàtiques." },
       "management": { "title": "Eines de gestió", "body": "La pàgina del Portal de desenvolupadors: els certificats del teu equip i les apps que signa cadascun, App ID, perfils, grups d’apps i dispositius. Fitxers de vinculació per app, en un sol lloc." },
-      "wireless": { "title": "Vinculació sense fil i remota", "body": "El fitxer de vinculació remota d’iOS 17.4+ per a SideStore, Wi-Fi sense usbmuxd, el túnel de dispositiu d’iOS 17.4+ i l’Apple TV i el Vision Pro vinculats pel seu codi. Properament: instal·lar a l’Apple TV i al Vision Pro." },
+      "wireless": { "title": "Vinculació sense fil i remota", "body": "El fitxer de vinculació remota d’iOS 17.4+ per a SideStore, Wi-Fi sense usbmuxd, el túnel de dispositiu d’iOS 17.4+, l’Apple TV i el Vision Pro vinculats pel seu codi, i la instal·lació en aquests dispositius (encara no s’ha provat en un Apple TV ni en un Vision Pro reals)." },
       "release": { "title": "1.0", "body": "Signatura de codi per a Windows i notarització d’Apple, més idiomes, una revisió de seguretat i el signador a npm." }
     },
     "faq": {

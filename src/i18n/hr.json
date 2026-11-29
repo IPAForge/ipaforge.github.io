@@ -122,7 +122,7 @@
       "install": { "title": "Instalacija i predinstalacija", "body": "SideStore jednim klikom, izvori aplikacija, stranica Aplikacije, Popravi SideStore, QR kodovi, popis provjere." },
       "desktop": { "title": "Desktop aplikacija", "body": "Instalacijski paketi za Windows, macOS i Linux, potpisana izdanja i automatska ažuriranja." },
       "management": { "title": "Alati za upravljanje", "body": "Stranica Portal za razvojne programere: certifikati tvog tima i aplikacije koje svaki potpisuje, App ID-ovi, profili, grupe aplikacija i uređaji. Datoteke za uparivanje po aplikaciji, na jednom mjestu." },
-      "wireless": { "title": "Bežično i udaljeno uparivanje", "body": "Datoteka za udaljeno uparivanje za iOS 17.4+ za SideStore, Wi-Fi bez usbmuxd-a, tunel uređaja za iOS 17.4+ te Apple TV i Vision Pro uparen svojim kodom. Sljedeće: instalacija na Apple TV i Vision Pro." },
+      "wireless": { "title": "Bežično i udaljeno uparivanje", "body": "Datoteka za udaljeno uparivanje za iOS 17.4+ za SideStore, Wi-Fi bez usbmuxd-a, tunel uređaja za iOS 17.4+, Apple TV i Vision Pro upareni svojim kodom te instalacija na njih (još nije testirano na pravom Apple TV-u ili Vision Pro-u)." },
       "release": { "title": "1.0", "body": "Potpisivanje koda za Windows i Appleova notarizacija, više jezika, sigurnosni pregled i potpisivač na npm-u." }
     },
     "faq": {

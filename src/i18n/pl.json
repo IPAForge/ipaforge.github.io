@@ -122,7 +122,7 @@
       "install": { "title": "Instalacja i preload", "body": "SideStore jednym kliknięciem, źródła aplikacji, strona Aplikacje, Naprawa SideStore, kody QR, lista kontrolna." },
       "desktop": { "title": "Aplikacja desktopowa", "body": "Instalatory dla Windows, macOS i Linuksa, podpisane wydania i automatyczne aktualizacje." },
       "management": { "title": "Narzędzia zarządzania", "body": "Strona Portal dewelopera: certyfikaty Twojego zespołu i aplikacje, które każdy z nich podpisuje, App ID, profile, grupy aplikacji i urządzenia. Pliki parowania dla każdej aplikacji w jednym miejscu." },
-      "wireless": { "title": "Parowanie bezprzewodowe i zdalne", "body": "Zdalny plik parowania dla iOS 17.4+ dla SideStore, Wi-Fi bez usbmuxd, tunel urządzenia dla iOS 17.4+ oraz Apple TV i Vision Pro sparowane kodem. Dalej: instalacja na Apple TV i Vision Pro." },
+      "wireless": { "title": "Parowanie bezprzewodowe i zdalne", "body": "Zdalny plik parowania dla iOS 17.4+ dla SideStore, Wi-Fi bez usbmuxd, tunel urządzenia dla iOS 17.4+, Apple TV i Vision Pro sparowane kodem oraz instalacja na nich (jeszcze nie przetestowano na prawdziwym Apple TV ani Vision Pro)." },
       "release": { "title": "1.0", "body": "Podpisywanie kodu dla Windows i notaryzacja Apple, więcej języków, przegląd bezpieczeństwa i podpisujący w npm." }
     },
     "faq": {

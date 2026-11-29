@@ -122,7 +122,7 @@
       "install": { "title": "Installeren en vooraf laden", "body": "SideStore met één klik, appbronnen, de pagina Apps, SideStore herstellen, QR-codes, de checklist." },
       "desktop": { "title": "Desktop-app", "body": "Installatieprogramma's voor Windows, macOS en Linux, ondertekende releases en automatische updates." },
       "management": { "title": "Beheertools", "body": "De pagina Ontwikkelaarsportaal: de certificaten van je team en de apps die elk certificaat ondertekent, App ID's, profielen, appgroepen en apparaten. Koppelbestanden per app, op één plek." },
-      "wireless": { "title": "Draadloos en extern koppelen", "body": "Het externe koppelbestand voor iOS 17.4+ voor SideStore, wifi zonder usbmuxd, de apparaattunnel voor iOS 17.4+, en Apple TV en Vision Pro gekoppeld met hun code. Straks: installeren op Apple TV en Vision Pro." },
+      "wireless": { "title": "Draadloos en extern koppelen", "body": "Het externe koppelbestand voor iOS 17.4+ voor SideStore, wifi zonder usbmuxd, de apparaattunnel voor iOS 17.4+, Apple TV en Vision Pro gekoppeld met hun code, en het installeren erop (nog niet getest op een echte Apple TV of Vision Pro)." },
       "release": { "title": "1.0", "body": "Code signing voor Windows en notarisatie door Apple, meer talen, een beveiligingsreview en de ondertekenaar op npm." }
     },
     "faq": {

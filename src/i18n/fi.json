@@ -122,7 +122,7 @@
       "install": { "title": "Asennus ja esilataus", "body": "SideStore yhdellä napsautuksella, sovelluslähteet, Sovellukset-sivu, Korjaa SideStore, QR-koodit, tarkistuslista." },
       "desktop": { "title": "Työpöytäsovellus", "body": "Asentimet Windowsille, macOS:lle ja Linuxille, allekirjoitetut julkaisut ja automaattiset päivitykset." },
       "management": { "title": "Hallintatyökalut", "body": "Kehittäjäportaali-sivu: tiimisi varmenteet ja sovellukset, jotka kukin allekirjoittaa, App ID:t, profiilit, sovellusryhmät ja laitteet. Pariliitostiedostot sovelluskohtaisesti yhdessä paikassa." },
-      "wireless": { "title": "Langaton ja etäpariliitos", "body": "iOS 17.4+ -etäpariliitostiedosto SideStorelle, Wi-Fi ilman usbmuxd:tä, iOS 17.4+ -laitetunneli sekä Apple TV ja Vision Pro pariliitettynä koodillaan. Seuraavaksi: asennus Apple TV:hen ja Vision Prolle." },
+      "wireless": { "title": "Langaton ja etäpariliitos", "body": "iOS 17.4+ -etäpariliitostiedosto SideStorelle, Wi-Fi ilman usbmuxd:tä, iOS 17.4+ -laitetunneli, Apple TV ja Vision Pro pariliitettynä koodillaan sekä asennus niihin (ei vielä testattu oikealla Apple TV:llä tai Vision Prolla)." },
       "release": { "title": "1.0", "body": "Windowsin koodin allekirjoitus ja Applen notarisointi, lisää kieliä, tietoturvakatselmointi ja allekirjoittaja npm:ssä." }
     },
     "faq": {

@@ -122,7 +122,7 @@
       "install": { "title": "Inštalácia a predinštalácia", "body": "SideStore jedným kliknutím, zdroje aplikácií, stránka Aplikácie, Oprava SideStore, QR kódy, kontrolný zoznam." },
       "desktop": { "title": "Desktopová aplikácia", "body": "Inštalátory pre Windows, macOS a Linux, podpísané vydania a automatické aktualizácie." },
       "management": { "title": "Nástroje na správu", "body": "Stránka Portál pre vývojárov: certifikáty vášho tímu a aplikácie, ktoré každý podpisuje, App ID, profily, skupiny aplikácií a zariadenia. Súbory párovania pre jednotlivé aplikácie na jednom mieste." },
-      "wireless": { "title": "Bezdrôtové a vzdialené párovanie", "body": "Súbor vzdialeného párovania iOS 17.4+ pre SideStore, Wi-Fi bez usbmuxd, tunel zariadenia iOS 17.4+ a Apple TV a Vision Pro spárované kódom. Ďalej: inštalácia do Apple TV a Vision Pro." },
+      "wireless": { "title": "Bezdrôtové a vzdialené párovanie", "body": "Súbor vzdialeného párovania iOS 17.4+ pre SideStore, Wi-Fi bez usbmuxd, tunel zariadenia iOS 17.4+, Apple TV a Vision Pro spárované kódom a inštalácia do nich (zatiaľ nevyskúšané na skutočnom Apple TV ani Vision Pro)." },
       "release": { "title": "1.0", "body": "Podpisovanie kódu pre Windows a notarizácia Applu, viac jazykov, bezpečnostná revízia a podpisovač na npm." }
     },
     "faq": {
