@@ -1,1 +1,274 @@
-{}
+{
+  "language": {
+    "label": "언어",
+    "notTranslated": "이 부분은 아직 번역되지 않아 영어로 표시됩니다."
+  },
+  "header": {
+    "pages": "페이지",
+    "switchTheme": "테마 전환",
+    "toLight": "라이트 모드로 전환",
+    "toDark": "다크 모드로 전환"
+  },
+  "nav": {
+    "install": "설치",
+    "troubleshooting": "문제 해결",
+    "releases": "릴리스 노트",
+    "faq": "FAQ"
+  },
+  "footer": {
+    "links": "링크",
+    "license": "AGPL-3.0 라이선스",
+    "downloads": "다운로드",
+    "report": "문제 신고",
+    "patreon": "Patreon에서 후원하기",
+    "translate": "번역 돕기"
+  },
+  "docs": {
+    "sidebar": "문서",
+    "heading": "문서",
+    "onThisPage": "이 페이지에서",
+    "page": "페이지",
+    "madeFrom": "IPAForge 저장소의 <code>{source}</code>에서 만들었습니다.",
+    "edit": "GitHub에서 이 페이지 편집",
+    "report": "문제 신고"
+  },
+  "meta": {
+    "ogImageAlt": "IPAForge: Windows, macOS, Linux에서 SideStore와 내 앱을 iPhone과 iPad에 설치하세요.",
+    "feedTitle": "IPAForge 릴리스"
+  },
+  "home": {
+    "title": "IPAForge: Windows, macOS, Linux에서 SideStore 설치",
+    "description": "IPAForge는 무료 Apple ID로 SideStore와 내 앱을 iPhone과 iPad에 설치해 주는, Windows, macOS, Linux용 무료 오픈 소스 데스크톱 앱입니다.",
+    "hero": {
+      "whatsNew": "새로운 기능 보기",
+      "line1": "어떤 컴퓨터에서든 사이드로드하세요.",
+      "line2": "계속 잘 작동하게 유지하세요.",
+      "lede": "IPAForge는 Windows, macOS, Linux에서 무료 Apple ID로 SideStore와 내 앱을 iPhone과 iPad에 설치합니다. 무언가를 바꾸기 전에 모든 것을 먼저 확인하고, 문제가 생기면 해결 방법을 알려 줍니다.",
+      "download": "IPAForge 다운로드",
+      "github": "GitHub에서 보기",
+      "discord": "Discord 참여하기",
+      "intelQuestion": "Intel Mac인가요?",
+      "intelLink": "Intel 버전 다운로드",
+      "openSource": "무료 오픈 소스 (AGPL-3.0)",
+      "systems": "Windows · macOS · Linux"
+    },
+    "showcase": {
+      "label": "앱 소개",
+      "tabs": "화면",
+      "install-home": "SideStore 설치",
+      "preload": "앱 미리 넣기",
+      "apps": "내 앱",
+      "developer": "개발자 포털",
+      "repair": "SideStore 복구",
+      "devices": "기기 체크리스트",
+      "sidestore-qr": "QR 코드"
+    },
+    "limits": {
+      "kicker": "무료 Apple ID",
+      "title": "Apple의 제한을 한계에 닿기 전에 보여 드립니다.",
+      "sub": "무료 Apple ID로도 사이드로드할 수 있지만, 대부분의 도구는 규칙을 직접 알아내도록 내버려 둡니다. IPAForge는 규칙을 대신 세어 주고, 설치할 때 무엇이 소모되는지 알려 줍니다.",
+      "appsUnit": "개",
+      "apps": "앱을 기기마다 동시에 설치할 수 있습니다. 한도에 닿으면 IPAForge가 어느 앱을 교체할지 물어봅니다.",
+      "daysUnit": "일",
+      "days": "서명당 유효 기간입니다. IPAForge가 만료되기 전에 앱을 알아서 새로 고칩니다.",
+      "appIdsUnit": "주당 App ID",
+      "appIds": "설치 전에 표시되며, 다음 App ID가 언제 비는지도 알려 줍니다."
+    },
+    "features": {
+      "kicker": "기능",
+      "title": "사이드로드에 필요한 모든 것을 하나의 앱에.",
+      "sidestore": { "title": "원클릭 SideStore", "body": "SideStore, 또는 SideStore가 포함된 LiveContainer, Stable 또는 Nightly. 페어링 파일과 인증서는 알아서 넣어 줍니다." },
+      "preload": { "title": "앱 미리 넣기", "body": ".ipa 파일을 끌어다 놓거나, 링크를 붙여넣거나, 카탈로그와 SideStore 소스, 그리고 추가한 AltStore 형식 소스를 둘러보세요." },
+      "refresh": { "title": "만료되지 않는 앱", "body": "각 앱이 언제 만료되는지 확인하세요. 새로 고침은 SideStore와 같은 방식으로 작동합니다. 인증서가 유효한 동안 새 프로파일을 받고, 다시 설치하지 않습니다." },
+      "repair": { "title": "SideStore 복구", "body": "SideStore가 스스로 새로 고쳐지지 못하게 막는 요소를 한 줄씩 확인하고, 한 번에 고칩니다." },
+      "qr": { "title": "SideStore용 QR 코드", "body": "코드를 스캔해서 iPhone의 SideStore에 소스를 추가하거나, SideStore가 앱을 설치하게 하세요." },
+      "checklist": { "title": "iPhone별 체크리스트", "body": "신뢰, 암호, 개발자 모드, Apple ID 신뢰, LocalDevVPN: iOS 버전에 필요한 항목을 진행하면서 체크합니다." },
+      "recovery": { "title": "막다른 길이 아닌 복구", "body": "모든 실패에는 해당하는 해결 방법, 복사할 수 있는 진단 정보, 미리 채워진 버그 리포트가 담긴 화면이 있습니다." },
+      "progress": { "title": "실시간 진행 상황", "body": "모든 단계가 지금 하는 일을 보여 줍니다. 앱을 보내는 동안의 속도와 남은 시간, Apple의 단계, iOS 자체의 설치 진행 상황을 USB나 Wi-Fi로 확인하세요." },
+      "logs": { "title": "공유할 수 있는 로그", "body": "IPAForge가 수행한 모든 단계를 검색과 필터로 확인하고, 버그 리포트에 첨부할 파일로 저장합니다." },
+      "accounts": { "title": "여러 Apple ID", "body": "기기에 뜨는 코드나 문자로 2단계 인증 로그인을 합니다. 시스템 키체인에 보관되며, 무료와 유료 팀을 지원하고, 기기에서 Apple이 하나를 차단하면 빠르게 전환할 수 있습니다." },
+      "anisette": { "title": "원하는 방식의 Anisette 서버", "body": "IPAForge가 SideStore 목록에서 작동하는 서버를 알아서 고르고 백업도 준비합니다. 직접 고르거나 나만의 서버를 추가하고 각각 테스트할 수도 있습니다." },
+      "updates": { "title": "스스로 업데이트", "body": "릴리스 서명이 확인된 후 IPAForge를 열 때 새 버전이 설치되고, 새로운 기능에서 무엇이 바뀌었는지 알려 줍니다." },
+      "languages": { "title": "내 언어, 내 스타일", "body": "오른쪽에서 왼쪽으로 쓰는 언어를 포함한 {count}개 언어와, 라이트와 다크 모드의 여섯 가지 색상 테마를 지원합니다." }
+    },
+    "how": {
+      "kicker": "작동 방식",
+      "title": "SideStore까지 세 단계.",
+      "step": "{number}단계",
+      "plug": { "title": "iPhone 연결", "body": "잠금을 해제하고 신뢰를 탭하세요. 체크리스트가 개발자 모드처럼 iOS 버전에 더 필요한 것을 보여 줍니다." },
+      "signIn": { "title": "Apple ID로 로그인", "body": "무료 계정으로 충분합니다. 비밀번호는 Apple에만 전송되며, 저장된 Apple ID는 시스템 키체인에 남습니다." },
+      "install": { "title": "설치", "body": "IPAForge가 SideStore에 서명하고 페어링 파일과 인증서를 넣은 다음 설치하며, 모든 단계를 진행하면서 보여 줍니다." }
+    },
+    "open": {
+      "kicker": "처음부터 오픈",
+      "title": "모든 코드를 읽을 수 있고, 모든 다운로드를 확인할 수 있습니다.",
+      "typescript": "<b>모두 TypeScript, 비공개 도우미 없음.</b> 코드 서명, 기기와의 통신, Apple 로그인은 처음부터 새로 작성되었고 누구나 읽을 수 있습니다.",
+      "signs": "<b>Apple처럼 서명합니다.</b> 서명기의 출력은 테스트 픽스처에서 Apple의 <span class=\"mono\">codesign</span>과 바이트 단위로 일치하며, Apple의 검증기도 이를 통과시킵니다.",
+      "signed": "<b>서명된 릴리스.</b> 모든 릴리스의 모든 파일에는 릴리스 워크플로가 만든 Sigstore 서명이 있으며, IPAForge는 업데이트를 설치하기 전에 이를 확인합니다.",
+      "license": "<b>AGPL-3.0, 그리고 계속 공개됩니다.</b> 자유롭게 사용, 연구, 수정, 공유할 수 있으며, 이를 바탕으로 만든 것도 오픈 소스로 남아야 합니다.",
+      "terminalLabel": "cosign으로 다운로드 확인하기",
+      "checkYourself": "# 다운로드를 직접 확인하세요",
+      "appLogs": "# 업데이트를 설치하기 전에 앱이 기록하는 내용"
+    },
+    "roadmap": {
+      "kicker": "로드맵",
+      "title": "IPAForge가 나아갈 방향.",
+      "done": "완료",
+      "started": "진행 중",
+      "next": "다음",
+      "planned": "계획됨",
+      "engine": { "title": "엔진과 앱", "body": "서명기, 기기 계층, Apple 로그인, 개발자 서비스, 설치 도구, 인터페이스." },
+      "guide": { "title": "안내형 첫 실행", "body": "IPAForge를 처음 열 때 보여 주는 설정 가이드와 모든 페이지를 둘러보는 투어." },
+      "install": { "title": "설치와 미리 넣기", "body": "원클릭 SideStore, 앱 소스, 앱 페이지, SideStore 복구, QR 코드, 체크리스트." },
+      "desktop": { "title": "데스크톱 앱", "body": "Windows, macOS, Linux용 설치 파일, 서명된 릴리스, 자동 업데이트." },
+      "management": { "title": "관리 도구", "body": "개발자 포털 페이지: 팀의 인증서와 각 인증서가 서명하는 앱, App ID, 프로파일, 앱 그룹, 기기. 앱별 페어링 파일을 한곳에서 관리합니다." },
+      "wireless": { "title": "무선 및 원격 페어링", "body": "SideStore용 iOS 17.4+ 원격 페어링 파일, usbmuxd 없는 Wi-Fi, iOS 17.4+ 기기 터널, 코드로 페어링하는 Apple TV와 Vision Pro. 다음: Apple TV와 Vision Pro에 설치." },
+      "release": { "title": "1.0", "body": "Windows 코드 서명과 Apple 공증, 더 많은 언어, 보안 검토, npm의 서명기." }
+    },
+    "faq": {
+      "kicker": "FAQ",
+      "title": "알아 두면 좋은 내용.",
+      "all": "모든 질문"
+    },
+    "final": {
+      "title": "IPAForge를 받으세요.",
+      "sub": "Windows, macOS, Linux에서 무료. 스스로 최신 상태를 유지합니다.",
+      "download": "<span class=\"ltr\">{version}</span> 다운로드",
+      "star": "GitHub에서 별 달기",
+      "discord": "Discord 참여하기",
+      "patreon": "Patreon에서 후원하기"
+    },
+    "shots": {
+      "install-home": {
+        "alt": "IPAForge의 설치 페이지: SideStore 또는 SideStore가 포함된 LiveContainer, 채널, 이번 주 남은 App ID가 표시된 설치 계획.",
+        "caption": "SideStore 또는 SideStore가 포함된 LiveContainer를 고르면, 아무것도 바뀌기 전에 설치가 무엇을 소모하는지 볼 수 있습니다. 이번 주 남은 App ID, 무료 앱 슬롯, 인증서, 팀이 표시됩니다."
+      },
+      "preload": {
+        "alt": "카탈로그의 앱과 선택한 .ipa 파일이 있는 앱 미리 넣기 페이지. 확인이 끝나 설치할 준비가 되었습니다.",
+        "caption": "카탈로그, 소스, 링크, .ipa 파일에서 앱을 추가하세요. 각 앱은 먼저 iPhone에 맞는지 확인한 다음, 한 번에 설치됩니다."
+      },
+      "apps": {
+        "alt": "설치된 앱과 각각의 만료 시점을 나열한 앱 페이지.",
+        "caption": "사이드로드한 모든 앱과 만료 시점을 볼 수 있습니다. 새로 고치거나 업데이트하거나 삭제하고, 아니면 만료되기 전에 IPAForge가 알아서 새로 고치게 두세요."
+      },
+      "developer": {
+        "alt": "개발자 포털 페이지: 팀의 인증서와 각 인증서를 만든 사람, 그리고 iPhone의 어떤 앱에 서명하는지.",
+        "caption": "Apple ID가 Apple에 가진 것을 확인하세요. 인증서와 각 인증서가 서명하는 앱, App ID와 이번 주 남은 개수, iPhone의 프로파일, 앱 그룹, 등록된 기기가 보입니다. 쓰이지 않는 것은 정리하세요."
+      },
+      "repair": {
+        "alt": "SideStore를 한 줄씩 확인하는 SideStore 복구.",
+        "caption": "SideStore 복구는 누가 서명했는지, 인증서, 페어링 파일, 만료 시점을 확인한 다음, 스스로 새로 고쳐지지 못하게 막는 문제를 고칩니다."
+      },
+      "devices": {
+        "alt": "iPhone용 체크리스트가 있는 기기 페이지.",
+        "caption": "기기마다, iOS 버전에 맞춘 체크리스트입니다. IPAForge가 확인할 수 있는 항목은 스스로 체크되고, iPhone에서 직접 봐야 하는 항목에는 체크 상자가 있습니다."
+      },
+      "sidestore-qr": {
+        "alt": "SideStore에 소스를 추가하는 QR 코드.",
+        "caption": "iPhone으로 코드를 스캔해서 SideStore에 소스를 추가하거나, SideStore가 앱을 직접 설치하게 하세요."
+      }
+    },
+    "downloadFor": "{os}용 다운로드"
+  },
+  "install": {
+    "title": "Windows, macOS, Linux에 IPAForge 설치",
+    "description": "IPAForge를 다운로드하고, macOS, Windows, Linux에서 처음 열고, iPhone을 연결한 다음 SideStore를 설치하세요.",
+    "kicker": "설치",
+    "h1": "IPAForge 설치하기",
+    "intro": "다운로드, 시스템별 첫 실행, iPhone에 필요한 것, 그리고 첫 사용.",
+    "card": "내 컴퓨터용 IPAForge",
+    "cardSystems": "Windows, macOS, Linux",
+    "download": "다운로드",
+    "for": "{os}용 IPAForge",
+    "mac": "Apple 실리콘(M1 이후)용 .dmg",
+    "windows": "스스로 업데이트되는 .exe 설치 파일",
+    "linux": "AppImage 또는 .deb, .rpm 패키지",
+    "intel": "Intel Mac인가요?"
+  },
+  "troubleshooting": {
+    "title": "IPAForge 문제 해결: 모든 오류와 해결 방법",
+    "description": "IPAForge의 {count}개 오류가 각각 무엇을 뜻하고 어떻게 고치는지 알아보세요: 기기, Apple ID, 다운로드, 서명, 설치.",
+    "kicker": "문제 해결",
+    "h1": "문제가 생겼을 때",
+    "intro": "IPAForge가 보여 주는 모든 오류에는 코드가 있습니다. 코드나 화면에 보이는 단어로 검색하면 의미와 해결 방법을 알 수 있습니다.",
+    "search": "{count}개 오류 검색: apple.app_id_quota 같은 코드, 또는 “잠김” 같은 단어",
+    "searchLabel": "오류 검색",
+    "filters": "영역별로 필터링",
+    "all": "전체",
+    "count": "오류 {count}개",
+    "countOf": "오류 {count}개 중 {shown}개",
+    "empty": "일치하는 오류가 없습니다. 단어를 줄여 보거나 <a href=\"{discord}\">Discord</a>에서 물어보세요.",
+    "link": "이 오류 링크",
+    "areas": {
+      "device": "iPhone 또는 iPad",
+      "apple": "Apple ID",
+      "catalog": "다운로드와 소스",
+      "app": "앱",
+      "net": "네트워크",
+      "installer": "설치",
+      "ipaforge": "IPAForge 자체",
+      "other": "기타"
+    }
+  },
+  "releases": {
+    "title": "IPAForge 릴리스 노트: 버전별 변경 사항",
+    "description": "IPAForge의 버전별 변경 사항을 최신 순으로 보여 드립니다: 새 기능, 수정 사항, Windows, macOS, Linux용 다운로드.",
+    "kicker": "릴리스 노트",
+    "h1": "모든 버전, 최신 순",
+    "intro": "IPAForge의 릴리스마다 무엇이 바뀌었는지 보여 줍니다. 앱에서는 같은 변경 사항을 새로운 기능에서 볼 수 있습니다.",
+    "latest": "최신",
+    "downloads": "다운로드",
+    "feedSubtitle": "IPAForge의 버전별 변경 사항."
+  },
+  "faq": {
+    "title": "IPAForge FAQ: 비용, 요구 사항, Apple ID, 업데이트",
+    "description": "IPAForge에 대한 짧은 답변: 비용, 필요한 것, 처음 열 때의 경고, 비밀번호, 업데이트, 도움 받는 방법.",
+    "kicker": "FAQ",
+    "h1": "자주 묻는 질문",
+    "intro": "짧은 답변과, 자세한 내용이 있는 페이지로의 안내입니다.",
+    "items": [
+      {
+        "q": "IPAForge는 무료인가요?",
+        "a": "네. IPAForge는 GNU AGPL-3.0 라이선스의 무료 오픈 소스이며, 무료 Apple ID만 있으면 사용할 수 있습니다. 모든 기능은 누구에게나 무료입니다. 시간을 아껴 준다면 <a href=\"https://patreon.com/IPAForge\">Patreon</a>에서 후원해 주세요."
+      },
+      {
+        "q": "유료 Apple 개발자 계정이 필요한가요?",
+        "a": "아니요. 무료 Apple ID로 Apple의 제한 안에서 사용할 수 있습니다. 기기마다 동시에 사이드로드한 앱 3개, 서명당 7일, 주당 App ID 10개입니다. IPAForge는 무언가를 바꾸기 전에 각각을 보여 주고, 앱이 만료되기 전에 새로 고칩니다. 유료 계정도 사용할 수 있으며, 이런 제한이 없습니다."
+      },
+      {
+        "q": "열 때 macOS나 Windows가 경고하는 이유가 뭔가요?",
+        "a": "IPAForge는 아직 Apple 공증을 받지 않았고 Windows용 코드 서명도 되어 있지 않습니다. <a href=\"/install/#opening-ipaforge-the-first-time\">설치</a>에서 시스템별로 한 번만 하면 되는 단계를 안내합니다. 둘 다 1.0에서 해결됩니다."
+      },
+      {
+        "q": "Windows와 Linux에서는 무엇이 필요한가요?",
+        "a": "Windows에서는 컴퓨터가 iPhone과 통신할 수 있도록 Microsoft Store에서 Apple Devices를 설치하세요. Linux에서는 usbmuxd를 설치하세요. macOS는 추가로 필요한 것이 없습니다."
+      },
+      {
+        "q": "어떤 iPhone과 iPad에서 작동하나요?",
+        "a": "암호가 설정된 iOS 15 이상입니다. iOS 16 이상에서는 개발자 모드가 켜져 있어야 하며, 기기 페이지의 체크리스트에서 방법을 볼 수 있습니다."
+      },
+      {
+        "q": "Apple ID 비밀번호는 어디로 가나요?",
+        "a": "Apple에만 전송됩니다. 저장하기로 하면 컴퓨터의 시스템 키체인에 암호화되어 보관됩니다."
+      },
+      {
+        "q": "IPAForge는 스스로 업데이트되나요?",
+        "a": "네. 열 때 새 버전을 확인하고, 릴리스 서명이 확인된 후에만 설치합니다. .msi, .deb, .rpm으로 설치한 경우에는 새 버전이 나왔을 때 알려 주고, 어떤 파일을 받아야 하는지도 알려 줍니다. <a href=\"/releases/\">릴리스 노트</a>에서 모든 버전을 볼 수 있습니다."
+      },
+      {
+        "q": "설치에 실패했어요. 어떻게 하죠?",
+        "a": "모든 오류에는 코드가 있고, 해결 방법은 앱 안에 바로 나옵니다. <a href=\"/troubleshooting/\">문제 해결</a>에서 모든 코드를 볼 수 있습니다. 그래도 해결되지 않나요? <a href=\"https://discord.gg/kGJn7NC5Zf\">Discord</a>에서 물어보거나, 로그를 첨부해 GitHub에 이슈를 열어 주세요(앱에서 로그 › 저장)."
+      },
+      {
+        "q": "IPAForge는 SideStore의 일부인가요?",
+        "a": "아니요. IPAForge는 SideStore를 설치하고 함께 작동하는 독립 프로젝트입니다. SideStore나 Apple과는 관련이 없습니다."
+      }
+    ]
+  },
+  "notFound": {
+    "title": "페이지를 찾을 수 없음 · IPAForge",
+    "description": "이 페이지는 존재하지 않습니다.",
+    "h1": "이 페이지는 존재하지 않습니다",
+    "intro": "주소가 바뀌었을 수 있습니다. 모든 페이지는 사이드바에 있으며, <a href=\"/\">홈 페이지</a>로 돌아갈 수도 있습니다."
+  }
+}
