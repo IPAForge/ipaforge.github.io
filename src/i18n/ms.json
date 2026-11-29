@@ -1,1 +1,274 @@
-{}
+{
+  "language": {
+    "label": "Bahasa",
+    "notTranslated": "Bahagian ini belum diterjemahkan, jadi ia dipaparkan dalam bahasa Inggeris."
+  },
+  "header": {
+    "pages": "Halaman",
+    "switchTheme": "Tukar tema",
+    "toLight": "Tukar ke mod cerah",
+    "toDark": "Tukar ke mod gelap"
+  },
+  "nav": {
+    "install": "Pasang",
+    "troubleshooting": "Penyelesaian masalah",
+    "releases": "Nota keluaran",
+    "faq": "Soalan lazim"
+  },
+  "footer": {
+    "links": "Pautan",
+    "license": "Lesen AGPL-3.0",
+    "downloads": "Muat turun",
+    "report": "Laporkan masalah",
+    "patreon": "Sokong di Patreon",
+    "translate": "Bantu menterjemah"
+  },
+  "docs": {
+    "sidebar": "Dokumentasi",
+    "heading": "Dokumen",
+    "onThisPage": "Pada halaman ini",
+    "page": "Halaman",
+    "madeFrom": "Dibina daripada <code>{source}</code> dalam repositori IPAForge.",
+    "edit": "Sunting halaman ini di GitHub",
+    "report": "Laporkan masalah"
+  },
+  "meta": {
+    "ogImageAlt": "IPAForge: pasang SideStore dan aplikasi anda sendiri pada iPhone dan iPad dari Windows, macOS dan Linux.",
+    "feedTitle": "Keluaran IPAForge"
+  },
+  "home": {
+    "title": "IPAForge: pasang SideStore dari Windows, macOS dan Linux",
+    "description": "IPAForge ialah aplikasi desktop sumber terbuka yang percuma untuk Windows, macOS dan Linux, yang memasang SideStore dan aplikasi anda sendiri pada iPhone dan iPad dengan Apple ID percuma.",
+    "hero": {
+      "whatsNew": "Lihat yang terbaharu",
+      "line1": "Sideload dari mana-mana komputer.",
+      "line2": "Pastikan ia terus berfungsi.",
+      "lede": "IPAForge memasang SideStore dan aplikasi anda sendiri pada iPhone dan iPad dengan Apple ID percuma, dari Windows, macOS atau Linux. Ia menyemak segalanya sebelum mengubah apa-apa, dan apabila sesuatu gagal, ia memberitahu anda cara membetulkannya.",
+      "download": "Muat turun IPAForge",
+      "github": "Lihat di GitHub",
+      "discord": "Sertai Discord",
+      "intelQuestion": "Mac Intel?",
+      "intelLink": "Muat turun versi Intel",
+      "openSource": "Percuma dan sumber terbuka (AGPL-3.0)",
+      "systems": "Windows · macOS · Linux"
+    },
+    "showcase": {
+      "label": "Aplikasi",
+      "tabs": "Skrin",
+      "install-home": "Pasang SideStore",
+      "preload": "Pramuat aplikasi",
+      "apps": "Aplikasi anda",
+      "developer": "Portal Pembangun",
+      "repair": "Baiki SideStore",
+      "devices": "Senarai semak peranti",
+      "sidestore-qr": "Kod QR"
+    },
+    "limits": {
+      "kicker": "Apple ID percuma",
+      "title": "Had Apple, ditunjukkan sebelum anda mencapainya.",
+      "sub": "Apple ID percuma boleh melakukan sideload, dalam peraturan yang kebanyakan alat biarkan anda temui sendiri. IPAForge mengiranya untuk anda dan memberitahu apa yang akan digunakan oleh sesuatu pemasangan.",
+      "appsUnit": "aplikasi",
+      "apps": "pada satu masa pada setiap peranti. IPAForge bertanya yang mana satu untuk diganti apabila anda mencapai had itu.",
+      "daysUnit": "hari",
+      "days": "bagi setiap tandatangan. IPAForge menyegarkan semula aplikasi anda dengan sendirinya sebelum tamat tempoh.",
+      "appIdsUnit": "App ID seminggu",
+      "appIds": "ditunjukkan sebelum memasang, bersama bila yang seterusnya akan bebas."
+    },
+    "features": {
+      "kicker": "Ciri",
+      "title": "Segala yang diperlukan untuk sideload, dalam satu aplikasi.",
+      "sidestore": { "title": "SideStore dengan satu klik", "body": "SideStore, atau LiveContainer dengan SideStore, Stable atau Nightly. Fail pemasangan dan sijil diletakkan untuk anda." },
+      "preload": { "title": "Pramuat aplikasi anda", "body": "Letakkan fail .ipa, tampal pautan, atau layari katalog, sumber SideStore dan mana-mana sumber berformat AltStore yang anda tambah." },
+      "refresh": { "title": "Aplikasi yang tidak tamat tempoh", "body": "Lihat bila setiap aplikasi tamat tempoh. Segar semula berfungsi seperti SideStore: profil baharu selagi sijil anda sah, tiada apa dipasang semula." },
+      "repair": { "title": "Baiki SideStore", "body": "Menyemak apa yang menghalang SideStore daripada menyegarkan semula sendiri, baris demi baris, dan membetulkannya sekali gus." },
+      "qr": { "title": "Kod QR untuk SideStore", "body": "Tambah sumber pada SideStore di iPhone anda, atau minta SideStore memasang aplikasi, dengan mengimbas kod." },
+      "checklist": { "title": "Senarai semak untuk setiap iPhone", "body": "Percaya, kod laluan, Mod Pembangun, mempercayai Apple ID anda, LocalDevVPN: apa yang diperlukan oleh versi iOS anda, ditanda semasa anda teruskan." },
+      "recovery": { "title": "Pemulihan, bukan jalan buntu", "body": "Setiap kegagalan ada skrin dengan pembetulan yang berkenaan, diagnostik yang boleh disalin dan laporan pepijat yang sudah diisi." },
+      "progress": { "title": "Kemajuan langsung", "body": "Setiap langkah menunjukkan apa yang sedang dilakukan: kelajuan dan masa berbaki semasa menghantar aplikasi, langkah Apple, dan kemajuan pemasangan iOS sendiri, melalui USB atau Wi-Fi." },
+      "logs": { "title": "Log yang boleh dikongsi", "body": "Setiap langkah yang diambil IPAForge, dengan carian dan penapis, disimpan ke fail untuk dilampirkan pada laporan pepijat." },
+      "accounts": { "title": "Beberapa Apple ID", "body": "Log masuk dua faktor dengan kod pada peranti anda atau melalui SMS. Disimpan dalam rantai kunci sistem anda, pasukan percuma dan berbayar, dengan penukaran pantas apabila Apple menyekat satu pada peranti." },
+      "anisette": { "title": "Pelayan anisette mengikut cara anda", "body": "IPAForge memilih pelayan yang berfungsi daripada senarai SideStore dengan sendirinya, bersama sandaran. Atau pilih sendiri, tambah pelayan anda, dan uji setiap satu." },
+      "updates": { "title": "Mengemas kini sendiri", "body": "Versi baharu dipasang apabila IPAForge dibuka, selepas tandatangan keluarannya disahkan, dan Yang terbaharu memberitahu apa yang berubah." },
+      "languages": { "title": "Bahasa anda, gaya anda", "body": "{count} bahasa, termasuk kanan ke kiri, dan enam tema warna dalam mod cerah dan gelap." }
+    },
+    "how": {
+      "kicker": "Cara ia berfungsi",
+      "title": "Tiga langkah ke SideStore.",
+      "step": "Langkah {number}",
+      "plug": { "title": "Sambungkan iPhone anda", "body": "Buka kuncinya dan ketik Percayai. Senarai semak menunjukkan apa lagi yang diperlukan oleh versi iOS anda, seperti Mod Pembangun." },
+      "signIn": { "title": "Log masuk dengan Apple ID anda", "body": "Akaun percuma boleh digunakan. Kata laluan anda hanya dihantar kepada Apple, dan Apple ID yang disimpan kekal dalam rantai kunci sistem anda." },
+      "install": { "title": "Pasang", "body": "IPAForge menandatangani SideStore, meletakkan fail pemasangan dan sijilnya, lalu memasangnya, sambil menunjukkan setiap langkah." }
+    },
+    "open": {
+      "kicker": "Terbuka secara reka bentuk",
+      "title": "Anda boleh membaca setiap baris, dan menyemak setiap muat turun.",
+      "typescript": "<b>Semuanya TypeScript, tiada pembantu tertutup.</b> Penandatanganan kod, perhubungan dengan peranti dan log masuk ke Apple ditulis dari awal dan terbuka untuk dibaca.",
+      "signs": "<b>Menandatangani seperti Apple.</b> Output penandatangan sepadan dengan <span class=\"mono\">codesign</span> Apple sendiri bait demi bait pada fikstur ujiannya, dan pengesah Apple menerimanya.",
+      "signed": "<b>Keluaran bertandatangan.</b> Setiap fail dalam setiap keluaran membawa tandatangan Sigstore daripada aliran kerja keluaran, dan IPAForge menyemaknya sebelum memasang kemas kini.",
+      "license": "<b>AGPL-3.0, dan ia kekal terbuka.</b> Bebas digunakan, dikaji, diubah dan dikongsi, dan apa-apa yang dibina daripadanya mesti kekal sumber terbuka juga.",
+      "terminalLabel": "Menyemak muat turun dengan cosign",
+      "checkYourself": "# semak sendiri sesuatu muat turun",
+      "appLogs": "# apa yang dilog aplikasi sebelum kemas kini dipasang"
+    },
+    "roadmap": {
+      "kicker": "Peta jalan",
+      "title": "Hala tuju IPAForge.",
+      "done": "Siap",
+      "started": "Dimulakan",
+      "next": "Seterusnya",
+      "planned": "Dirancang",
+      "engine": { "title": "Enjin dan aplikasi", "body": "Penandatangan, lapisan peranti, log masuk Apple, perkhidmatan pembangun, pemasang dan antara muka." },
+      "guide": { "title": "Larian pertama berpandu", "body": "Panduan persediaan kali pertama anda membuka IPAForge, dan lawatan ke setiap halaman." },
+      "install": { "title": "Pasang dan pramuat", "body": "SideStore dengan satu klik, sumber aplikasi, halaman Aplikasi, Baiki SideStore, kod QR, senarai semak." },
+      "desktop": { "title": "Aplikasi desktop", "body": "Pemasang untuk Windows, macOS dan Linux, keluaran bertandatangan, dan kemas kini automatik." },
+      "management": { "title": "Alat pengurusan", "body": "Halaman Portal Pembangun: sijil pasukan anda dan aplikasi yang ditandatangani oleh setiap satu, App ID, profil, kumpulan aplikasi dan peranti. Fail pemasangan bagi setiap aplikasi, di satu tempat." },
+      "wireless": { "title": "Pemasangan tanpa wayar dan jauh", "body": "Fail pemasangan jauh iOS 17.4+ untuk SideStore, Wi-Fi tanpa usbmuxd, terowong peranti iOS 17.4+, dan Apple TV serta Vision Pro yang dipasangkan dengan kodnya. Seterusnya: memasang pada Apple TV dan Vision Pro." },
+      "release": { "title": "1.0", "body": "Penandatanganan kod Windows dan notarisasi Apple, lebih banyak bahasa, semakan keselamatan, dan penandatangan di npm." }
+    },
+    "faq": {
+      "kicker": "Soalan lazim",
+      "title": "Elok untuk diketahui.",
+      "all": "Semua soalan"
+    },
+    "final": {
+      "title": "Dapatkan IPAForge.",
+      "sub": "Percuma untuk Windows, macOS dan Linux. Ia sentiasa mengemas kini dirinya sendiri.",
+      "download": "Muat turun <span class=\"ltr\">{version}</span>",
+      "star": "Beri bintang di GitHub",
+      "discord": "Sertai Discord",
+      "patreon": "Sokong di Patreon"
+    },
+    "shots": {
+      "install-home": {
+        "alt": "Halaman Pasang IPAForge: SideStore atau LiveContainer dengan SideStore, saluran, dan pelan pemasangan dengan App ID yang berbaki minggu ini.",
+        "caption": "Pilih SideStore, atau LiveContainer dengan SideStore, dan lihat apa yang akan digunakan oleh pemasangan sebelum apa-apa berubah: App ID yang berbaki minggu ini, slot aplikasi percuma, sijil dan pasukan."
+      },
+      "preload": {
+        "alt": "Halaman Pramuat dengan aplikasi daripada katalog dan fail .ipa yang dipilih, telah disemak dan sedia dipasang.",
+        "caption": "Tambah aplikasi daripada katalog, daripada sumber, daripada pautan atau daripada fail .ipa. Setiap satu disemak dengan iPhone anda dahulu, kemudian semuanya dipasang dalam satu larian."
+      },
+      "apps": {
+        "alt": "Halaman Aplikasi yang menyenaraikan aplikasi terpasang beserta bila setiap satu tamat tempoh.",
+        "caption": "Setiap aplikasi yang anda sideload dan bila ia tamat tempoh. Segar semula, kemas kini atau alih keluarnya, atau biarkan IPAForge menyegarkannya sendiri sebelum tamat tempoh."
+      },
+      "developer": {
+        "alt": "Halaman Portal Pembangun: sijil pasukan, dengan siapa yang membuat setiap satu dan aplikasi mana pada iPhone yang ditandatanganinya.",
+        "caption": "Lihat apa yang dipegang oleh Apple ID anda di Apple: sijil dan aplikasi yang ditandatangani oleh setiap satu, App ID dan berapa yang berbaki minggu ini, profil pada iPhone anda, kumpulan aplikasi dan peranti berdaftar. Bersihkan apa yang tiada siapa gunakan."
+      },
+      "repair": {
+        "alt": "Baiki SideStore menyemak SideStore baris demi baris.",
+        "caption": "Baiki SideStore menyemak siapa yang menandatanganinya, sijilnya, fail pemasangannya dan bila ia tamat tempoh, kemudian membetulkan apa yang menghalangnya daripada menyegarkan semula sendiri."
+      },
+      "devices": {
+        "alt": "Halaman Peranti dengan senarai semak untuk iPhone.",
+        "caption": "Senarai semak untuk setiap peranti, mengikut versi iOS-nya: apa yang dilihat IPAForge ditanda sendiri, apa yang hanya anda boleh lihat pada iPhone ada kotak untuk ditanda."
+      },
+      "sidestore-qr": {
+        "alt": "Kod QR yang menambah sumber pada SideStore.",
+        "caption": "Imbas kod dengan iPhone anda untuk menambah sumber pada SideStore, atau supaya SideStore memasang aplikasi sendiri."
+      }
+    },
+    "downloadFor": "Muat turun untuk {os}"
+  },
+  "install": {
+    "title": "Pasang IPAForge pada Windows, macOS dan Linux",
+    "description": "Muat turun IPAForge, buka kali pertama pada macOS, Windows atau Linux, sambungkan iPhone anda, dan pasang SideStore.",
+    "kicker": "Pasang",
+    "h1": "Memasang IPAForge",
+    "intro": "Muat turun, pembukaan pertama pada setiap sistem, apa yang diperlukan iPhone anda, dan larian pertama.",
+    "card": "IPAForge untuk komputer anda",
+    "cardSystems": "Windows, macOS dan Linux",
+    "download": "Muat turun",
+    "for": "IPAForge untuk {os}",
+    "mac": "Fail .dmg untuk Apple silicon (M1 dan ke atas)",
+    "windows": "Pemasang .exe, yang mengemas kini dirinya sendiri",
+    "linux": "AppImage, atau pakej .deb atau .rpm",
+    "intel": "Mac Intel?"
+  },
+  "troubleshooting": {
+    "title": "Penyelesaian masalah IPAForge: setiap ralat dan cara membetulkannya",
+    "description": "Maksud setiap satu daripada {count} ralat IPAForge dan cara membetulkannya: peranti, Apple ID, muat turun, penandatanganan dan pemasangan.",
+    "kicker": "Penyelesaian masalah",
+    "h1": "Apabila sesuatu gagal",
+    "intro": "Setiap ralat yang dipaparkan IPAForge mempunyai kod. Cari kod itu, atau perkataan pada skrin anda, untuk melihat maksudnya dan cara membetulkannya.",
+    "search": "Cari {count} ralat: kod seperti apple.app_id_quota, atau perkataan seperti “locked”",
+    "searchLabel": "Cari ralat",
+    "filters": "Tapis mengikut bidang",
+    "all": "Semua",
+    "count": "{count} ralat",
+    "countOf": "{shown} daripada {count} ralat",
+    "empty": "Tiada ralat yang sepadan. Cuba kurangkan perkataan, atau tanya di <a href=\"{discord}\">Discord</a>.",
+    "link": "Pautan ke ralat ini",
+    "areas": {
+      "device": "iPhone atau iPad",
+      "apple": "Apple ID",
+      "catalog": "Muat turun dan sumber",
+      "app": "Aplikasi",
+      "net": "Rangkaian",
+      "installer": "Pemasangan",
+      "ipaforge": "IPAForge sendiri",
+      "other": "Lain-lain"
+    }
+  },
+  "releases": {
+    "title": "Nota keluaran IPAForge: apa yang berubah dalam setiap versi",
+    "description": "Apa yang berubah dalam setiap versi IPAForge, yang terbaharu dahulu: ciri baharu, pembetulan dan muat turun untuk Windows, macOS dan Linux.",
+    "kicker": "Nota keluaran",
+    "h1": "Setiap versi, yang terbaharu dahulu",
+    "intro": "Apa yang berubah dalam setiap keluaran IPAForge. Aplikasi menunjukkan perubahan yang sama dalam Yang terbaharu.",
+    "latest": "Terkini",
+    "downloads": "Muat turun",
+    "feedSubtitle": "Apa yang berubah dalam setiap versi IPAForge."
+  },
+  "faq": {
+    "title": "Soalan lazim IPAForge: kos, keperluan, Apple ID dan kemas kini",
+    "description": "Jawapan ringkas tentang IPAForge: berapa kosnya, apa yang anda perlukan, amaran semasa dibuka kali pertama, kata laluan anda, kemas kini dan mendapatkan bantuan.",
+    "kicker": "Soalan lazim",
+    "h1": "Soalan yang sering ditanya",
+    "intro": "Jawapan ringkas, masing-masing menuju ke halaman yang mempunyai butirannya.",
+    "items": [
+      {
+        "q": "Adakah IPAForge percuma?",
+        "a": "Ya. IPAForge percuma dan sumber terbuka di bawah GNU AGPL-3.0, dan Apple ID percuma sudah cukup untuk menggunakannya. Setiap ciri percuma untuk semua orang; jika ia menjimatkan masa anda, anda boleh menyokongnya di <a href=\"https://patreon.com/IPAForge\">Patreon</a>."
+      },
+      {
+        "q": "Adakah saya memerlukan akaun pembangun Apple berbayar?",
+        "a": "Tidak. Apple ID percuma boleh digunakan, dalam had Apple: 3 aplikasi sideload pada satu masa pada setiap peranti, 7 hari bagi setiap tandatangan dan 10 App ID seminggu. IPAForge menunjukkan setiap satu sebelum mengubah apa-apa, dan menyegarkan semula aplikasi anda sebelum tamat tempoh. Akaun berbayar juga boleh digunakan, tanpa had tersebut."
+      },
+      {
+        "q": "Mengapakah macOS atau Windows memberi amaran apabila saya membukanya?",
+        "a": "IPAForge belum dinotarisasi oleh Apple atau ditandatangani kod untuk Windows. <a href=\"/install/#opening-ipaforge-the-first-time\">Pasang</a> menunjukkan langkah sekali sahaja untuk setiap sistem. Kedua-duanya datang bersama 1.0."
+      },
+      {
+        "q": "Apa yang saya perlukan pada Windows dan Linux?",
+        "a": "Pada Windows, pasang Apple Devices daripada Microsoft Store, supaya komputer anda boleh berhubung dengan iPhone. Pada Linux, pasang usbmuxd. macOS tidak memerlukan apa-apa tambahan."
+      },
+      {
+        "q": "iPhone dan iPad yang manakah berfungsi?",
+        "a": "iOS 15 atau lebih baharu dengan kod laluan. Pada iOS 16 dan ke atas, Mod Pembangun mesti dihidupkan; senarai semak pada halaman Peranti menunjukkan caranya."
+      },
+      {
+        "q": "Ke mana perginya kata laluan Apple ID saya?",
+        "a": "Hanya kepada Apple. Jika anda memilih untuk menyimpannya, ia kekal disulitkan dalam rantai kunci sistem pada komputer anda."
+      },
+      {
+        "q": "Adakah IPAForge mengemas kini dirinya sendiri?",
+        "a": "Ya. Ia menyemak versi baharu apabila dibuka, dan memasangnya hanya selepas tandatangan keluarannya disahkan. Salinan yang dipasang daripada .msi, .deb atau .rpm memberitahu apabila versi baharu tersedia, dan fail mana yang perlu dimuat turun. <a href=\"/releases/\">Nota keluaran</a> menyenaraikan setiap versi."
+      },
+      {
+        "q": "Pemasangan gagal. Apa sekarang?",
+        "a": "Setiap ralat mempunyai kod dan pembetulannya terus dalam aplikasi. <a href=\"/troubleshooting/\">Penyelesaian masalah</a> menyenaraikan setiap kod. Masih buntu? Tanya di <a href=\"https://discord.gg/kGJn7NC5Zf\">Discord</a>, atau buka isu di GitHub dengan log dilampirkan (Log › Simpan dalam aplikasi)."
+      },
+      {
+        "q": "Adakah IPAForge sebahagian daripada SideStore?",
+        "a": "Tidak. IPAForge ialah projek bebas yang memasang SideStore dan berfungsi bersamanya. Ia tidak bergabung dengan SideStore atau Apple."
+      }
+    ]
+  },
+  "notFound": {
+    "title": "Halaman tidak ditemui · IPAForge",
+    "description": "Halaman ini tidak wujud.",
+    "h1": "Halaman ini tidak wujud",
+    "intro": "Alamat mungkin telah berubah. Semua halaman ada di bar sisi, atau kembali ke <a href=\"/\">halaman utama</a>."
+  }
+}
