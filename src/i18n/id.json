@@ -1,1 +1,274 @@
-{}
+{
+  "language": {
+    "label": "Bahasa",
+    "notTranslated": "Bagian ini belum diterjemahkan, jadi ditampilkan dalam bahasa Inggris."
+  },
+  "header": {
+    "pages": "Halaman",
+    "switchTheme": "Ganti tema",
+    "toLight": "Beralih ke mode terang",
+    "toDark": "Beralih ke mode gelap"
+  },
+  "nav": {
+    "install": "Instal",
+    "troubleshooting": "Pemecahan masalah",
+    "releases": "Catatan rilis",
+    "faq": "FAQ"
+  },
+  "footer": {
+    "links": "Tautan",
+    "license": "Lisensi AGPL-3.0",
+    "downloads": "Unduhan",
+    "report": "Laporkan masalah",
+    "patreon": "Dukung di Patreon",
+    "translate": "Bantu menerjemahkan"
+  },
+  "docs": {
+    "sidebar": "Dokumentasi",
+    "heading": "Dokumen",
+    "onThisPage": "Di halaman ini",
+    "page": "Halaman",
+    "madeFrom": "Dibuat dari <code>{source}</code> di repositori IPAForge.",
+    "edit": "Edit halaman ini di GitHub",
+    "report": "Laporkan masalah"
+  },
+  "meta": {
+    "ogImageAlt": "IPAForge: instal SideStore dan aplikasimu sendiri ke iPhone dan iPad dari Windows, macOS, dan Linux.",
+    "feedTitle": "Rilis IPAForge"
+  },
+  "home": {
+    "title": "IPAForge: instal SideStore dari Windows, macOS, dan Linux",
+    "description": "IPAForge adalah aplikasi desktop gratis dan open source untuk Windows, macOS, dan Linux yang menginstal SideStore dan aplikasimu sendiri ke iPhone dan iPad dengan Apple ID gratis.",
+    "hero": {
+      "whatsNew": "Lihat yang baru",
+      "line1": "Sideload dari komputer mana pun.",
+      "line2": "Dan tetap berjalan.",
+      "lede": "IPAForge menginstal SideStore dan aplikasimu sendiri ke iPhone dan iPad dengan Apple ID gratis, dari Windows, macOS, atau Linux. Semuanya diperiksa dulu sebelum ada yang diubah, dan kalau ada yang gagal, kamu diberi tahu cara memperbaikinya.",
+      "download": "Unduh IPAForge",
+      "github": "Lihat di GitHub",
+      "discord": "Gabung ke Discord",
+      "intelQuestion": "Mac Intel?",
+      "intelLink": "Unduh versi Intel",
+      "openSource": "Gratis dan open source (AGPL-3.0)",
+      "systems": "Windows · macOS · Linux"
+    },
+    "showcase": {
+      "label": "Aplikasinya",
+      "tabs": "Layar",
+      "install-home": "Instal SideStore",
+      "preload": "Pramuat aplikasi",
+      "apps": "Aplikasimu",
+      "developer": "Portal Developer",
+      "repair": "Perbaiki SideStore",
+      "devices": "Daftar periksa perangkat",
+      "sidestore-qr": "Kode QR"
+    },
+    "limits": {
+      "kicker": "Apple ID gratis",
+      "title": "Batasan Apple, ditampilkan sebelum kamu mencapainya.",
+      "sub": "Apple ID gratis bisa melakukan sideload, dengan aturan yang kebanyakan alat biarkan kamu temukan sendiri. IPAForge menghitungnya untukmu dan memberi tahu apa yang akan dipakai sebuah instalasi.",
+      "appsUnit": "aplikasi",
+      "apps": "sekaligus di setiap perangkat. IPAForge menanyakan mana yang akan diganti saat batasnya tercapai.",
+      "daysUnit": "hari",
+      "days": "per tanda tangan. IPAForge memperbarui aplikasimu sendiri sebelum kedaluwarsa.",
+      "appIdsUnit": "App ID per minggu",
+      "appIds": "ditampilkan sebelum menginstal, beserta kapan yang berikutnya tersedia lagi."
+    },
+    "features": {
+      "kicker": "Fitur",
+      "title": "Semua yang dibutuhkan sideloading, dalam satu aplikasi.",
+      "sidestore": { "title": "SideStore sekali klik", "body": "SideStore, atau LiveContainer dengan SideStore, Stable atau Nightly. File pairing dan sertifikat ditempatkan untukmu." },
+      "preload": { "title": "Pramuat aplikasimu", "body": "Letakkan file .ipa, tempel tautan, atau jelajahi katalog, sumber SideStore, dan sumber berformat AltStore apa pun yang kamu tambahkan." },
+      "refresh": { "title": "Aplikasi yang tidak kedaluwarsa", "body": "Lihat kapan setiap aplikasi kedaluwarsa. Refresh bekerja seperti di SideStore: profil baru selama sertifikatmu masih berlaku, tanpa instal ulang." },
+      "repair": { "title": "Perbaiki SideStore", "body": "Memeriksa baris demi baris apa yang menghalangi SideStore memperbarui dirinya sendiri, lalu memperbaikinya sekaligus." },
+      "qr": { "title": "Kode QR untuk SideStore", "body": "Tambahkan sumber ke SideStore di iPhone-mu, atau minta SideStore menginstal aplikasi, cukup dengan memindai kode." },
+      "checklist": { "title": "Daftar periksa untuk setiap iPhone", "body": "Percaya, kode sandi, Mode Developer, memercayai Apple ID-mu, LocalDevVPN: apa yang dibutuhkan versi iOS-mu, dicentang selagi berjalan." },
+      "recovery": { "title": "Pemulihan, bukan jalan buntu", "body": "Setiap kegagalan punya layar berisi perbaikan yang sesuai, diagnostik yang bisa disalin, dan laporan bug yang sudah terisi." },
+      "progress": { "title": "Progres langsung", "body": "Setiap langkah menunjukkan apa yang sedang dikerjakan: kecepatan dan sisa waktu saat mengirim aplikasi, langkah-langkah Apple, dan progres instalasi iOS sendiri, lewat USB atau Wi-Fi." },
+      "logs": { "title": "Log yang bisa dibagikan", "body": "Setiap langkah yang diambil IPAForge, dengan pencarian dan filter, disimpan ke file untuk dilampirkan pada laporan bug." },
+      "accounts": { "title": "Beberapa Apple ID", "body": "Masuk dengan autentikasi dua faktor lewat kode di perangkatmu atau lewat SMS. Disimpan di keychain sistemmu, tim gratis dan berbayar, dengan pergantian cepat saat Apple memblokir satu di sebuah perangkat." },
+      "anisette": { "title": "Server Anisette sesuai caramu", "body": "IPAForge memilih server yang berfungsi dari daftar SideStore secara otomatis, dengan cadangan. Atau pilih sendiri, tambahkan milikmu, dan uji masing-masing." },
+      "updates": { "title": "Memperbarui diri sendiri", "body": "Versi baru terinstal saat IPAForge dibuka, setelah tanda tangan rilisnya terverifikasi, dan Yang baru memberi tahu apa yang berubah." },
+      "languages": { "title": "Bahasamu, tampilanmu", "body": "{count} bahasa, termasuk yang ditulis dari kanan ke kiri, dan enam tema warna dalam mode terang dan gelap." }
+    },
+    "how": {
+      "kicker": "Cara kerjanya",
+      "title": "Tiga langkah menuju SideStore.",
+      "step": "Langkah {number}",
+      "plug": { "title": "Colokkan iPhone-mu", "body": "Buka kuncinya dan ketuk Percayai. Daftar periksa menunjukkan apa lagi yang dibutuhkan versi iOS-mu, seperti Mode Developer." },
+      "signIn": { "title": "Masuk dengan Apple ID-mu", "body": "Akun gratis sudah cukup. Kata sandimu hanya dikirim ke Apple, dan Apple ID yang tersimpan tetap ada di keychain sistemmu." },
+      "install": { "title": "Instal", "body": "IPAForge menandatangani SideStore, menempatkan file pairing dan sertifikatnya, lalu menginstalnya, sambil menampilkan setiap langkah." }
+    },
+    "open": {
+      "kicker": "Terbuka sejak awal",
+      "title": "Kamu bisa membaca setiap baris, dan memeriksa setiap unduhan.",
+      "typescript": "<b>Semuanya TypeScript, tanpa pembantu tertutup.</b> Penandatanganan kode, komunikasi dengan perangkat, dan proses masuk ke Apple ditulis dari nol dan terbuka untuk dibaca.",
+      "signs": "<b>Menandatangani seperti Apple.</b> Keluaran penandatangan cocok dengan <span class=\"mono\">codesign</span> milik Apple byte demi byte pada fixture pengujiannya, dan verifier Apple menerimanya.",
+      "signed": "<b>Rilis bertanda tangan.</b> Setiap file di setiap rilis membawa tanda tangan Sigstore dari alur kerja rilis, dan IPAForge memeriksanya sebelum menginstal pembaruan.",
+      "license": "<b>AGPL-3.0, dan tetap terbuka.</b> Bebas dipakai, dipelajari, diubah, dan dibagikan, dan apa pun yang dibuat darinya harus tetap open source juga.",
+      "terminalLabel": "Memeriksa unduhan dengan cosign",
+      "checkYourself": "# periksa sendiri sebuah unduhan",
+      "appLogs": "# apa yang dicatat aplikasi sebelum pembaruan terinstal"
+    },
+    "roadmap": {
+      "kicker": "Peta jalan",
+      "title": "Ke mana IPAForge menuju.",
+      "done": "Selesai",
+      "started": "Dimulai",
+      "next": "Berikutnya",
+      "planned": "Direncanakan",
+      "engine": { "title": "Mesin dan aplikasinya", "body": "Penandatangan, lapisan perangkat, proses masuk ke Apple, layanan developer, installer, dan antarmuka." },
+      "guide": { "title": "Penggunaan pertama yang dipandu", "body": "Panduan penyiapan saat pertama kali membuka IPAForge, dan tur setiap halaman." },
+      "install": { "title": "Instal dan pramuat", "body": "SideStore sekali klik, sumber aplikasi, halaman Aplikasi, Perbaiki SideStore, kode QR, daftar periksa." },
+      "desktop": { "title": "Aplikasi desktop", "body": "Installer untuk Windows, macOS, dan Linux, rilis bertanda tangan, dan pembaruan otomatis." },
+      "management": { "title": "Alat manajemen", "body": "Halaman Portal Developer: sertifikat tim dan aplikasi yang ditandatangani masing-masing, App ID, profil, grup aplikasi, dan perangkat. File pairing per aplikasi, di satu tempat." },
+      "wireless": { "title": "Pairing nirkabel dan jarak jauh", "body": "File pairing jarak jauh iOS 17.4+ untuk SideStore, Wi-Fi tanpa usbmuxd, terowongan perangkat iOS 17.4+, serta Apple TV dan Vision Pro yang dipasangkan dengan kodenya. Berikutnya: instalasi ke Apple TV dan Vision Pro." },
+      "release": { "title": "1.0", "body": "Penandatanganan kode Windows dan notarisasi Apple, lebih banyak bahasa, tinjauan keamanan, dan penandatangan di npm." }
+    },
+    "faq": {
+      "kicker": "FAQ",
+      "title": "Baik untuk diketahui.",
+      "all": "Semua pertanyaan"
+    },
+    "final": {
+      "title": "Dapatkan IPAForge.",
+      "sub": "Gratis untuk Windows, macOS, dan Linux. Selalu memperbarui dirinya sendiri.",
+      "download": "Unduh <span class=\"ltr\">{version}</span>",
+      "star": "Beri bintang di GitHub",
+      "discord": "Gabung ke Discord",
+      "patreon": "Dukung di Patreon"
+    },
+    "shots": {
+      "install-home": {
+        "alt": "Halaman Instal IPAForge: SideStore atau LiveContainer dengan SideStore, kanalnya, dan rencana instalasi dengan sisa App ID minggu ini.",
+        "caption": "Pilih SideStore, atau LiveContainer dengan SideStore, dan lihat apa yang akan dipakai instalasi sebelum ada yang berubah: sisa App ID minggu ini, slot aplikasi gratis, sertifikat, dan tim."
+      },
+      "preload": {
+        "alt": "Halaman Pramuat dengan aplikasi dari katalog dan sebuah file .ipa terpilih, sudah diperiksa dan siap diinstal.",
+        "caption": "Tambahkan aplikasi dari katalog, dari sumber, dari tautan, atau dari file .ipa. Masing-masing diperiksa dulu terhadap iPhone-mu, lalu semuanya diinstal dalam satu kali jalan."
+      },
+      "apps": {
+        "alt": "Halaman Aplikasi yang menampilkan aplikasi terinstal beserta kapan masing-masing kedaluwarsa.",
+        "caption": "Setiap aplikasi yang kamu sideload dan kapan kedaluwarsanya. Refresh, perbarui, atau hapus, atau biarkan IPAForge memperbaruinya sendiri sebelum kedaluwarsa."
+      },
+      "developer": {
+        "alt": "Halaman Portal Developer: sertifikat tim, dengan siapa yang membuat masing-masing dan aplikasi mana di iPhone yang ditandatanganinya.",
+        "caption": "Lihat apa yang dimiliki Apple ID-mu di Apple: sertifikat dan aplikasi yang ditandatangani masing-masing, App ID dan berapa yang tersisa minggu ini, profil di iPhone-mu, grup aplikasi, dan perangkat terdaftar. Bersihkan yang tidak dipakai."
+      },
+      "repair": {
+        "alt": "Perbaiki SideStore memeriksa SideStore baris demi baris.",
+        "caption": "Perbaiki SideStore memeriksa siapa yang menandatanganinya, sertifikatnya, file pairing-nya, dan kapan kedaluwarsanya, lalu memperbaiki apa yang menghalanginya memperbarui dirinya sendiri."
+      },
+      "devices": {
+        "alt": "Halaman Perangkat dengan daftar periksa untuk sebuah iPhone.",
+        "caption": "Daftar periksa untuk setiap perangkat, sesuai versi iOS-nya: yang bisa dilihat IPAForge tercentang sendiri, yang hanya bisa kamu lihat di iPhone punya kotak untuk dicentang."
+      },
+      "sidestore-qr": {
+        "alt": "Kode QR yang menambahkan sumber ke SideStore.",
+        "caption": "Pindai kode dengan iPhone-mu untuk menambahkan sumber ke SideStore, atau agar SideStore menginstal aplikasi sendiri."
+      }
+    },
+    "downloadFor": "Unduh untuk {os}"
+  },
+  "install": {
+    "title": "Instal IPAForge di Windows, macOS, dan Linux",
+    "description": "Unduh IPAForge, buka pertama kali di macOS, Windows, atau Linux, hubungkan iPhone-mu, dan instal SideStore.",
+    "kicker": "Instal",
+    "h1": "Menginstal IPAForge",
+    "intro": "Unduhan, pembukaan pertama di setiap sistem, apa yang dibutuhkan iPhone-mu, dan penggunaan pertama.",
+    "card": "IPAForge untuk komputermu",
+    "cardSystems": "Windows, macOS, dan Linux",
+    "download": "Unduh",
+    "for": "IPAForge untuk {os}",
+    "mac": "File .dmg untuk Apple silicon (M1 dan yang lebih baru)",
+    "windows": "Installer .exe, yang memperbarui dirinya sendiri",
+    "linux": "AppImage, atau paket .deb atau .rpm",
+    "intel": "Mac Intel?"
+  },
+  "troubleshooting": {
+    "title": "Pemecahan masalah IPAForge: setiap error dan cara memperbaikinya",
+    "description": "Arti dari setiap {count} error IPAForge dan cara memperbaikinya: perangkat, Apple ID, unduhan, penandatanganan, dan instalasi.",
+    "kicker": "Pemecahan masalah",
+    "h1": "Saat ada yang gagal",
+    "intro": "Setiap error yang ditampilkan IPAForge punya kode. Cari kodenya, atau kata-kata di layarmu, untuk melihat artinya dan cara memperbaikinya.",
+    "search": "Cari {count} error: kode seperti apple.app_id_quota, atau kata seperti “terkunci”",
+    "searchLabel": "Cari error",
+    "filters": "Filter berdasarkan area",
+    "all": "Semua",
+    "count": "{count} error",
+    "countOf": "{shown} dari {count} error",
+    "empty": "Tidak ada error yang cocok. Coba dengan lebih sedikit kata, atau tanyakan di <a href=\"{discord}\">Discord</a>.",
+    "link": "Tautan ke error ini",
+    "areas": {
+      "device": "iPhone atau iPad",
+      "apple": "Apple ID",
+      "catalog": "Unduhan dan sumber",
+      "app": "Aplikasinya",
+      "net": "Jaringan",
+      "installer": "Instalasi",
+      "ipaforge": "IPAForge sendiri",
+      "other": "Lainnya"
+    }
+  },
+  "releases": {
+    "title": "Catatan rilis IPAForge: apa yang berubah di setiap versi",
+    "description": "Apa yang berubah di setiap versi IPAForge, dari yang terbaru: fitur baru, perbaikan, dan unduhan untuk Windows, macOS, dan Linux.",
+    "kicker": "Catatan rilis",
+    "h1": "Setiap versi, dari yang terbaru",
+    "intro": "Apa yang berubah di setiap rilis IPAForge. Aplikasi menampilkan perubahan yang sama di Yang baru.",
+    "latest": "Terbaru",
+    "downloads": "Unduhan",
+    "feedSubtitle": "Apa yang berubah di setiap versi IPAForge."
+  },
+  "faq": {
+    "title": "FAQ IPAForge: biaya, persyaratan, Apple ID, dan pembaruan",
+    "description": "Jawaban singkat tentang IPAForge: berapa biayanya, apa yang kamu butuhkan, peringatan saat pertama dibuka, kata sandimu, pembaruan, dan cara mendapat bantuan.",
+    "kicker": "FAQ",
+    "h1": "Pertanyaan yang sering diajukan",
+    "intro": "Jawaban singkat, masing-masing mengarah ke halaman yang berisi detailnya.",
+    "items": [
+      {
+        "q": "Apakah IPAForge gratis?",
+        "a": "Ya. IPAForge gratis dan open source di bawah GNU AGPL-3.0, dan Apple ID gratis sudah cukup untuk menggunakannya. Semua fitur gratis untuk semua orang; kalau ini menghemat waktumu, kamu bisa mendukungnya di <a href=\"https://patreon.com/IPAForge\">Patreon</a>."
+      },
+      {
+        "q": "Apakah saya perlu akun developer Apple berbayar?",
+        "a": "Tidak. Apple ID gratis sudah cukup, dalam batasan Apple: 3 aplikasi sideload sekaligus di setiap perangkat, 7 hari per tanda tangan, dan 10 App ID per minggu. IPAForge menampilkan masing-masing sebelum mengubah apa pun, dan memperbarui aplikasimu sebelum kedaluwarsa. Akun berbayar juga bisa dipakai, tanpa batasan tersebut."
+      },
+      {
+        "q": "Mengapa macOS atau Windows memberi peringatan saat saya membukanya?",
+        "a": "IPAForge belum dinotarisasi oleh Apple atau ditandatangani kodenya untuk Windows. <a href=\"/install/#opening-ipaforge-the-first-time\">Instal</a> menunjukkan langkah sekali saja untuk setiap sistem. Keduanya hadir bersama 1.0."
+      },
+      {
+        "q": "Apa yang saya butuhkan di Windows dan Linux?",
+        "a": "Di Windows, instal Apple Devices dari Microsoft Store, agar komputermu bisa berkomunikasi dengan iPhone. Di Linux, instal usbmuxd. macOS tidak membutuhkan tambahan apa pun."
+      },
+      {
+        "q": "iPhone dan iPad mana yang didukung?",
+        "a": "iOS 15 atau yang lebih baru dengan kode sandi. Di iOS 16 dan yang lebih baru, Mode Developer harus aktif; daftar periksa di halaman Perangkat menunjukkan caranya."
+      },
+      {
+        "q": "Ke mana kata sandi Apple ID saya dikirim?",
+        "a": "Hanya ke Apple. Jika kamu memilih untuk menyimpannya, kata sandi tetap terenkripsi di keychain sistem di komputermu."
+      },
+      {
+        "q": "Apakah IPAForge memperbarui dirinya sendiri?",
+        "a": "Ya. IPAForge memeriksa versi baru saat dibuka, dan menginstalnya hanya setelah tanda tangan rilisnya terverifikasi. Salinan yang diinstal dari .msi, .deb, atau .rpm memberi tahu saat versi baru tersedia, dan file mana yang harus diunduh. <a href=\"/releases/\">Catatan rilis</a> mencantumkan setiap versi."
+      },
+      {
+        "q": "Instalasi gagal. Lalu bagaimana?",
+        "a": "Setiap error punya kode dan perbaikannya langsung di dalam aplikasi. <a href=\"/troubleshooting/\">Pemecahan masalah</a> mencantumkan setiap kode. Masih buntu? Tanyakan di <a href=\"https://discord.gg/kGJn7NC5Zf\">Discord</a>, atau buka issue di GitHub dengan log terlampir (Log › Simpan di aplikasi)."
+      },
+      {
+        "q": "Apakah IPAForge bagian dari SideStore?",
+        "a": "Bukan. IPAForge adalah proyek independen yang menginstal SideStore dan bekerja berdampingan dengannya. IPAForge tidak berafiliasi dengan SideStore maupun Apple."
+      }
+    ]
+  },
+  "notFound": {
+    "title": "Halaman tidak ditemukan · IPAForge",
+    "description": "Halaman ini tidak ada.",
+    "h1": "Halaman ini tidak ada",
+    "intro": "Alamatnya mungkin sudah berubah. Semua halaman ada di bilah samping, atau kembali ke <a href=\"/\">beranda</a>."
+  }
+}
