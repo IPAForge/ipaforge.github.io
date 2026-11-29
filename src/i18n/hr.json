@@ -1,1 +1,274 @@
-{}
+{
+  "language": {
+    "label": "Jezik",
+    "notTranslated": "Ovaj dio još nije preveden pa se prikazuje na engleskom."
+  },
+  "header": {
+    "pages": "Stranice",
+    "switchTheme": "Promijeni temu",
+    "toLight": "Prebaci na svijetli način",
+    "toDark": "Prebaci na tamni način"
+  },
+  "nav": {
+    "install": "Instalacija",
+    "troubleshooting": "Rješavanje problema",
+    "releases": "Bilješke o izdanjima",
+    "faq": "Česta pitanja"
+  },
+  "footer": {
+    "links": "Poveznice",
+    "license": "Licenca AGPL-3.0",
+    "downloads": "Preuzimanja",
+    "report": "Prijavi problem",
+    "patreon": "Podrži na Patreonu",
+    "translate": "Pomozi s prijevodom"
+  },
+  "docs": {
+    "sidebar": "Dokumentacija",
+    "heading": "Dokumenti",
+    "onThisPage": "Na ovoj stranici",
+    "page": "Stranica",
+    "madeFrom": "Izrađeno iz <code>{source}</code> u repozitoriju IPAForgea.",
+    "edit": "Uredi ovu stranicu na GitHubu",
+    "report": "Prijavi problem"
+  },
+  "meta": {
+    "ogImageAlt": "IPAForge: instaliraj SideStore i vlastite aplikacije na iPhone i iPad iz sustava Windows, macOS i Linux.",
+    "feedTitle": "Izdanja IPAForgea"
+  },
+  "home": {
+    "title": "IPAForge: instaliraj SideStore iz sustava Windows, macOS i Linux",
+    "description": "IPAForge je besplatna desktop aplikacija otvorenog koda za Windows, macOS i Linux koja instalira SideStore i tvoje aplikacije na iPhone i iPad uz besplatni Apple ID.",
+    "hero": {
+      "whatsNew": "Pogledaj što je novo",
+      "line1": "Sideloadaj s bilo kojeg računala.",
+      "line2": "I neka tako i ostane.",
+      "lede": "IPAForge instalira SideStore i tvoje aplikacije na iPhone i iPad uz besplatni Apple ID, iz sustava Windows, macOS ili Linux. Sve provjeri prije nego što išta promijeni, a kad nešto ne uspije, kaže ti kako to popraviti.",
+      "download": "Preuzmi IPAForge",
+      "github": "Pogledaj na GitHubu",
+      "discord": "Pridruži se Discordu",
+      "intelQuestion": "Intel Mac?",
+      "intelLink": "Preuzmi Intel verziju",
+      "openSource": "Besplatno i otvorenog koda (AGPL-3.0)",
+      "systems": "Windows · macOS · Linux"
+    },
+    "showcase": {
+      "label": "Aplikacija",
+      "tabs": "Zasloni",
+      "install-home": "Instaliraj SideStore",
+      "preload": "Predinstaliraj aplikacije",
+      "apps": "Tvoje aplikacije",
+      "developer": "Portal za razvojne programere",
+      "repair": "Popravi SideStore",
+      "devices": "Popis provjere uređaja",
+      "sidestore-qr": "QR kodovi"
+    },
+    "limits": {
+      "kicker": "Besplatni Apple ID",
+      "title": "Appleova ograničenja, prikazana prije nego ih dosegneš.",
+      "sub": "Besplatni Apple ID može sideloadati, ali unutar pravila koja većina alata prepušta tebi da otkriješ. IPAForge ih broji umjesto tebe i kaže što će instalacija potrošiti.",
+      "appsUnit": "aplikacije",
+      "apps": "odjednom na svakom uređaju. IPAForge pita koju zamijeniti kad dosegneš ograničenje.",
+      "daysUnit": "dana",
+      "days": "po potpisu. IPAForge sam osvježava tvoje aplikacije prije nego isteknu.",
+      "appIdsUnit": "App ID-a tjedno",
+      "appIds": "prikazano prije instalacije, zajedno s time kad se oslobodi sljedeći."
+    },
+    "features": {
+      "kicker": "Značajke",
+      "title": "Sve što sideloading traži, u jednoj aplikaciji.",
+      "sidestore": { "title": "SideStore jednim klikom", "body": "SideStore ili LiveContainer sa SideStoreom, Stable ili Nightly. Datoteka za uparivanje i certifikat postavljaju se umjesto tebe." },
+      "preload": { "title": "Predinstaliraj svoje aplikacije", "body": "Ispusti .ipa datoteke, zalijepi poveznicu ili pregledaj katalog, SideStoreov izvor i bilo koji izvor u AltStore formatu koji dodaš." },
+      "refresh": { "title": "Aplikacije koje ne istječu", "body": "Vidi kad koja aplikacija istječe. Osvježavanje radi kao u SideStoreu: novi profil dok je tvoj certifikat valjan, bez ponovne instalacije." },
+      "repair": { "title": "Popravi SideStore", "body": "Redak po redak provjerava što sprječava SideStore da se sam osvježava i sve to popravlja odjednom." },
+      "qr": { "title": "QR kodovi za SideStore", "body": "Dodaj izvor u SideStore na svom iPhoneu ili neka SideStore instalira aplikaciju, skeniranjem koda." },
+      "checklist": { "title": "Popis provjere za svaki iPhone", "body": "Povjerenje, zaporka, način rada za razvojne programere, povjerenje u tvoj Apple ID, LocalDevVPN: što tvoja verzija iOS-a traži, označeno korak po korak." },
+      "recovery": { "title": "Oporavak, a ne slijepe ulice", "body": "Svaka pogreška ima zaslon s ispravcima koji se na nju odnose, dijagnostiku koju možeš kopirati i unaprijed ispunjenu prijavu greške." },
+      "progress": { "title": "Napredak uživo", "body": "Svaki korak pokazuje što radi: brzinu i preostalo vrijeme tijekom slanja aplikacije, Appleove korake i iOS-ov vlastiti napredak instalacije, preko USB-a ili Wi-Fi-ja." },
+      "logs": { "title": "Zapisnici koje možeš podijeliti", "body": "Svaki korak koji je IPAForge poduzeo, uz pretraživanje i filtre, spremljen u datoteku koju možeš priložiti prijavi greške." },
+      "accounts": { "title": "Više Apple ID-ova", "body": "Dvofaktorska prijava kodom na tvojim uređajima ili porukom. Čuva se u keychainu tvog sustava, besplatni i plaćeni timovi, uz brzu zamjenu kad Apple blokira jedan na uređaju." },
+      "anisette": { "title": "Anisette poslužitelji po tvom", "body": "IPAForge sam bira poslužitelj koji radi s SideStoreovog popisa, uz rezervni. Ili odaberi jedan, dodaj vlastiti i testiraj svaki." },
+      "updates": { "title": "Sam se ažurira", "body": "Nova verzija instalira se kad se IPAForge otvori, nakon što se provjeri potpis izdanja, a Što je novo kaže što se promijenilo." },
+      "languages": { "title": "Tvoj jezik, tvoj izgled", "body": "{count} jezika, uključujući pisanje zdesna nalijevo, i šest tema boja u svijetlom i tamnom načinu." }
+    },
+    "how": {
+      "kicker": "Kako radi",
+      "title": "Tri koraka do SideStorea.",
+      "step": "Korak {number}",
+      "plug": { "title": "Priključi svoj iPhone", "body": "Otključaj ga i dodirni Vjeruj. Popis provjere pokazuje što još tvoja verzija iOS-a traži, na primjer način rada za razvojne programere." },
+      "signIn": { "title": "Prijavi se svojim Apple ID-jem", "body": "Besplatni račun je dovoljan. Tvoja zaporka ide samo Appleu, a spremljeni Apple ID-ovi ostaju u keychainu tvog sustava." },
+      "install": { "title": "Instaliraj", "body": "IPAForge potpisuje SideStore, postavlja njegovu datoteku za uparivanje i certifikat te ga instalira, prikazujući svaki korak dok radi." }
+    },
+    "open": {
+      "kicker": "Otvoreno po dizajnu",
+      "title": "Možeš pročitati svaki redak i provjeriti svako preuzimanje.",
+      "typescript": "<b>Sve u TypeScriptu, bez zatvorenih pomoćnika.</b> Potpisivanje koda, komunikacija s uređajem i prijava u Apple napisani su od nule i otvoreni za čitanje.",
+      "signs": "<b>Potpisuje kao Apple.</b> Izlaz potpisivača podudara se s Appleovim vlastitim <span class=\"mono\">codesign</span> bajt po bajt na njegovim testnim primjerima, a Appleov verifikator ga prihvaća.",
+      "signed": "<b>Potpisana izdanja.</b> Svaka datoteka svakog izdanja nosi Sigstore potpis iz radnog toka izdanja, a IPAForge ga provjerava prije instalacije ažuriranja.",
+      "license": "<b>AGPL-3.0, i ostaje otvoreno.</b> Slobodno za korištenje, proučavanje, mijenjanje i dijeljenje, a sve što se iz njega izgradi mora ostati otvorenog koda.",
+      "terminalLabel": "Provjera preuzimanja pomoću cosigna",
+      "checkYourself": "# provjeri preuzimanje sam",
+      "appLogs": "# što aplikacija zapisuje prije instalacije ažuriranja"
+    },
+    "roadmap": {
+      "kicker": "Plan razvoja",
+      "title": "Kamo IPAForge ide.",
+      "done": "Gotovo",
+      "started": "Započeto",
+      "next": "Sljedeće",
+      "planned": "Planirano",
+      "engine": { "title": "Pogon i aplikacija", "body": "Potpisivač, sloj za uređaje, prijava u Apple, razvojne usluge, instalater i sučelje." },
+      "guide": { "title": "Vođeno prvo pokretanje", "body": "Vodič za postavljanje pri prvom otvaranju IPAForgea i obilazak svake stranice." },
+      "install": { "title": "Instalacija i predinstalacija", "body": "SideStore jednim klikom, izvori aplikacija, stranica Aplikacije, Popravi SideStore, QR kodovi, popis provjere." },
+      "desktop": { "title": "Desktop aplikacija", "body": "Instalacijski paketi za Windows, macOS i Linux, potpisana izdanja i automatska ažuriranja." },
+      "management": { "title": "Alati za upravljanje", "body": "Stranica Portal za razvojne programere: certifikati tvog tima i aplikacije koje svaki potpisuje, App ID-ovi, profili, grupe aplikacija i uređaji. Datoteke za uparivanje po aplikaciji, na jednom mjestu." },
+      "wireless": { "title": "Bežično i udaljeno uparivanje", "body": "Datoteka za udaljeno uparivanje za iOS 17.4+ za SideStore, Wi-Fi bez usbmuxd-a, tunel uređaja za iOS 17.4+ te Apple TV i Vision Pro uparen svojim kodom. Sljedeće: instalacija na Apple TV i Vision Pro." },
+      "release": { "title": "1.0", "body": "Potpisivanje koda za Windows i Appleova notarizacija, više jezika, sigurnosni pregled i potpisivač na npm-u." }
+    },
+    "faq": {
+      "kicker": "Česta pitanja",
+      "title": "Dobro je znati.",
+      "all": "Sva pitanja"
+    },
+    "final": {
+      "title": "Nabavi IPAForge.",
+      "sub": "Besplatno za Windows, macOS i Linux. Samo se održava ažurnim.",
+      "download": "Preuzmi <span class=\"ltr\">{version}</span>",
+      "star": "Označi zvjezdicom na GitHubu",
+      "discord": "Pridruži se Discordu",
+      "patreon": "Podrži na Patreonu"
+    },
+    "shots": {
+      "install-home": {
+        "alt": "IPAForgeova stranica Instalacija: SideStore ili LiveContainer sa SideStoreom, kanal i plan instalacije s App ID-ovima preostalima ovaj tjedan.",
+        "caption": "Odaberi SideStore ili LiveContainer sa SideStoreom i vidi što će instalacija potrošiti prije nego se išta promijeni: App ID-ovi preostali ovaj tjedan, slobodna mjesta za besplatne aplikacije, certifikat i tim."
+      },
+      "preload": {
+        "alt": "Stranica Predinstalacija s aplikacijama iz kataloga i odabranom .ipa datotekom, provjerenom i spremnom za instalaciju.",
+        "caption": "Dodaj aplikacije iz kataloga, iz izvora, s poveznice ili iz .ipa datoteka. Svaka se prvo provjeri na tvom iPhoneu, a zatim se sve instaliraju u jednom prolazu."
+      },
+      "apps": {
+        "alt": "Stranica Aplikacije s popisom instaliranih aplikacija i vremenom isteka svake.",
+        "caption": "Svaka aplikacija koju si sideloadao i kad istječe. Osvježi je, ažuriraj ili ukloni, ili pusti da je IPAForge sam osvježi prije isteka."
+      },
+      "developer": {
+        "alt": "Stranica Portal za razvojne programere: certifikati tima, s time tko je izradio koji i koje aplikacije na iPhoneu potpisuje.",
+        "caption": "Vidi što tvoj Apple ID drži kod Applea: certifikate i aplikacije koje svaki potpisuje, App ID-ove i koliko ih je ostalo ovaj tjedan, profile na tvom iPhoneu, grupe aplikacija i registrirane uređaje. Očisti ono što se ne koristi."
+      },
+      "repair": {
+        "alt": "Popravi SideStore provjerava SideStore redak po redak.",
+        "caption": "Popravi SideStore provjerava tko ga je potpisao, njegov certifikat, njegovu datoteku za uparivanje i kad istječe, a zatim popravlja ono što ga sprječava da se sam osvježava."
+      },
+      "devices": {
+        "alt": "Stranica Uređaji s popisom provjere za iPhone.",
+        "caption": "Popis provjere za svaki uređaj, prema njegovoj verziji iOS-a: ono što IPAForge vidi označi se samo, a za ono što samo ti vidiš na iPhoneu postoji kućica za označavanje."
+      },
+      "sidestore-qr": {
+        "alt": "QR kod koji dodaje izvor u SideStore.",
+        "caption": "Skeniraj kod svojim iPhoneom da dodaš izvor u SideStore ili da SideStore sam instalira aplikaciju."
+      }
+    },
+    "downloadFor": "Preuzmi za {os}"
+  },
+  "install": {
+    "title": "Instaliraj IPAForge na Windows, macOS i Linux",
+    "description": "Preuzmi IPAForge, otvori ga prvi put na macOS-u, Windowsima ili Linuxu, spoji svoj iPhone i instaliraj SideStore.",
+    "kicker": "Instalacija",
+    "h1": "Instalacija IPAForgea",
+    "intro": "Preuzimanje, prvo otvaranje na svakom sustavu, što tvoj iPhone treba i prvo pokretanje.",
+    "card": "IPAForge za tvoje računalo",
+    "cardSystems": "Windows, macOS i Linux",
+    "download": "Preuzmi",
+    "for": "IPAForge za {os}",
+    "mac": "Datoteka .dmg za Apple silicon (M1 i novije)",
+    "windows": "Instalacijski program .exe koji se sam ažurira",
+    "linux": "AppImage ili paket .deb ili .rpm",
+    "intel": "Intel Mac?"
+  },
+  "troubleshooting": {
+    "title": "Rješavanje problema s IPAForgeom: svaka pogreška i kako je popraviti",
+    "description": "Što znači svaka od {count} pogrešaka IPAForgea i kako je popraviti: uređaj, Apple ID, preuzimanja, potpisivanje i instalacija.",
+    "kicker": "Rješavanje problema",
+    "h1": "Kad nešto ne uspije",
+    "intro": "Svaka pogreška koju IPAForge prikaže ima kod. Potraži ga, ili riječi sa svog zaslona, da vidiš što znači i kako je popraviti.",
+    "search": "Pretraži {count} pogrešaka: kod poput apple.app_id_quota ili riječi poput „zaključan”",
+    "searchLabel": "Pretraži pogreške",
+    "filters": "Filtriraj po području",
+    "all": "Sve",
+    "count": "{count} pogrešaka",
+    "countOf": "{shown} od {count} pogrešaka",
+    "empty": "Nijedna pogreška ne odgovara. Pokušaj s manje riječi ili pitaj na <a href=\"{discord}\">Discordu</a>.",
+    "link": "Poveznica na ovu pogrešku",
+    "areas": {
+      "device": "iPhone ili iPad",
+      "apple": "Apple ID",
+      "catalog": "Preuzimanja i izvori",
+      "app": "Aplikacija",
+      "net": "Mreža",
+      "installer": "Instalacija",
+      "ipaforge": "Sam IPAForge",
+      "other": "Ostalo"
+    }
+  },
+  "releases": {
+    "title": "Bilješke o izdanjima IPAForgea: što se promijenilo u svakoj verziji",
+    "description": "Što se promijenilo u svakoj verziji IPAForgea, od najnovije: nove značajke, ispravci i preuzimanja za Windows, macOS i Linux.",
+    "kicker": "Bilješke o izdanjima",
+    "h1": "Svaka verzija, od najnovije",
+    "intro": "Što se promijenilo u svakom izdanju IPAForgea. Aplikacija iste promjene prikazuje u odjeljku Što je novo.",
+    "latest": "Najnovije",
+    "downloads": "Preuzimanja",
+    "feedSubtitle": "Što se promijenilo u svakoj verziji IPAForgea."
+  },
+  "faq": {
+    "title": "Česta pitanja o IPAForgeu: cijena, zahtjevi, Apple ID i ažuriranja",
+    "description": "Kratki odgovori o IPAForgeu: koliko košta, što ti treba, upozorenja pri prvom otvaranju, tvoja zaporka, ažuriranja i kako dobiti pomoć.",
+    "kicker": "Česta pitanja",
+    "h1": "Pitanja koja ljudi postavljaju",
+    "intro": "Kratki odgovori, a svaki upućuje na stranicu s detaljima.",
+    "items": [
+      {
+        "q": "Je li IPAForge besplatan?",
+        "a": "Da. IPAForge je besplatan i otvorenog koda pod licencom GNU AGPL-3.0, a za korištenje je dovoljan besplatni Apple ID. Sve značajke besplatne su za sve; ako ti štedi vrijeme, možeš ga podržati na <a href=\"https://patreon.com/IPAForge\">Patreonu</a>."
+      },
+      {
+        "q": "Trebam li plaćeni Appleov račun za razvojne programere?",
+        "a": "Ne. Besplatni Apple ID radi, unutar Appleovih ograničenja: 3 sideloadane aplikacije odjednom na svakom uređaju, 7 dana po potpisu i 10 App ID-ova tjedno. IPAForge prikazuje svako od njih prije nego išta promijeni i osvježava tvoje aplikacije prije isteka. Plaćeni račun također radi, bez tih ograničenja."
+      },
+      {
+        "q": "Zašto me macOS ili Windows upozorava kad ga otvorim?",
+        "a": "IPAForge još nije notariziran kod Applea niti potpisan kodom za Windows. <a href=\"/install/#opening-ipaforge-the-first-time\">Instalacija</a> prikazuje jednokratne korake za svaki sustav. Oboje stiže s verzijom 1.0."
+      },
+      {
+        "q": "Što mi treba na Windowsima i Linuxu?",
+        "a": "Na Windowsima instaliraj Apple Devices iz Microsoft Storea kako bi računalo moglo komunicirati s iPhoneom. Na Linuxu instaliraj usbmuxd. macOS ne treba ništa dodatno."
+      },
+      {
+        "q": "Koji iPhonei i iPadi rade?",
+        "a": "iOS 15 ili noviji sa zaporkom. Na iOS-u 16 i novijem mora biti uključen način rada za razvojne programere; popis provjere na stranici Uređaji pokazuje kako."
+      },
+      {
+        "q": "Kamo ide zaporka mog Apple ID-ja?",
+        "a": "Samo Appleu. Ako je odlučiš spremiti, ostaje šifrirana u keychainu tvog sustava na tvom računalu."
+      },
+      {
+        "q": "Ažurira li se IPAForge sam?",
+        "a": "Da. Provjerava ima li nove verzije kad se otvori i instalira je tek nakon što se provjeri potpis izdanja. Kopije instalirane iz .msi, .deb ili .rpm paketa javljaju kad je izašla nova verzija i koju datoteku preuzeti. <a href=\"/releases/\">Bilješke o izdanjima</a> navode svaku verziju."
+      },
+      {
+        "q": "Instalacija nije uspjela. Što sad?",
+        "a": "Svaka pogreška ima kod i svoj ispravak izravno u aplikaciji. <a href=\"/troubleshooting/\">Rješavanje problema</a> navodi svaki kod. Još si zaglavio/la? Pitaj na <a href=\"https://discord.gg/kGJn7NC5Zf\">Discordu</a> ili otvori issue na GitHubu s priloženim zapisnicima (Zapisnici › Spremi u aplikaciji)."
+      },
+      {
+        "q": "Je li IPAForge dio SideStorea?",
+        "a": "Ne. IPAForge je neovisan projekt koji instalira SideStore i radi uz njega. Nije povezan sa SideStoreom ni s Appleom."
+      }
+    ]
+  },
+  "notFound": {
+    "title": "Stranica nije pronađena · IPAForge",
+    "description": "Ova stranica ne postoji.",
+    "h1": "Ova stranica ne postoji",
+    "intro": "Adresa se možda promijenila. Sve stranice nalaze se na bočnoj traci, ili se vrati na <a href=\"/\">početnu stranicu</a>."
+  }
+}
