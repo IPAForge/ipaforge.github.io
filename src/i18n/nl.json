@@ -1,1 +1,274 @@
-{}
+{
+  "language": {
+    "label": "Taal",
+    "notTranslated": "Dit onderdeel is nog niet vertaald en wordt daarom in het Engels getoond."
+  },
+  "header": {
+    "pages": "Pagina's",
+    "switchTheme": "Thema wisselen",
+    "toLight": "Overschakelen naar lichte modus",
+    "toDark": "Overschakelen naar donkere modus"
+  },
+  "nav": {
+    "install": "Installeren",
+    "troubleshooting": "Probleemoplossing",
+    "releases": "Release-notes",
+    "faq": "Veelgestelde vragen"
+  },
+  "footer": {
+    "links": "Links",
+    "license": "AGPL-3.0-licentie",
+    "downloads": "Downloads",
+    "report": "Een probleem melden",
+    "patreon": "Steun ons op Patreon",
+    "translate": "Help met vertalen"
+  },
+  "docs": {
+    "sidebar": "Documentatie",
+    "heading": "Documentatie",
+    "onThisPage": "Op deze pagina",
+    "page": "Pagina",
+    "madeFrom": "Gemaakt op basis van <code>{source}</code> in de IPAForge-repository.",
+    "edit": "Deze pagina bewerken op GitHub",
+    "report": "Een probleem melden"
+  },
+  "meta": {
+    "ogImageAlt": "IPAForge: installeer SideStore en je eigen apps op iPhone en iPad vanaf Windows, macOS en Linux.",
+    "feedTitle": "IPAForge-releases"
+  },
+  "home": {
+    "title": "IPAForge: installeer SideStore vanaf Windows, macOS en Linux",
+    "description": "IPAForge is een gratis desktop-app met open source voor Windows, macOS en Linux die SideStore en je eigen apps op iPhone en iPad installeert met een gratis Apple ID.",
+    "hero": {
+      "whatsNew": "Bekijk wat er nieuw is",
+      "line1": "Sideload vanaf elke computer.",
+      "line2": "Houd het werkend.",
+      "lede": "IPAForge installeert SideStore en je eigen apps op iPhone en iPad met een gratis Apple ID, vanaf Windows, macOS of Linux. Het controleert alles voordat het iets wijzigt, en als er iets misgaat, vertelt het je hoe je het oplost.",
+      "download": "IPAForge downloaden",
+      "github": "Bekijk op GitHub",
+      "discord": "Word lid van de Discord",
+      "intelQuestion": "Intel-Mac?",
+      "intelLink": "Download de Intel-versie",
+      "openSource": "Gratis en open source (AGPL-3.0)",
+      "systems": "Windows · macOS · Linux"
+    },
+    "showcase": {
+      "label": "De app",
+      "tabs": "Schermen",
+      "install-home": "SideStore installeren",
+      "preload": "Apps vooraf laden",
+      "apps": "Je apps",
+      "developer": "Ontwikkelaarsportaal",
+      "repair": "SideStore herstellen",
+      "devices": "Checklist voor je apparaat",
+      "sidestore-qr": "QR-codes"
+    },
+    "limits": {
+      "kicker": "Gratis Apple ID",
+      "title": "De limieten van Apple, getoond voordat je ze bereikt.",
+      "sub": "Met een gratis Apple ID kun je sideloaden, binnen regels die de meeste tools je zelf laten ontdekken. IPAForge telt ze voor je mee en zegt wat een installatie gebruikt.",
+      "appsUnit": "apps",
+      "apps": "tegelijk op elk apparaat. IPAForge vraagt welke je wilt vervangen als je de limiet bereikt.",
+      "daysUnit": "dagen",
+      "days": "per handtekening. IPAForge vernieuwt je apps zelf voordat ze verlopen.",
+      "appIdsUnit": "App ID's per week",
+      "appIds": "getoond voor het installeren, met het moment waarop de volgende vrijkomt."
+    },
+    "features": {
+      "kicker": "Functies",
+      "title": "Alles wat sideloaden nodig heeft, in één app.",
+      "sidestore": { "title": "SideStore met één klik", "body": "SideStore, of LiveContainer met SideStore, Stable of Nightly. Het koppelbestand en het certificaat worden voor je geplaatst." },
+      "preload": { "title": "Laad je apps vooraf", "body": "Sleep .ipa-bestanden erheen, plak een link of blader door de catalogus, de bron van SideStore en elke bron in AltStore-indeling die je toevoegt." },
+      "refresh": { "title": "Apps die niet verlopen", "body": "Zie wanneer elke app verloopt. Vernieuwen werkt zoals in SideStore: een nieuw profiel zolang je certificaat geldig is, zonder iets opnieuw te installeren." },
+      "repair": { "title": "SideStore herstellen", "body": "Controleert regel voor regel wat SideStore ervan weerhoudt zichzelf te vernieuwen, en herstelt het in één keer." },
+      "qr": { "title": "QR-codes voor SideStore", "body": "Voeg een bron toe aan SideStore op je iPhone, of laat SideStore een app installeren, door een code te scannen." },
+      "checklist": { "title": "Een checklist voor elke iPhone", "body": "Vertrouwen, toegangscode, ontwikkelaarsmodus, je Apple ID vertrouwen, LocalDevVPN: wat jouw iOS-versie nodig heeft, onderweg afgevinkt." },
+      "recovery": { "title": "Herstel in plaats van doodlopende wegen", "body": "Elke fout heeft een scherm met de oplossingen die van toepassing zijn, diagnostiek die je kunt kopiëren en een vooraf ingevuld bugrapport." },
+      "progress": { "title": "Live voortgang", "body": "Elke stap laat zien wat hij doet: snelheid en resterende tijd bij het verzenden van de app, de stappen van Apple en de eigen installatievoortgang van iOS, via USB of wifi." },
+      "logs": { "title": "Logboeken die je kunt delen", "body": "Elke stap die IPAForge zette, met zoeken en filters, opgeslagen in een bestand dat je bij een bugrapport kunt voegen." },
+      "accounts": { "title": "Meerdere Apple ID's", "body": "Tweestapsaanmelding met een code op je apparaten of per sms. Bewaard in de sleutelhanger van je systeem, gratis en betaalde teams, met snel wisselen wanneer Apple er een op een apparaat blokkeert." },
+      "anisette": { "title": "Anisette-servers op jouw manier", "body": "IPAForge kiest zelf een werkende server uit de lijst van SideStore, met een reserve. Of kies er zelf een, voeg je eigen toe en test ze stuk voor stuk." },
+      "updates": { "title": "Werkt zichzelf bij", "body": "Een nieuwe versie wordt geïnstalleerd wanneer IPAForge opent, nadat de releasehandtekening is gecontroleerd, en Wat is er nieuw vertelt wat er veranderd is." },
+      "languages": { "title": "Jouw taal, jouw stijl", "body": "{count} talen, inclusief rechts naar links, en zes kleurthema's in licht en donker." }
+    },
+    "how": {
+      "kicker": "Hoe het werkt",
+      "title": "Drie stappen naar SideStore.",
+      "step": "Stap {number}",
+      "plug": { "title": "Sluit je iPhone aan", "body": "Ontgrendel hem en tik op Vertrouw. De checklist laat zien wat je iOS-versie verder nodig heeft, zoals de ontwikkelaarsmodus." },
+      "signIn": { "title": "Meld je aan met je Apple ID", "body": "Een gratis account werkt. Je wachtwoord gaat alleen naar Apple, en opgeslagen Apple ID's blijven in de sleutelhanger van je systeem." },
+      "install": { "title": "Installeren", "body": "IPAForge ondertekent SideStore, plaatst het koppelbestand en het certificaat en installeert het, en toont onderweg elke stap." }
+    },
+    "open": {
+      "kicker": "Open door ontwerp",
+      "title": "Je kunt elke regel lezen en elke download controleren.",
+      "typescript": "<b>Alles in TypeScript, geen gesloten hulpprogramma's.</b> Code signing, communicatie met het apparaat en aanmelden bij Apple zijn van de grond af geschreven en open om te lezen.",
+      "signs": "<b>Ondertekent zoals Apple.</b> De uitvoer van de ondertekenaar komt byte voor byte overeen met Apples eigen <span class=\"mono\">codesign</span> op de testfixtures, en Apples verifier accepteert hem.",
+      "signed": "<b>Ondertekende releases.</b> Elk bestand van elke release draagt een Sigstore-handtekening van de releaseworkflow, en IPAForge controleert die voordat een update wordt geïnstalleerd.",
+      "license": "<b>AGPL-3.0, en het blijft open.</b> Vrij te gebruiken, te bestuderen, te wijzigen en te delen, en alles wat ervan wordt gemaakt moet ook open source blijven.",
+      "terminalLabel": "Een download controleren met cosign",
+      "checkYourself": "# controleer zelf een download",
+      "appLogs": "# wat de app logt voordat een update wordt geïnstalleerd"
+    },
+    "roadmap": {
+      "kicker": "Roadmap",
+      "title": "Waar IPAForge naartoe gaat.",
+      "done": "Klaar",
+      "started": "Begonnen",
+      "next": "Volgende",
+      "planned": "Gepland",
+      "engine": { "title": "De engine en de app", "body": "Ondertekenaar, apparaatlaag, Apple-aanmelding, ontwikkelaarsservices, het installatieprogramma en de interface." },
+      "guide": { "title": "Begeleide eerste start", "body": "Een installatiegids de eerste keer dat je IPAForge opent, en een rondleiding langs elke pagina." },
+      "install": { "title": "Installeren en vooraf laden", "body": "SideStore met één klik, appbronnen, de pagina Apps, SideStore herstellen, QR-codes, de checklist." },
+      "desktop": { "title": "Desktop-app", "body": "Installatieprogramma's voor Windows, macOS en Linux, ondertekende releases en automatische updates." },
+      "management": { "title": "Beheertools", "body": "De pagina Ontwikkelaarsportaal: de certificaten van je team en de apps die elk certificaat ondertekent, App ID's, profielen, appgroepen en apparaten. Koppelbestanden per app, op één plek." },
+      "wireless": { "title": "Draadloos en extern koppelen", "body": "Het externe koppelbestand voor iOS 17.4+ voor SideStore, wifi zonder usbmuxd, de apparaattunnel voor iOS 17.4+, en Apple TV en Vision Pro gekoppeld met hun code. Straks: installeren op Apple TV en Vision Pro." },
+      "release": { "title": "1.0", "body": "Code signing voor Windows en notarisatie door Apple, meer talen, een beveiligingsreview en de ondertekenaar op npm." }
+    },
+    "faq": {
+      "kicker": "Veelgestelde vragen",
+      "title": "Goed om te weten.",
+      "all": "Alle vragen"
+    },
+    "final": {
+      "title": "Haal IPAForge.",
+      "sub": "Gratis voor Windows, macOS en Linux. Het houdt zichzelf up-to-date.",
+      "download": "<span class=\"ltr\">{version}</span> downloaden",
+      "star": "Ster op GitHub geven",
+      "discord": "Word lid van de Discord",
+      "patreon": "Steun ons op Patreon"
+    },
+    "shots": {
+      "install-home": {
+        "alt": "De pagina Installeren van IPAForge: SideStore of LiveContainer met SideStore, het kanaal en het installatieplan met de App ID's die deze week nog over zijn.",
+        "caption": "Kies SideStore, of LiveContainer met SideStore, en zie wat de installatie gebruikt voordat er iets verandert: App ID's die deze week nog over zijn, plekken voor gratis apps, het certificaat en het team."
+      },
+      "preload": {
+        "alt": "De pagina Vooraf laden met apps uit de catalogus en een gekozen .ipa-bestand, gecontroleerd en klaar om te installeren.",
+        "caption": "Voeg apps toe uit de catalogus, uit bronnen, via een link of uit .ipa-bestanden. Elke app wordt eerst gecontroleerd op je iPhone, daarna worden ze in één keer geïnstalleerd."
+      },
+      "apps": {
+        "alt": "De pagina Apps met de geïnstalleerde apps en wanneer elke app verloopt.",
+        "caption": "Elke app die je hebt gesideload en wanneer die verloopt. Vernieuw, werk bij of verwijder hem, of laat IPAForge hem zelf vernieuwen voordat hij verloopt."
+      },
+      "developer": {
+        "alt": "De pagina Ontwikkelaarsportaal: de certificaten van het team, met wie ze heeft gemaakt en welke apps op de iPhone elk certificaat ondertekent.",
+        "caption": "Zie wat je Apple ID bij Apple heeft staan: certificaten en de apps die elk certificaat ondertekent, App ID's en hoeveel er deze week nog over zijn, de profielen op je iPhone, appgroepen en geregistreerde apparaten. Ruim op wat niets gebruikt."
+      },
+      "repair": {
+        "alt": "SideStore herstellen controleert SideStore regel voor regel.",
+        "caption": "SideStore herstellen controleert wie het heeft ondertekend, het certificaat, het koppelbestand en wanneer het verloopt, en herstelt dan wat ervoor zorgt dat het zichzelf niet kan vernieuwen."
+      },
+      "devices": {
+        "alt": "De pagina Apparaten met de checklist voor een iPhone.",
+        "caption": "Een checklist voor elk apparaat, passend bij de iOS-versie: wat IPAForge ziet wordt vanzelf afgevinkt, wat alleen jij op de iPhone kunt zien heeft een vakje om af te vinken."
+      },
+      "sidestore-qr": {
+        "alt": "Een QR-code die een bron toevoegt aan SideStore.",
+        "caption": "Scan een code met je iPhone om een bron toe te voegen aan SideStore, of om SideStore zelf een app te laten installeren."
+      }
+    },
+    "downloadFor": "Downloaden voor {os}"
+  },
+  "install": {
+    "title": "IPAForge installeren op Windows, macOS en Linux",
+    "description": "Download IPAForge, open het de eerste keer op macOS, Windows of Linux, verbind je iPhone en installeer SideStore.",
+    "kicker": "Installeren",
+    "h1": "IPAForge installeren",
+    "intro": "Downloaden, de eerste keer openen op elk systeem, wat je iPhone nodig heeft en de eerste start.",
+    "card": "IPAForge voor je computer",
+    "cardSystems": "Windows, macOS en Linux",
+    "download": "Downloaden",
+    "for": "IPAForge voor {os}",
+    "mac": "De .dmg voor Apple silicon (M1 en nieuwer)",
+    "windows": "Het .exe-installatieprogramma, dat zichzelf bijwerkt",
+    "linux": "De AppImage, of een .deb- of .rpm-pakket",
+    "intel": "Intel-Mac?"
+  },
+  "troubleshooting": {
+    "title": "Probleemoplossing voor IPAForge: elke fout en hoe je hem oplost",
+    "description": "Wat elk van de {count} fouten van IPAForge betekent en hoe je ze oplost: apparaat, Apple ID, downloads, ondertekenen en installeren.",
+    "kicker": "Probleemoplossing",
+    "h1": "Als er iets misgaat",
+    "intro": "Elke fout die IPAForge toont heeft een code. Zoek op die code, of op de woorden op je scherm, om te zien wat hij betekent en hoe je hem oplost.",
+    "search": "Zoek in {count} fouten: een code zoals apple.app_id_quota, of woorden zoals “locked”",
+    "searchLabel": "Fouten zoeken",
+    "filters": "Filteren op gebied",
+    "all": "Alle",
+    "count": "{count} fouten",
+    "countOf": "{shown} van {count} fouten",
+    "empty": "Geen fout gevonden. Probeer minder woorden, of vraag het op <a href=\"{discord}\">Discord</a>.",
+    "link": "Link naar deze fout",
+    "areas": {
+      "device": "iPhone of iPad",
+      "apple": "Apple ID",
+      "catalog": "Downloads en bronnen",
+      "app": "De app",
+      "net": "Netwerk",
+      "installer": "Installeren",
+      "ipaforge": "IPAForge zelf",
+      "other": "Overig"
+    }
+  },
+  "releases": {
+    "title": "Release-notes van IPAForge: wat er in elke versie is veranderd",
+    "description": "Wat er in elke versie van IPAForge is veranderd, nieuwste eerst: nieuwe functies, oplossingen en de downloads voor Windows, macOS en Linux.",
+    "kicker": "Release-notes",
+    "h1": "Elke versie, nieuwste eerst",
+    "intro": "Wat er in elke release van IPAForge is veranderd. De app toont dezelfde wijzigingen onder Wat is er nieuw.",
+    "latest": "Nieuwste",
+    "downloads": "Downloads",
+    "feedSubtitle": "Wat er in elke versie van IPAForge is veranderd."
+  },
+  "faq": {
+    "title": "Veelgestelde vragen over IPAForge: kosten, vereisten, Apple ID en updates",
+    "description": "Korte antwoorden over IPAForge: wat het kost, wat je nodig hebt, de waarschuwingen bij het eerste gebruik, je wachtwoord, updates en hulp krijgen.",
+    "kicker": "Veelgestelde vragen",
+    "h1": "Vragen die mensen stellen",
+    "intro": "Korte antwoorden, elk met een verwijzing naar de pagina met de details.",
+    "items": [
+      {
+        "q": "Is IPAForge gratis?",
+        "a": "Ja. IPAForge is gratis en open source onder de GNU AGPL-3.0, en een gratis Apple ID is genoeg om het te gebruiken. Elke functie is gratis voor iedereen; als het je tijd bespaart, kun je het steunen op <a href=\"https://patreon.com/IPAForge\">Patreon</a>."
+      },
+      {
+        "q": "Heb ik een betaald Apple-ontwikkelaarsaccount nodig?",
+        "a": "Nee. Een gratis Apple ID werkt, binnen de limieten van Apple: 3 gesideloade apps tegelijk op elk apparaat, 7 dagen per handtekening en 10 App ID's per week. IPAForge toont elk daarvan voordat het iets wijzigt, en vernieuwt je apps voordat ze verlopen. Een betaald account werkt ook, zonder die limieten."
+      },
+      {
+        "q": "Waarom waarschuwt macOS of Windows me als ik het open?",
+        "a": "IPAForge is nog niet genotariseerd door Apple en nog niet voorzien van een codehandtekening voor Windows. <a href=\"/install/#opening-ipaforge-the-first-time\">Installeren</a> toont de eenmalige stappen voor elk systeem. Beide komen met 1.0."
+      },
+      {
+        "q": "Wat heb ik nodig op Windows en Linux?",
+        "a": "Installeer op Windows Apple Devices uit de Microsoft Store, zodat je computer met de iPhone kan praten. Installeer op Linux usbmuxd. macOS heeft niets extra's nodig."
+      },
+      {
+        "q": "Welke iPhones en iPads werken?",
+        "a": "iOS 15 of nieuwer met een toegangscode. Op iOS 16 en nieuwer moet de ontwikkelaarsmodus aan staan; de checklist op de pagina Apparaten laat zien hoe."
+      },
+      {
+        "q": "Waar gaat mijn Apple ID-wachtwoord naartoe?",
+        "a": "Alleen naar Apple. Als je ervoor kiest het op te slaan, blijft het versleuteld in de sleutelhanger van je systeem op je computer."
+      },
+      {
+        "q": "Werkt IPAForge zichzelf bij?",
+        "a": "Ja. Het controleert bij het openen op een nieuwe versie en installeert die pas nadat de releasehandtekening is gecontroleerd. Exemplaren die zijn geïnstalleerd vanuit een .msi, .deb of .rpm melden wanneer er een nieuwe versie is en welk bestand je moet downloaden. De <a href=\"/releases/\">Release-notes</a> vermelden elke versie."
+      },
+      {
+        "q": "Een installatie is mislukt. Wat nu?",
+        "a": "Elke fout heeft een code en de oplossing staat direct in de app. <a href=\"/troubleshooting/\">Probleemoplossing</a> vermeldt elke code. Kom je er nog niet uit? Vraag het op <a href=\"https://discord.gg/kGJn7NC5Zf\">Discord</a>, of open een issue op GitHub met de logboeken erbij (Logboeken › Opslaan in de app)."
+      },
+      {
+        "q": "Is IPAForge onderdeel van SideStore?",
+        "a": "Nee. IPAForge is een onafhankelijk project dat SideStore installeert en er naast werkt. Het is niet verbonden met SideStore of Apple."
+      }
+    ]
+  },
+  "notFound": {
+    "title": "Pagina niet gevonden · IPAForge",
+    "description": "Deze pagina bestaat niet.",
+    "h1": "Deze pagina bestaat niet",
+    "intro": "Het adres is misschien veranderd. Alle pagina's staan in de zijbalk, of ga terug naar de <a href=\"/\">startpagina</a>."
+  }
+}
