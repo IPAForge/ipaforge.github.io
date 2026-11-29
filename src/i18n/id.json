@@ -122,7 +122,7 @@
       "install": { "title": "Instal dan pramuat", "body": "SideStore sekali klik, sumber aplikasi, halaman Aplikasi, Perbaiki SideStore, kode QR, daftar periksa." },
       "desktop": { "title": "Aplikasi desktop", "body": "Installer untuk Windows, macOS, dan Linux, rilis bertanda tangan, dan pembaruan otomatis." },
       "management": { "title": "Alat manajemen", "body": "Halaman Portal Developer: sertifikat tim dan aplikasi yang ditandatangani masing-masing, App ID, profil, grup aplikasi, dan perangkat. File pairing per aplikasi, di satu tempat." },
-      "wireless": { "title": "Pairing nirkabel dan jarak jauh", "body": "File pairing jarak jauh iOS 17.4+ untuk SideStore, Wi-Fi tanpa usbmuxd, terowongan perangkat iOS 17.4+, serta Apple TV dan Vision Pro yang dipasangkan dengan kodenya. Berikutnya: instalasi ke Apple TV dan Vision Pro." },
+      "wireless": { "title": "Pairing nirkabel dan jarak jauh", "body": "File pairing jarak jauh iOS 17.4+ untuk SideStore, Wi-Fi tanpa usbmuxd, terowongan perangkat iOS 17.4+, Apple TV dan Vision Pro yang dipasangkan dengan kodenya, serta instalasi ke keduanya (belum diuji pada Apple TV atau Vision Pro sungguhan)." },
       "release": { "title": "1.0", "body": "Penandatanganan kode Windows dan notarisasi Apple, lebih banyak bahasa, tinjauan keamanan, dan penandatangan di npm." }
     },
     "faq": {

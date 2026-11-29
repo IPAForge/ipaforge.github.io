@@ -122,7 +122,7 @@
       "install": { "title": "安裝與預載", "body": "一鍵安裝 SideStore、App 來源、「App」頁面、修復 SideStore、QR Code、檢查清單。" },
       "desktop": { "title": "桌面 App", "body": "適用於 Windows、macOS 和 Linux 的安裝程式、簽署過的版本，以及自動更新。" },
       "management": { "title": "管理工具", "body": "「開發者入口網站」頁面：你的團隊憑證與各自簽署的 App、App ID、描述檔、App 群組和裝置。每個 App 的配對檔案，集中在同一處。" },
-      "wireless": { "title": "無線與遠端配對", "body": "適用於 SideStore 的 iOS 17.4 以上遠端配對檔案、不需 usbmuxd 的 Wi-Fi、iOS 17.4 以上的裝置通道，以及以代碼配對的 Apple TV 和 Vision Pro。接下來：安裝到 Apple TV 和 Vision Pro。" },
+      "wireless": { "title": "無線與遠端配對", "body": "適用於 SideStore 的 iOS 17.4 以上遠端配對檔案、不需 usbmuxd 的 Wi-Fi、iOS 17.4 以上的裝置通道、以代碼配對的 Apple TV 和 Vision Pro，以及安裝到這些裝置（尚未在真實的 Apple TV 或 Vision Pro 上測試）。" },
       "release": { "title": "1.0", "body": "Windows 程式碼簽署和 Apple 公證、更多語言、安全性審查，以及 npm 上的簽署器。" }
     },
     "faq": {

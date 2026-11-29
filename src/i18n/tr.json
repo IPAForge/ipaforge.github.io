@@ -122,7 +122,7 @@
       "install": { "title": "Yükleme ve ön yükleme", "body": "Tek tıkla SideStore, uygulama kaynakları, Uygulamalar sayfası, SideStore'u onar, QR kodları, denetim listesi." },
       "desktop": { "title": "Masaüstü uygulaması", "body": "Windows, macOS ve Linux için yükleyiciler, imzalı sürümler ve otomatik güncellemeler." },
       "management": { "title": "Yönetim araçları", "body": "Geliştirici Portalı sayfası: ekibinizin sertifikaları ve her birinin imzaladığı uygulamalar, App ID'ler, profiller, uygulama grupları ve cihazlar. Uygulama başına eşleştirme dosyaları, tek yerde." },
-      "wireless": { "title": "Kablosuz ve uzaktan eşleştirme", "body": "SideStore için iOS 17.4+ uzaktan eşleştirme dosyası, usbmuxd olmadan Wi-Fi, iOS 17.4+ cihaz tüneli ve koduyla eşleştirilen Apple TV ile Vision Pro. Sırada: Apple TV ve Vision Pro'ya yükleme." },
+      "wireless": { "title": "Kablosuz ve uzaktan eşleştirme", "body": "SideStore için iOS 17.4+ uzaktan eşleştirme dosyası, usbmuxd olmadan Wi-Fi, iOS 17.4+ cihaz tüneli, koduyla eşleştirilen Apple TV ile Vision Pro ve bunlara yükleme (henüz gerçek bir Apple TV veya Vision Pro üzerinde test edilmedi)." },
       "release": { "title": "1.0", "body": "Windows kod imzalama ve Apple noter onayı, daha fazla dil, bir güvenlik incelemesi ve npm'de imzalayıcı." }
     },
     "faq": {

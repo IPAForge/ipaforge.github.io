@@ -122,7 +122,7 @@
       "install": { "title": "Telepítés és előtöltés", "body": "SideStore egy kattintással, alkalmazásforrások, az Alkalmazások oldal, SideStore javítása, QR-kódok, az ellenőrzőlista." },
       "desktop": { "title": "Asztali alkalmazás", "body": "Telepítők Windowsra, macOS-re és Linuxra, aláírt kiadások és automatikus frissítések." },
       "management": { "title": "Kezelőeszközök", "body": "A Fejlesztői portál oldal: a csapatod tanúsítványai és az általuk aláírt alkalmazások, App ID-k, profilok, alkalmazáscsoportok és eszközök. Párosítási fájlok alkalmazásonként, egy helyen." },
-      "wireless": { "title": "Vezeték nélküli és távoli párosítás", "body": "Az iOS 17.4+ távoli párosítási fájlja a SideStore-hoz, Wi-Fi usbmuxd nélkül, az iOS 17.4+ eszközalagút, valamint a kódjukkal párosított Apple TV és Vision Pro. Következik: telepítés Apple TV-re és Vision Pro-ra." },
+      "wireless": { "title": "Vezeték nélküli és távoli párosítás", "body": "Az iOS 17.4+ távoli párosítási fájlja a SideStore-hoz, Wi-Fi usbmuxd nélkül, az iOS 17.4+ eszközalagút, a kódjukkal párosított Apple TV és Vision Pro, valamint a telepítés rájuk (valódi Apple TV-n vagy Vision Pro-n még nem tesztelve)." },
       "release": { "title": "1.0", "body": "Windows kódaláírás és Apple-hitelesítés (notarizálás), további nyelvek, biztonsági felülvizsgálat és az aláíró az npm-en." }
     },
     "faq": {

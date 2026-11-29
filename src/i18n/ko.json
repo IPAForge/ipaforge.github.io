@@ -122,7 +122,7 @@
       "install": { "title": "설치와 미리 넣기", "body": "원클릭 SideStore, 앱 소스, 앱 페이지, SideStore 복구, QR 코드, 체크리스트." },
       "desktop": { "title": "데스크톱 앱", "body": "Windows, macOS, Linux용 설치 파일, 서명된 릴리스, 자동 업데이트." },
       "management": { "title": "관리 도구", "body": "개발자 포털 페이지: 팀의 인증서와 각 인증서가 서명하는 앱, App ID, 프로파일, 앱 그룹, 기기. 앱별 페어링 파일을 한곳에서 관리합니다." },
-      "wireless": { "title": "무선 및 원격 페어링", "body": "SideStore용 iOS 17.4+ 원격 페어링 파일, usbmuxd 없는 Wi-Fi, iOS 17.4+ 기기 터널, 코드로 페어링하는 Apple TV와 Vision Pro. 다음: Apple TV와 Vision Pro에 설치." },
+      "wireless": { "title": "무선 및 원격 페어링", "body": "SideStore용 iOS 17.4+ 원격 페어링 파일, usbmuxd 없는 Wi-Fi, iOS 17.4+ 기기 터널, 코드로 페어링하는 Apple TV와 Vision Pro, 그리고 이들에 설치(실제 Apple TV와 Vision Pro에서는 아직 테스트하지 않았습니다)." },
       "release": { "title": "1.0", "body": "Windows 코드 서명과 Apple 공증, 더 많은 언어, 보안 검토, npm의 서명기." }
     },
     "faq": {

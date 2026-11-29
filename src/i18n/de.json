@@ -122,7 +122,7 @@
       "install": { "title": "Installieren und Vorladen", "body": "SideStore mit einem Klick, App-Quellen, die Seite Apps, SideStore reparieren, QR-Codes, die Checkliste." },
       "desktop": { "title": "Desktop-App", "body": "Installer für Windows, macOS und Linux, signierte Versionen und automatische Updates." },
       "management": { "title": "Verwaltungswerkzeuge", "body": "Die Seite Entwicklerportal: die Zertifikate deines Teams und die Apps, die jedes signiert, App-IDs, Profile, App-Gruppen und Geräte. Kopplungsdateien pro App, an einem Ort." },
-      "wireless": { "title": "Drahtlos und Remote-Kopplung", "body": "Die Remote-Kopplungsdatei für iOS 17.4 und neuer für SideStore, WLAN ohne usbmuxd, der Gerätetunnel für iOS 17.4 und neuer sowie Apple TV und Vision Pro, gekoppelt per Code. Als Nächstes: Installieren auf Apple TV und Vision Pro." },
+      "wireless": { "title": "Drahtlos und Remote-Kopplung", "body": "Die Remote-Kopplungsdatei für iOS 17.4 und neuer für SideStore, WLAN ohne usbmuxd, der Gerätetunnel für iOS 17.4 und neuer, Apple TV und Vision Pro, gekoppelt per Code, sowie das Installieren darauf (noch nicht auf einem echten Apple TV oder Vision Pro getestet)." },
       "release": { "title": "1.0", "body": "Code-Signatur für Windows und Notarisierung durch Apple, mehr Sprachen, ein Sicherheits-Review und der Signierer auf npm." }
     },
     "faq": {

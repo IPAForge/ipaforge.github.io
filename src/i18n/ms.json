@@ -122,7 +122,7 @@
       "install": { "title": "Pasang dan pramuat", "body": "SideStore dengan satu klik, sumber aplikasi, halaman Aplikasi, Baiki SideStore, kod QR, senarai semak." },
       "desktop": { "title": "Aplikasi desktop", "body": "Pemasang untuk Windows, macOS dan Linux, keluaran bertandatangan, dan kemas kini automatik." },
       "management": { "title": "Alat pengurusan", "body": "Halaman Portal Pembangun: sijil pasukan anda dan aplikasi yang ditandatangani oleh setiap satu, App ID, profil, kumpulan aplikasi dan peranti. Fail pemasangan bagi setiap aplikasi, di satu tempat." },
-      "wireless": { "title": "Pemasangan tanpa wayar dan jauh", "body": "Fail pemasangan jauh iOS 17.4+ untuk SideStore, Wi-Fi tanpa usbmuxd, terowong peranti iOS 17.4+, dan Apple TV serta Vision Pro yang dipasangkan dengan kodnya. Seterusnya: memasang pada Apple TV dan Vision Pro." },
+      "wireless": { "title": "Pemasangan tanpa wayar dan jauh", "body": "Fail pemasangan jauh iOS 17.4+ untuk SideStore, Wi-Fi tanpa usbmuxd, terowong peranti iOS 17.4+, Apple TV serta Vision Pro yang dipasangkan dengan kodnya, dan pemasangan pada kedua-duanya (belum diuji pada Apple TV atau Vision Pro sebenar)." },
       "release": { "title": "1.0", "body": "Penandatanganan kod Windows dan notarisasi Apple, lebih banyak bahasa, semakan keselamatan, dan penandatangan di npm." }
     },
     "faq": {
