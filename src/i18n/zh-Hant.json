@@ -1,1 +1,274 @@
-{}
+{
+  "language": {
+    "label": "語言",
+    "notTranslated": "這個部分尚未翻譯，所以以英文顯示。"
+  },
+  "header": {
+    "pages": "頁面",
+    "switchTheme": "切換主題",
+    "toLight": "切換為淺色模式",
+    "toDark": "切換為深色模式"
+  },
+  "nav": {
+    "install": "安裝",
+    "troubleshooting": "疑難排解",
+    "releases": "版本說明",
+    "faq": "常見問題"
+  },
+  "footer": {
+    "links": "連結",
+    "license": "AGPL-3.0 授權",
+    "downloads": "下載",
+    "report": "回報問題",
+    "patreon": "在 Patreon 上支持我們",
+    "translate": "協助翻譯"
+  },
+  "docs": {
+    "sidebar": "說明文件",
+    "heading": "文件",
+    "onThisPage": "本頁內容",
+    "page": "頁面",
+    "madeFrom": "由 IPAForge 儲存庫中的 <code>{source}</code> 產生。",
+    "edit": "在 GitHub 上編輯此頁面",
+    "report": "回報問題"
+  },
+  "meta": {
+    "ogImageAlt": "IPAForge：從 Windows、macOS 和 Linux 將 SideStore 與你自己的 App 安裝到 iPhone 和 iPad。",
+    "feedTitle": "IPAForge 版本發布"
+  },
+  "home": {
+    "title": "IPAForge：從 Windows、macOS 和 Linux 安裝 SideStore",
+    "description": "IPAForge 是適用於 Windows、macOS 和 Linux 的免費開源桌面 App，只需免費的 Apple ID，就能將 SideStore 與你自己的 App 安裝到 iPhone 和 iPad。",
+    "hero": {
+      "whatsNew": "查看新內容",
+      "line1": "在任何電腦上側載。",
+      "line2": "讓它持續運作。",
+      "lede": "IPAForge 使用免費的 Apple ID，從 Windows、macOS 或 Linux 將 SideStore 與你自己的 App 安裝到 iPhone 和 iPad。它會在變更任何內容之前先檢查一切，出錯時也會告訴你如何修正。",
+      "download": "下載 IPAForge",
+      "github": "在 GitHub 上查看",
+      "discord": "加入 Discord",
+      "intelQuestion": "使用 Intel Mac？",
+      "intelLink": "下載 Intel 版本",
+      "openSource": "免費且開放原始碼（AGPL-3.0）",
+      "systems": "Windows · macOS · Linux"
+    },
+    "showcase": {
+      "label": "App 介紹",
+      "tabs": "畫面",
+      "install-home": "安裝 SideStore",
+      "preload": "預載 App",
+      "apps": "你的 App",
+      "developer": "開發者入口網站",
+      "repair": "修復 SideStore",
+      "devices": "裝置檢查清單",
+      "sidestore-qr": "QR Code"
+    },
+    "limits": {
+      "kicker": "免費 Apple ID",
+      "title": "Apple 的限制，在你碰到之前先告訴你。",
+      "sub": "免費的 Apple ID 可以側載，但有多數工具讓你自己摸索的規則。IPAForge 會替你計算，並告訴你一次安裝會用掉多少。",
+      "appsUnit": "個 App",
+      "apps": "每部裝置同時可裝的數量。達到上限時，IPAForge 會問你要替換哪一個。",
+      "daysUnit": "天",
+      "days": "每次簽署的有效期。IPAForge 會在 App 到期前自動更新。",
+      "appIdsUnit": "個 App ID，每週",
+      "appIds": "安裝前就會顯示，並告知下一個何時釋出。"
+    },
+    "features": {
+      "kicker": "功能",
+      "title": "側載所需的一切，盡在一個 App。",
+      "sidestore": { "title": "一鍵安裝 SideStore", "body": "SideStore，或搭配 SideStore 的 LiveContainer，可選 Stable 或 Nightly。配對檔案和憑證會自動為你放好。" },
+      "preload": { "title": "預載你的 App", "body": "拖放 .ipa 檔案、貼上連結，或瀏覽目錄、SideStore 的來源，以及你新增的任何 AltStore 格式來源。" },
+      "refresh": { "title": "不會過期的 App", "body": "隨時查看每個 App 何時到期。更新方式與 SideStore 相同：只要憑證有效就換發新的描述檔，不必重新安裝。" },
+      "repair": { "title": "修復 SideStore", "body": "逐項檢查是什麼讓 SideStore 無法自動更新，並一次修好。" },
+      "qr": { "title": "SideStore 的 QR Code", "body": "掃描 QR Code，即可在 iPhone 上的 SideStore 新增來源，或讓 SideStore 安裝 App。" },
+      "checklist": { "title": "每部 iPhone 專屬的檢查清單", "body": "信任、密碼、開發者模式、信任你的 Apple ID、LocalDevVPN：你的 iOS 版本需要什麼，完成一項就勾選一項。" },
+      "recovery": { "title": "有解法，而不是死路", "body": "每個錯誤都有專屬畫面，列出適用的修正方法、可複製的診斷資訊，以及預先填好的錯誤回報。" },
+      "progress": { "title": "即時進度", "body": "每個步驟都會顯示正在做什麼：傳送 App 時的速度和剩餘時間、Apple 的各個步驟，以及 iOS 自己的安裝進度，無論透過 USB 或 Wi-Fi。" },
+      "logs": { "title": "可分享的記錄", "body": "IPAForge 執行的每個步驟，支援搜尋和篩選，並可儲存成檔案附在錯誤回報中。" },
+      "accounts": { "title": "多個 Apple ID", "body": "雙重認證登入，驗證碼可從你的裝置或簡訊取得。安全保存在系統鑰匙圈，支援免費和付費團隊，當 Apple 在某部裝置上封鎖其中一個時，可快速切換。" },
+      "anisette": { "title": "依你的方式使用 Anisette 伺服器", "body": "IPAForge 會自動從 SideStore 的清單中挑選可用的伺服器，並備有備援。你也可以自己選擇、加入自己的伺服器，並逐一測試。" },
+      "updates": { "title": "自動更新", "body": "IPAForge 開啟時會安裝新版本，前提是其發行簽章驗證通過，「新內容」會告訴你有哪些變更。" },
+      "languages": { "title": "你的語言，你的風格", "body": "支援 {count} 種語言（包含由右至左書寫的語言），以及淺色與深色下的六種色彩主題。" }
+    },
+    "how": {
+      "kicker": "運作方式",
+      "title": "三個步驟，裝好 SideStore。",
+      "step": "步驟 {number}",
+      "plug": { "title": "連接你的 iPhone", "body": "解鎖後點一下「信任」。檢查清單會顯示你的 iOS 版本還需要什麼，例如開發者模式。" },
+      "signIn": { "title": "以 Apple ID 登入", "body": "免費帳號即可。你的密碼只會傳給 Apple，儲存的 Apple ID 則保存在系統鑰匙圈。" },
+      "install": { "title": "安裝", "body": "IPAForge 會簽署 SideStore、放置它的配對檔案和憑證，然後安裝，並隨時顯示每個步驟。" }
+    },
+    "open": {
+      "kicker": "開放的設計",
+      "title": "每一行程式碼都能閱讀，每個下載都能驗證。",
+      "typescript": "<b>全部使用 TypeScript，沒有封閉的輔助程式。</b>程式碼簽署、與裝置通訊，以及登入 Apple 都是從頭撰寫，並公開供人閱讀。",
+      "signs": "<b>簽署方式與 Apple 相同。</b>在其測試樣本上，簽署器的輸出與 Apple 自己的 <span class=\"mono\">codesign</span> 逐位元組相同，Apple 的驗證程式也會接受。",
+      "signed": "<b>簽署過的版本。</b>每個版本的每個檔案都帶有發行工作流程產生的 Sigstore 簽章，IPAForge 在安裝更新前會先檢查。",
+      "license": "<b>AGPL-3.0，並將持續開放。</b>可自由使用、研究、修改和分享，而且以它為基礎建立的作品也必須保持開放原始碼。",
+      "terminalLabel": "使用 cosign 驗證下載檔案",
+      "checkYourself": "# 自行驗證下載檔案",
+      "appLogs": "# 安裝更新前，App 會記錄的內容"
+    },
+    "roadmap": {
+      "kicker": "路線圖",
+      "title": "IPAForge 的未來方向。",
+      "done": "已完成",
+      "started": "已開始",
+      "next": "下一步",
+      "planned": "規劃中",
+      "engine": { "title": "引擎與 App", "body": "簽署器、裝置層、Apple 登入、開發者服務、安裝程式和介面。" },
+      "guide": { "title": "引導式首次執行", "body": "第一次開啟 IPAForge 時的設定引導，以及每個頁面的導覽。" },
+      "install": { "title": "安裝與預載", "body": "一鍵安裝 SideStore、App 來源、「App」頁面、修復 SideStore、QR Code、檢查清單。" },
+      "desktop": { "title": "桌面 App", "body": "適用於 Windows、macOS 和 Linux 的安裝程式、簽署過的版本，以及自動更新。" },
+      "management": { "title": "管理工具", "body": "「開發者入口網站」頁面：你的團隊憑證與各自簽署的 App、App ID、描述檔、App 群組和裝置。每個 App 的配對檔案，集中在同一處。" },
+      "wireless": { "title": "無線與遠端配對", "body": "適用於 SideStore 的 iOS 17.4 以上遠端配對檔案、不需 usbmuxd 的 Wi-Fi、iOS 17.4 以上的裝置通道，以及以代碼配對的 Apple TV 和 Vision Pro。接下來：安裝到 Apple TV 和 Vision Pro。" },
+      "release": { "title": "1.0", "body": "Windows 程式碼簽署和 Apple 公證、更多語言、安全性審查，以及 npm 上的簽署器。" }
+    },
+    "faq": {
+      "kicker": "常見問題",
+      "title": "值得一知。",
+      "all": "所有問題"
+    },
+    "final": {
+      "title": "取得 IPAForge。",
+      "sub": "適用於 Windows、macOS 和 Linux，免費，並會自動保持最新。",
+      "download": "下載 <span class=\"ltr\">{version}</span>",
+      "star": "在 GitHub 上加星號",
+      "discord": "加入 Discord",
+      "patreon": "在 Patreon 上支持我們"
+    },
+    "shots": {
+      "install-home": {
+        "alt": "IPAForge 的「安裝」頁面：SideStore 或搭配 SideStore 的 LiveContainer、頻道，以及顯示本週剩餘 App ID 的安裝計畫。",
+        "caption": "選擇 SideStore，或搭配 SideStore 的 LiveContainer，並在任何內容變更前查看這次安裝會用掉什麼：本週剩餘的 App ID、免費 App 名額、憑證和團隊。"
+      },
+      "preload": {
+        "alt": "「預載」頁面，包含目錄中的 App 和一個已選擇的 .ipa 檔案，已檢查完畢並準備好安裝。",
+        "caption": "可從目錄、來源、連結或 .ipa 檔案新增 App。每一個都會先對照你的 iPhone 檢查，然後一次安裝完成。"
+      },
+      "apps": {
+        "alt": "「App」頁面，列出已安裝的 App 及各自的到期時間。",
+        "caption": "你側載的每個 App 及其到期時間。你可以更新、升級或移除它，也可以讓 IPAForge 在到期前自動更新。"
+      },
+      "developer": {
+        "alt": "「開發者入口網站」頁面：團隊的憑證，顯示各自的建立者，以及它在 iPhone 上簽署了哪些 App。",
+        "caption": "查看你的 Apple ID 在 Apple 那裡持有什麼：憑證和各自簽署的 App、App ID 及本週剩餘數量、iPhone 上的描述檔、App 群組和已註冊的裝置。清除沒有人使用的項目。"
+      },
+      "repair": {
+        "alt": "修復 SideStore 逐項檢查 SideStore。",
+        "caption": "修復 SideStore 會檢查簽署者、憑證、配對檔案和到期時間，然後修正讓它無法自動更新的問題。"
+      },
+      "devices": {
+        "alt": "「裝置」頁面，顯示 iPhone 的檢查清單。",
+        "caption": "每部裝置都有依其 iOS 版本而定的檢查清單：IPAForge 看得到的會自動勾選，只有你能在 iPhone 上確認的則有核取方塊可勾選。"
+      },
+      "sidestore-qr": {
+        "alt": "用來在 SideStore 新增來源的 QR Code。",
+        "caption": "用 iPhone 掃描 QR Code，即可在 SideStore 新增來源，或讓 SideStore 自己安裝 App。"
+      }
+    },
+    "downloadFor": "下載 {os} 版"
+  },
+  "install": {
+    "title": "在 Windows、macOS 和 Linux 上安裝 IPAForge",
+    "description": "下載 IPAForge，在 macOS、Windows 或 Linux 上第一次開啟，連接你的 iPhone，然後安裝 SideStore。",
+    "kicker": "安裝",
+    "h1": "安裝 IPAForge",
+    "intro": "下載、在各系統上第一次開啟、你的 iPhone 需要什麼，以及第一次執行。",
+    "card": "適用於你的電腦的 IPAForge",
+    "cardSystems": "Windows、macOS 和 Linux",
+    "download": "下載",
+    "for": "適用於 {os} 的 IPAForge",
+    "mac": "適用於 Apple 晶片（M1 及更新機型）的 .dmg",
+    "windows": "會自動更新的 .exe 安裝程式",
+    "linux": "AppImage，或 .deb、.rpm 套件",
+    "intel": "使用 Intel Mac？"
+  },
+  "troubleshooting": {
+    "title": "IPAForge 疑難排解：每個錯誤與修正方法",
+    "description": "IPAForge 的 {count} 個錯誤各代表什麼以及如何修正：裝置、Apple ID、下載、簽署與安裝。",
+    "kicker": "疑難排解",
+    "h1": "發生錯誤時",
+    "intro": "IPAForge 顯示的每個錯誤都有代碼。搜尋該代碼或畫面上的文字，即可了解它的意思和修正方法。",
+    "search": "搜尋 {count} 個錯誤：像 apple.app_id_quota 這樣的代碼，或像「locked」這樣的詞",
+    "searchLabel": "搜尋錯誤",
+    "filters": "依類別篩選",
+    "all": "全部",
+    "count": "{count} 個錯誤",
+    "countOf": "{count} 個錯誤中的 {shown} 個",
+    "empty": "沒有符合的錯誤。請試試較少的字詞，或到 <a href=\"{discord}\">Discord</a> 詢問。",
+    "link": "此錯誤的連結",
+    "areas": {
+      "device": "iPhone 或 iPad",
+      "apple": "Apple ID",
+      "catalog": "下載與來源",
+      "app": "App 本身",
+      "net": "網路",
+      "installer": "安裝",
+      "ipaforge": "IPAForge 本身",
+      "other": "其他"
+    }
+  },
+  "releases": {
+    "title": "IPAForge 版本說明：每個版本的變更",
+    "description": "IPAForge 每個版本的變更，由新到舊：新功能、修正，以及 Windows、macOS 和 Linux 的下載。",
+    "kicker": "版本說明",
+    "h1": "每個版本，由新到舊",
+    "intro": "IPAForge 每次發行的變更。App 也會在「新內容」中顯示相同的變更。",
+    "latest": "最新",
+    "downloads": "下載",
+    "feedSubtitle": "IPAForge 每個版本的變更。"
+  },
+  "faq": {
+    "title": "IPAForge 常見問題：費用、需求、Apple ID 和更新",
+    "description": "關於 IPAForge 的簡短解答：費用、你需要什麼、第一次開啟時的警告、你的密碼、更新，以及如何取得協助。",
+    "kicker": "常見問題",
+    "h1": "大家常問的問題",
+    "intro": "簡短的解答，每個都連到有詳細說明的頁面。",
+    "items": [
+      {
+        "q": "IPAForge 免費嗎？",
+        "a": "是的。IPAForge 是依 GNU AGPL-3.0 授權的免費開源軟體，只要有免費的 Apple ID 就能使用。每項功能對所有人都免費；如果它幫你節省了時間，歡迎在 <a href=\"https://patreon.com/IPAForge\">Patreon</a> 上支持我們。"
+      },
+      {
+        "q": "我需要付費的 Apple 開發者帳號嗎？",
+        "a": "不需要。免費的 Apple ID 就能使用，但受 Apple 的限制：每部裝置同時最多 3 個側載的 App、每次簽署有效 7 天，以及每週 10 個 App ID。IPAForge 會在變更任何內容之前顯示這些數字，並在 App 到期前自動更新。付費帳號也能使用，且沒有這些限制。"
+      },
+      {
+        "q": "為什麼開啟時 macOS 或 Windows 會發出警告？",
+        "a": "IPAForge 尚未通過 Apple 公證，也尚未針對 Windows 進行程式碼簽署。<a href=\"/install/#opening-ipaforge-the-first-time\">安裝</a>頁面列出各系統只需做一次的步驟。這兩項都會隨 1.0 版推出。"
+      },
+      {
+        "q": "在 Windows 和 Linux 上我需要什麼？",
+        "a": "在 Windows 上，請從 Microsoft Store 安裝 Apple Devices，讓電腦能與 iPhone 通訊。在 Linux 上，請安裝 usbmuxd。macOS 不需要額外安裝任何東西。"
+      },
+      {
+        "q": "哪些 iPhone 和 iPad 可以使用？",
+        "a": "需為 iOS 15 或更新版本，並設有密碼。在 iOS 16 及更新版本上，必須開啟開發者模式；「裝置」頁面的檢查清單會告訴你怎麼做。"
+      },
+      {
+        "q": "我的 Apple ID 密碼會傳到哪裡？",
+        "a": "只會傳給 Apple。如果你選擇儲存，它會加密保存在你電腦的系統鑰匙圈中。"
+      },
+      {
+        "q": "IPAForge 會自動更新嗎？",
+        "a": "會。它在開啟時檢查新版本，且只有在發行簽章驗證通過後才會安裝。透過 .msi、.deb 或 .rpm 安裝的副本，會在有新版本時告訴你，並說明該下載哪個檔案。<a href=\"/releases/\">版本說明</a>列出每個版本。"
+      },
+      {
+        "q": "安裝失敗了，該怎麼辦？",
+        "a": "每個錯誤都有代碼，其修正方法就在 App 裡。<a href=\"/troubleshooting/\">疑難排解</a>列出所有代碼。還是卡住了嗎？到 <a href=\"https://discord.gg/kGJn7NC5Zf\">Discord</a> 詢問，或在 GitHub 上開一個 issue 並附上記錄（App 中的「記錄」›「儲存」）。"
+      },
+      {
+        "q": "IPAForge 是 SideStore 的一部分嗎？",
+        "a": "不是。IPAForge 是獨立的專案，負責安裝 SideStore 並與它搭配使用。它與 SideStore 或 Apple 沒有任何關係。"
+      }
+    ]
+  },
+  "notFound": {
+    "title": "找不到頁面 · IPAForge",
+    "description": "此頁面不存在。",
+    "h1": "此頁面不存在",
+    "intro": "網址可能已經變更。所有頁面都在側邊欄中，或返回<a href=\"/\">首頁</a>。"
+  }
+}
