@@ -16,7 +16,7 @@ Live at **https://ipaforge.com**.
 
 ## Languages
 
-Every language with a file in `src/i18n/` gets every page: English at the root, every other language under its code (`/de/`, `/de/install/`, `/de/troubleshooting/`, `/de/releases/`, `/de/faq/`). The translations are made on Weblate ([Translations](https://github.com/IPAForge/ipaforge/blob/main/docs/translations.md) in the app's repository); `/translate/` sends visitors there.
+Every language with a file in `src/i18n/` gets every page: English at the root, every other language under its code (`/de/`, `/de/install/`, `/de/troubleshooting/`, `/de/releases/`, `/de/faq/`). The translations are made by pull request ([Translations](https://github.com/IPAForge/ipaforge/blob/main/docs/translations.md) in the app's repository); `/translate/` sends visitors there.
 
 - `src/i18n/en.json` is the source: every string the pages and their scripts show. A string another language doesn't have yet falls back to English.
 - Troubleshooting uses the app's own translations of its errors, so a language the app has needs nothing more there.
@@ -24,7 +24,7 @@ Every language with a file in `src/i18n/` gets every page: English at the root, 
 - `src/pages/home.html` holds the landing page's markup, with `{{key}}` where a string goes.
 - Each page names its other languages for search engines (`hreflang`, and in `sitemap.xml`), and the top bar has a menu to switch.
 
-A language's file comes from Weblate as soon as someone starts translating it (`src/i18n/<code>.json`, the code the app uses), but the site **publishes a language only once at least 90 % of its strings are translated** (`MIN_COMPLETION` in `src/i18n/index.mjs`); the build lists the others and how far each is. Right-to-left languages (Arabic, Hebrew, Persian, Urdu) get `dir="rtl"`.
+A language's file is `src/i18n/<code>.json` (the code the app uses). The site **publishes a language only once at least 90 % of its strings are translated** (`MIN_COMPLETION` in `src/i18n/index.mjs`); the build lists the others and how far each is. Right-to-left languages (Arabic, Hebrew, Persian, Urdu) get `dir="rtl"`.
 
 The docs pages are made from the app's repository, so they say what the app says: change `docs/installing.md` there, and the site follows on its next deploy.
 

@@ -2,7 +2,7 @@
 // at the root (`/faq/`), every other language under its code (`/de/faq/`). A string missing from a language falls
 // back to English, so a new string can land in English first.
 //
-// The files come from Weblate, which adds a language's file as soon as someone starts it. A language is published only
+// A language's file can be added before it is finished. A language is published only
 // once it is mostly translated (MIN_COMPLETION), so the site never offers a page that is English under another name.
 import { readdirSync, readFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
@@ -17,7 +17,7 @@ const load = (code) => JSON.parse(readFileSync(join(DIR, `${code}.json`), 'utf8'
 /** The share of English's strings a language needs before the site publishes it. */
 const MIN_COMPLETION = 0.9
 
-/** Whether `code` is a language tag the browser and Intl understand (Weblate can also name variants like `pt-BR@formal`). */
+/** Whether `code` is a language tag the browser and Intl understand (a file named like `pt-BR@formal` is left out). */
 const isLanguageTag = (code) => {
   try {
     return Intl.getCanonicalLocales(code).length === 1

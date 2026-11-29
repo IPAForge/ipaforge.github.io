@@ -25,8 +25,8 @@ const SITE = 'https://ipaforge.com'
 const REPO = 'https://github.com/IPAForge/ipaforge'
 const DISCORD = 'https://discord.gg/kGJn7NC5Zf'
 const PATREON = 'https://patreon.com/IPAForge'
-/** The Weblate project where IPAForge is translated; /translate/ sends visitors there. */
-const WEBLATE = 'https://hosted.weblate.org/engage/ipaforge/'
+/** How to translate IPAForge, by pull request; /translate/ sends visitors there. */
+const TRANSLATE = 'https://github.com/IPAForge/ipaforge/blob/main/docs/translations.md'
 
 if (!existsSync(join(CONTENT, 'docs/installing.md')))
   throw new Error(`CONTENT_DIR (${CONTENT}) is not a checkout of IPAForge/ipaforge`)
@@ -45,7 +45,7 @@ const slug = (text) =>
 // ---------------------------------------------------------------------------------------------------------------
 // Markdown: headings get ids (the sidebar lists the h2s), tables scroll on their own, links to other docs files
 // go to the site's page for them or to the file on GitHub. A translated page's headings take the English page's ids in
-// order (Weblate keeps the structure), or one written at the heading's end (`## Descargar {#download}`), so a link to
+// order (a translation keeps the structure), or one written at the heading's end (`## Descargar {#download}`), so a link to
 // `#download` works in every language.
 
 /** The site's page for a file in the app repository (by its path there), when it has one. */
@@ -769,7 +769,7 @@ for (const { code } of LANGUAGES) {
   write(localePath(code, '/faq/'), faq(code))
 }
 write('/404.html', notFound())
-// A short address for translators, to the Weblate project: a redirect, with a link for browsers that don't follow it.
+// A short address for translators, to the translation guide: a redirect, with a link for browsers that don't follow it.
 write(
   '/translate/',
   `<!doctype html>
@@ -778,11 +778,11 @@ write(
 <meta charset="utf-8">
 <title>Translate IPAForge</title>
 <meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="0; url=${WEBLATE}">
-<link rel="canonical" href="${WEBLATE}">
+<meta http-equiv="refresh" content="0; url=${TRANSLATE}">
+<link rel="canonical" href="${TRANSLATE}">
 </head>
 <body>
-<p>IPAForge is translated on Weblate: <a href="${WEBLATE}">${WEBLATE}</a></p>
+<p>IPAForge is translated by pull request: <a href="${TRANSLATE}">${TRANSLATE}</a></p>
 </body>
 </html>
 `
