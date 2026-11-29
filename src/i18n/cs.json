@@ -1,1 +1,274 @@
-{}
+{
+  "language": {
+    "label": "Jazyk",
+    "notTranslated": "Tato část zatím není přeložena, proto je zobrazena anglicky."
+  },
+  "header": {
+    "pages": "Stránky",
+    "switchTheme": "Přepnout motiv",
+    "toLight": "Přepnout na světlý režim",
+    "toDark": "Přepnout na tmavý režim"
+  },
+  "nav": {
+    "install": "Instalace",
+    "troubleshooting": "Řešení potíží",
+    "releases": "Poznámky k verzím",
+    "faq": "Časté dotazy"
+  },
+  "footer": {
+    "links": "Odkazy",
+    "license": "Licence AGPL-3.0",
+    "downloads": "Stažení",
+    "report": "Nahlásit problém",
+    "patreon": "Podpořit na Patreonu",
+    "translate": "Pomoci s překladem"
+  },
+  "docs": {
+    "sidebar": "Dokumentace",
+    "heading": "Dokumentace",
+    "onThisPage": "Na této stránce",
+    "page": "Stránka",
+    "madeFrom": "Vytvořeno ze souboru <code>{source}</code> v repozitáři IPAForge.",
+    "edit": "Upravit tuto stránku na GitHubu",
+    "report": "Nahlásit problém"
+  },
+  "meta": {
+    "ogImageAlt": "IPAForge: nainstaluj SideStore a vlastní aplikace do iPhonu a iPadu z Windows, macOS a Linuxu.",
+    "feedTitle": "Verze IPAForge"
+  },
+  "home": {
+    "title": "IPAForge: nainstaluj SideStore z Windows, macOS a Linuxu",
+    "description": "IPAForge je bezplatná desktopová aplikace s otevřeným kódem pro Windows, macOS a Linux, která s bezplatným Apple ID nainstaluje SideStore a tvoje vlastní aplikace do iPhonu a iPadu.",
+    "hero": {
+      "whatsNew": "Co je nového",
+      "line1": "Sideloading z libovolného počítače.",
+      "line2": "A ať to funguje dál.",
+      "lede": "IPAForge s bezplatným Apple ID nainstaluje SideStore a tvoje vlastní aplikace do iPhonu a iPadu z Windows, macOS nebo Linuxu. Než cokoli změní, všechno zkontroluje, a když se něco nepovede, řekne ti, jak to opravit.",
+      "download": "Stáhnout IPAForge",
+      "github": "Zobrazit na GitHubu",
+      "discord": "Připojit se na Discord",
+      "intelQuestion": "Mac s Intelem?",
+      "intelLink": "Stáhnout verzi pro Intel",
+      "openSource": "Zdarma a s otevřeným kódem (AGPL-3.0)",
+      "systems": "Windows · macOS · Linux"
+    },
+    "showcase": {
+      "label": "Aplikace",
+      "tabs": "Obrazovky",
+      "install-home": "Instalace SideStore",
+      "preload": "Předinstalace aplikací",
+      "apps": "Tvoje aplikace",
+      "developer": "Vývojářský portál",
+      "repair": "Oprava SideStore",
+      "devices": "Kontrolní seznam zařízení",
+      "sidestore-qr": "QR kódy"
+    },
+    "limits": {
+      "kicker": "Bezplatné Apple ID",
+      "title": "Limity Applu, ukázané dřív, než na ně narazíš.",
+      "sub": "Bezplatné Apple ID může dělat sideloading, ale v mezích pravidel, která ti většina nástrojů nechá objevit samotnému. IPAForge je počítá za tebe a řekne, co instalace spotřebuje.",
+      "appsUnit": "aplikací",
+      "apps": "najednou na každém zařízení. Když limit dosáhneš, IPAForge se zeptá, kterou nahradit.",
+      "daysUnit": "dní",
+      "days": "na jeden podpis. IPAForge tvoje aplikace obnoví samo ještě před vypršením platnosti.",
+      "appIdsUnit": "App ID týdně",
+      "appIds": "se zobrazí před instalací, spolu s tím, kdy se uvolní další."
+    },
+    "features": {
+      "kicker": "Funkce",
+      "title": "Všechno, co sideloading potřebuje, v jedné aplikaci.",
+      "sidestore": { "title": "SideStore na jedno kliknutí", "body": "SideStore, nebo LiveContainer se SideStore, ve verzi Stable nebo Nightly. Párovací soubor a certifikát se umístí za tebe." },
+      "preload": { "title": "Předinstalace aplikací", "body": "Přetáhni soubory .ipa, vlož odkaz, nebo procházej katalog, zdroj SideStore a jakýkoli zdroj ve formátu AltStore, který přidáš." },
+      "refresh": { "title": "Aplikace, kterým nevyprší platnost", "body": "Uvidíš, kdy každé aplikaci vyprší platnost. Obnovení funguje jako ve SideStore: nový profil, dokud je tvůj certifikát platný, bez přeinstalování." },
+      "repair": { "title": "Oprava SideStore", "body": "Řádek po řádku zkontroluje, co SideStore brání v samostatném obnovování, a opraví to najednou." },
+      "qr": { "title": "QR kódy pro SideStore", "body": "Naskenováním kódu přidáš zdroj do SideStore na iPhonu, nebo necháš SideStore nainstalovat aplikaci." },
+      "checklist": { "title": "Kontrolní seznam pro každý iPhone", "body": "Důvěra, kód, vývojářský režim, důvěřování tvému Apple ID, LocalDevVPN: co vyžaduje tvoje verze iOS, odškrtáváš průběžně." },
+      "recovery": { "title": "Řešení, ne slepé uličky", "body": "Každá chyba má obrazovku s použitelnými opravami, diagnostiku ke zkopírování a předvyplněné hlášení chyby." },
+      "progress": { "title": "Průběh naživo", "body": "Každý krok ukazuje, co dělá: rychlost a zbývající čas při odesílání aplikace, kroky u Applu i vlastní průběh instalace iOS, přes USB nebo Wi-Fi." },
+      "logs": { "title": "Protokoly, které můžeš sdílet", "body": "Každý krok, který IPAForge udělal, s vyhledáváním a filtry, uložený do souboru, který přiložíš k hlášení chyby." },
+      "accounts": { "title": "Více Apple ID", "body": "Přihlášení s dvoufázovým ověřením kódem na tvých zařízeních nebo textovou zprávou. Uloženo v klíčence systému, bezplatné i placené týmy, s rychlým přepnutím, když Apple jeden zablokuje na zařízení." },
+      "anisette": { "title": "Servery Anisette podle tebe", "body": "IPAForge samo vybere funkční server ze seznamu SideStore, se záložním. Nebo si jeden vyber, přidej vlastní a každý otestuj." },
+      "updates": { "title": "Aktualizuje se samo", "body": "Nová verze se nainstaluje při spuštění IPAForge, po ověření podpisu vydání, a Co je nového ti řekne, co se změnilo." },
+      "languages": { "title": "Tvůj jazyk, tvůj vzhled", "body": "{count} jazyků, včetně těch psaných zprava doleva, a šest barevných motivů ve světlé i tmavé variantě." }
+    },
+    "how": {
+      "kicker": "Jak to funguje",
+      "title": "Tři kroky ke SideStore.",
+      "step": "Krok {number}",
+      "plug": { "title": "Připoj iPhone", "body": "Odemkni ho a klepni na Důvěřovat. Kontrolní seznam ukáže, co ještě tvoje verze iOS vyžaduje, třeba vývojářský režim." },
+      "signIn": { "title": "Přihlas se svým Apple ID", "body": "Bezplatný účet stačí. Tvoje heslo jde jen k Applu a uložená Apple ID zůstávají v klíčence systému." },
+      "install": { "title": "Nainstaluj", "body": "IPAForge podepíše SideStore, umístí jeho párovací soubor a certifikát a nainstaluje ho, přičemž ukazuje každý krok." }
+    },
+    "open": {
+      "kicker": "Otevřené záměrně",
+      "title": "Přečteš každý řádek a ověříš každé stažení.",
+      "typescript": "<b>Všechno v TypeScriptu, žádní uzavření pomocníci.</b> Podepisování kódu, komunikace se zařízením i přihlášení k Applu jsou napsané od nuly a otevřené ke čtení.",
+      "signs": "<b>Podepisuje jako Apple.</b> Výstup podepisovače se na testovacích vzorcích shoduje s <span class=\"mono\">codesign</span> od Applu bajt po bajtu a ověřovač Applu ho přijímá.",
+      "signed": "<b>Podepsaná vydání.</b> Každý soubor každého vydání nese podpis Sigstore z vydávacího workflow a IPAForge ho před instalací aktualizace zkontroluje.",
+      "license": "<b>AGPL-3.0 a zůstane otevřené.</b> Zdarma k použití, studiu, úpravám a sdílení a všechno, co z něj vznikne, musí zůstat open source.",
+      "terminalLabel": "Kontrola stažení pomocí cosign",
+      "checkYourself": "# zkontroluj stažení sám",
+      "appLogs": "# co aplikace zaznamená, než se aktualizace nainstaluje"
+    },
+    "roadmap": {
+      "kicker": "Plán",
+      "title": "Kam IPAForge míří.",
+      "done": "Hotovo",
+      "started": "Rozpracováno",
+      "next": "Další",
+      "planned": "Plánováno",
+      "engine": { "title": "Jádro a aplikace", "body": "Podepisovač, vrstva zařízení, přihlášení k Applu, vývojářské služby, instalátor a rozhraní." },
+      "guide": { "title": "Průvodce prvním spuštěním", "body": "Průvodce nastavením při prvním otevření IPAForge a prohlídka všech stránek." },
+      "install": { "title": "Instalace a předinstalace", "body": "SideStore na jedno kliknutí, zdroje aplikací, stránka Aplikace, Oprava SideStore, QR kódy, kontrolní seznam." },
+      "desktop": { "title": "Desktopová aplikace", "body": "Instalátory pro Windows, macOS a Linux, podepsaná vydání a automatické aktualizace." },
+      "management": { "title": "Nástroje pro správu", "body": "Stránka Vývojářský portál: certifikáty tvého týmu a aplikace, které každý podepisuje, App ID, profily, skupiny aplikací a zařízení. Párovací soubory pro jednotlivé aplikace na jednom místě." },
+      "wireless": { "title": "Bezdrátové a vzdálené párování", "body": "Vzdálený párovací soubor iOS 17.4+ pro SideStore, Wi-Fi bez usbmuxd, tunel zařízení iOS 17.4+ a Apple TV a Vision Pro spárované kódem. Dále: instalace do Apple TV a Vision Pro." },
+      "release": { "title": "1.0", "body": "Podepisování kódu pro Windows a notarizace Applu, další jazyky, bezpečnostní audit a podepisovač na npm." }
+    },
+    "faq": {
+      "kicker": "Časté dotazy",
+      "title": "Dobré vědět.",
+      "all": "Všechny dotazy"
+    },
+    "final": {
+      "title": "Získej IPAForge.",
+      "sub": "Zdarma pro Windows, macOS a Linux. Udržuje se aktuální samo.",
+      "download": "Stáhnout <span class=\"ltr\">{version}</span>",
+      "star": "Dát hvězdičku na GitHubu",
+      "discord": "Připojit se na Discord",
+      "patreon": "Podpořit na Patreonu"
+    },
+    "shots": {
+      "install-home": {
+        "alt": "Stránka Instalace v IPAForge: SideStore nebo LiveContainer se SideStore, kanál a plán instalace s App ID, které tento týden zbývají.",
+        "caption": "Vyber SideStore, nebo LiveContainer se SideStore, a podívej se, co instalace spotřebuje, dřív než se cokoli změní: App ID zbývající tento týden, místa pro bezplatné aplikace, certifikát a tým."
+      },
+      "preload": {
+        "alt": "Stránka Předinstalace s aplikacemi z katalogu a vybraným souborem .ipa, zkontrolovaným a připraveným k instalaci.",
+        "caption": "Přidej aplikace z katalogu, ze zdrojů, z odkazu nebo ze souborů .ipa. Každá se nejdřív zkontroluje proti tvému iPhonu a pak se nainstalují jedním během."
+      },
+      "apps": {
+        "alt": "Stránka Aplikace se seznamem nainstalovaných aplikací a tím, kdy každé vyprší platnost.",
+        "caption": "Každá aplikace, kterou jsi nainstaloval sideloadingem, a kdy jí vyprší platnost. Obnov ji, aktualizuj nebo odeber, nebo nech IPAForge, ať ji obnoví samo před vypršením."
+      },
+      "developer": {
+        "alt": "Stránka Vývojářský portál: certifikáty týmu s tím, kdo je vytvořil a které aplikace v iPhonu každý podepisuje.",
+        "caption": "Podívej se, co tvoje Apple ID drží u Applu: certifikáty a aplikace, které každý podepisuje, App ID a kolik jich tento týden zbývá, profily na tvém iPhonu, skupiny aplikací a registrovaná zařízení. Uklidíš, co nic nepoužívá."
+      },
+      "repair": {
+        "alt": "Oprava SideStore kontroluje SideStore řádek po řádku.",
+        "caption": "Oprava SideStore zkontroluje, kdo ho podepsal, jeho certifikát, jeho párovací soubor a kdy mu vyprší platnost, a pak opraví, co mu brání v samostatném obnovování."
+      },
+      "devices": {
+        "alt": "Stránka Zařízení s kontrolním seznamem pro iPhone.",
+        "caption": "Kontrolní seznam pro každé zařízení podle jeho verze iOS: co IPAForge vidí, se odškrtne samo, a co můžeš vidět jen ty na iPhonu, má pole k odškrtnutí."
+      },
+      "sidestore-qr": {
+        "alt": "QR kód, který přidá zdroj do SideStore.",
+        "caption": "Naskenuj kód iPhonem a přidej zdroj do SideStore, nebo nech SideStore nainstalovat aplikaci samo."
+      }
+    },
+    "downloadFor": "Stáhnout pro {os}"
+  },
+  "install": {
+    "title": "Instalace IPAForge ve Windows, macOS a Linuxu",
+    "description": "Stáhni IPAForge, poprvé ho otevři v macOS, Windows nebo Linuxu, připoj iPhone a nainstaluj SideStore.",
+    "kicker": "Instalace",
+    "h1": "Instalace IPAForge",
+    "intro": "Stažení, první otevření v každém systému, co potřebuje tvůj iPhone a první spuštění.",
+    "card": "IPAForge pro tvůj počítač",
+    "cardSystems": "Windows, macOS a Linux",
+    "download": "Stáhnout",
+    "for": "IPAForge pro {os}",
+    "mac": "Soubor .dmg pro Apple silicon (M1 a novější)",
+    "windows": "Instalátor .exe, který se aktualizuje sám",
+    "linux": "AppImage, nebo balíček .deb či .rpm",
+    "intel": "Mac s Intelem?"
+  },
+  "troubleshooting": {
+    "title": "Řešení potíží s IPAForge: každá chyba a jak ji opravit",
+    "description": "Co znamená každá z {count} chyb IPAForge a jak ji opravit: zařízení, Apple ID, stahování, podepisování a instalace.",
+    "kicker": "Řešení potíží",
+    "h1": "Když se něco nepovede",
+    "intro": "Každá chyba, kterou IPAForge zobrazí, má kód. Vyhledej ho, nebo slova z tvé obrazovky, a zjistíš, co znamená a jak ji opravit.",
+    "search": "Hledat v {count} chybách: kód jako apple.app_id_quota, nebo slova jako „zamčeno“",
+    "searchLabel": "Hledat chyby",
+    "filters": "Filtrovat podle oblasti",
+    "all": "Vše",
+    "count": "Počet chyb: {count}",
+    "countOf": "{shown} z {count} chyb",
+    "empty": "Žádná chyba neodpovídá. Zkus méně slov, nebo se zeptej na <a href=\"{discord}\">Discordu</a>.",
+    "link": "Odkaz na tuto chybu",
+    "areas": {
+      "device": "iPhone nebo iPad",
+      "apple": "Apple ID",
+      "catalog": "Stahování a zdroje",
+      "app": "Aplikace",
+      "net": "Síť",
+      "installer": "Instalace",
+      "ipaforge": "Samotné IPAForge",
+      "other": "Ostatní"
+    }
+  },
+  "releases": {
+    "title": "Poznámky k verzím IPAForge: co se změnilo v každé verzi",
+    "description": "Co se změnilo v každé verzi IPAForge, od nejnovější: nové funkce, opravy a stažení pro Windows, macOS a Linux.",
+    "kicker": "Poznámky k verzím",
+    "h1": "Každá verze, od nejnovější",
+    "intro": "Co se změnilo v každém vydání IPAForge. Aplikace ukazuje stejné změny v části Co je nového.",
+    "latest": "Nejnovější",
+    "downloads": "Stažení",
+    "feedSubtitle": "Co se změnilo v každé verzi IPAForge."
+  },
+  "faq": {
+    "title": "Časté dotazy k IPAForge: cena, požadavky, Apple ID a aktualizace",
+    "description": "Stručné odpovědi o IPAForge: kolik stojí, co potřebuješ, varování při prvním otevření, tvoje heslo, aktualizace a jak získat pomoc.",
+    "kicker": "Časté dotazy",
+    "h1": "Na co se lidé ptají",
+    "intro": "Stručné odpovědi, každá odkazuje na stránku s podrobnostmi.",
+    "items": [
+      {
+        "q": "Je IPAForge zdarma?",
+        "a": "Ano. IPAForge je zdarma a s otevřeným kódem pod licencí GNU AGPL-3.0 a k použití stačí bezplatné Apple ID. Všechny funkce jsou zdarma pro všechny; pokud ti šetří čas, můžeš ho podpořit na <a href=\"https://patreon.com/IPAForge\">Patreonu</a>."
+      },
+      {
+        "q": "Potřebuji placený vývojářský účet Apple?",
+        "a": "Ne. Bezplatné Apple ID stačí, v mezích Applu: 3 aplikace nainstalované sideloadingem najednou na každém zařízení, 7 dní na jeden podpis a 10 App ID týdně. IPAForge ukáže každý limit dřív, než cokoli změní, a obnoví tvoje aplikace před vypršením platnosti. Placený účet funguje také, bez těchto limitů."
+      },
+      {
+        "q": "Proč mě macOS nebo Windows při otevření varuje?",
+        "a": "IPAForge zatím není notarizované Applem ani podepsané kódem pro Windows. <a href=\"/install/#opening-ipaforge-the-first-time\">Instalace</a> ukazuje jednorázové kroky pro každý systém. Obojí přijde s verzí 1.0."
+      },
+      {
+        "q": "Co potřebuji ve Windows a Linuxu?",
+        "a": "Ve Windows nainstaluj Apple Devices z Microsoft Store, aby počítač mohl komunikovat s iPhonem. V Linuxu nainstaluj usbmuxd. macOS nepotřebuje nic navíc."
+      },
+      {
+        "q": "Které iPhony a iPady fungují?",
+        "a": "iOS 15 nebo novější s nastaveným kódem. V iOS 16 a novějším musí být zapnutý vývojářský režim; kontrolní seznam na stránce Zařízení ukáže, jak na to."
+      },
+      {
+        "q": "Kam jde heslo k mému Apple ID?",
+        "a": "Jen k Applu. Pokud se ho rozhodneš uložit, zůstane zašifrované v klíčence systému na tvém počítači."
+      },
+      {
+        "q": "Aktualizuje se IPAForge samo?",
+        "a": "Ano. Při spuštění zkontroluje novou verzi a nainstaluje ji, až když se ověří podpis vydání. Kopie nainstalované z .msi, .deb nebo .rpm oznámí, že je venku nová verze, a který soubor stáhnout. <a href=\"/releases/\">Poznámky k verzím</a> uvádějí každou verzi."
+      },
+      {
+        "q": "Instalace selhala. Co teď?",
+        "a": "Každá chyba má kód a svou opravu přímo v aplikaci. <a href=\"/troubleshooting/\">Řešení potíží</a> uvádí každý kód. Pořád to nejde? Zeptej se na <a href=\"https://discord.gg/kGJn7NC5Zf\">Discordu</a>, nebo založ hlášení na GitHubu s přiloženými protokoly (Protokoly › Uložit v aplikaci)."
+      },
+      {
+        "q": "Je IPAForge součástí SideStore?",
+        "a": "Ne. IPAForge je nezávislý projekt, který instaluje SideStore a funguje po jeho boku. Není spojeno se SideStore ani s Applem."
+      }
+    ]
+  },
+  "notFound": {
+    "title": "Stránka nenalezena · IPAForge",
+    "description": "Tato stránka neexistuje.",
+    "h1": "Tato stránka neexistuje",
+    "intro": "Adresa se možná změnila. Všechny stránky jsou v postranním panelu, nebo se vrať na <a href=\"/\">úvodní stránku</a>."
+  }
+}
